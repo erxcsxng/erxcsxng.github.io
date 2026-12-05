@@ -4,27 +4,163 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="mlbyxBN4Y4aytEFEbUPDbuNUzX4X2lrt2GbR2L3nOk4" />
-<title>Keyva — 키캡 키보드</title>
-<meta name="description" content="Keyva(키바): 키캡처럼 꾸미고 타건음까지 고르는 키보드 앱 · A keycap keyboard with the sounds you love.">
-<link rel="stylesheet" href="style.css">
-<link rel="icon" href="icon.png">
+<title>키바(Keyva) - 키보드 꾸미기 앱 | 키캡 테마·타건음 커스텀 키보드</title>
+<meta name="description" content="키바(Keyva)는 키캡 색·모양·폰트와 50여 종 타건음까지 내 맘대로 꾸미는 안드로이드 키보드 앱이에요. 두벌식·천지인·나랏글·단모음을 지원하고, 입력한 글자는 저장하지 않아요.">
+<link rel="canonical" href="https://erxcsxng.github.io/keyva/">
+<link rel="alternate" hreflang="ko" href="https://erxcsxng.github.io/keyva/">
+<link rel="alternate" hreflang="en" href="https://erxcsxng.github.io/keyva/en/">
+<link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Acid Monk 애시드몽크">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="키바(Keyva) - 키캡부터 타건음까지, 나만의 키보드 꾸미기">
+<meta property="og:description" content="테마 20종, 타건음 50여 종. 키캡 색과 모양, 누를 때·뗄 때 소리까지 내 취향대로 꾸미는 키보드 앱.">
+<meta property="og:url" content="https://erxcsxng.github.io/keyva/">
+<meta property="og:image" content="https://erxcsxng.github.io/keyva/og-ko.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#e4521e">
+<link rel="icon" href="/keyva/icon.png">
+<link rel="apple-touch-icon" href="/keyva/icon-512.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "키바 (Keyva)",
+  "alternateName": ["Keyva", "키바", "키바: 나만의 키보드 꾸미기"],
+  "description": "키캡 색·모양·폰트와 50여 종 타건음까지 내 맘대로 꾸미는 안드로이드 키보드 앱",
+  "url": "https://erxcsxng.github.io/keyva/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.acidmonk.keyva",
+  "image": "https://erxcsxng.github.io/keyva/icon-512.png",
+  "screenshot": [
+    "https://erxcsxng.github.io/keyva/screens/1.webp",
+    "https://erxcsxng.github.io/keyva/screens/2.webp",
+    "https://erxcsxng.github.io/keyva/screens/3.webp"
+  ],
+  "operatingSystem": "Android",
+  "applicationCategory": "UtilitiesApplication",
+  "inLanguage": ["ko", "en"],
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
+  "publisher": {"@type": "Organization", "name": "Acidmonk", "alternateName": "애시드몽크", "url": "https://erxcsxng.github.io/", "email": "monkmindlab@gmail.com"}
+}
+</script>
 </head>
-<body>
-<main>
-  <header><img class="logo" src="icon.png" alt="" width="40" height="40"><div><h1>Keyva 키바</h1><div class="sub">키캡처럼 꾸미고, 타건음까지 고르는 키보드</div></div></header>
-  <p>매장에서 키보드를 쳐 보듯 테마를 골라 바로 타건해 보고, 마음에 들면 색·소리·폰트까지 내 맘대로 바꿔요. 한국어(두벌식·단모음·천지인·천지인 플러스·나랏글)와 영어를 지원해요.</p>
-  <p lang="en">Pick a keycap theme, test-type it like at a keyboard shop, then make it yours — colors, press and release sounds, fonts and more. Korean (Dubeolsik, Danmoeum, Cheonjiin, Cheonjiin Plus, Naratgeul) and English.</p>
-  <nav>
-    <a href="privacy.html">개인정보 처리방침</a>
-    <a href="privacy-en.html">Privacy Policy</a>
-    <a href="faq.html">자주 묻는 질문</a>
-    <a href="faq-en.html">FAQ</a>
-    <a href="terms.html">이용약관</a>
-    <a href="terms-en.html">Terms of Use</a>
-    <a href="delete-account.html">계정 삭제 / Delete account</a>
-    <a href="mailto:monkmindlab@gmail.com">문의 / Contact</a>
-  </nav>
-  <p class="sub" style="margin-top:32px">© 2026 애시드몽크 Acidmonk</p>
+<body class="app-keyva">
+<div class="top">
+  <a class="home" href="/">Acid Monk</a>
+  <a class="lang" href="/keyva/en/" hreflang="en" lang="en">English</a>
+</div>
+
+<main class="wrap">
+  <section class="hero" style="border:0">
+    <div>
+      <div class="app-id">
+        <img src="/keyva/icon-512.png" alt="키바 앱 아이콘" width="56" height="56">
+        <div><b>키바 Keyva</b><span>키캡 감성 키보드 · Android</span></div>
+      </div>
+      <h1>키캡부터 타건음까지,<br><em>나만의 키보드</em> 꾸미기</h1>
+      <p class="lead">매장에서 키보드를 쳐 보듯 테마를 골라 바로 타건해 보고, 마음에 들면 키 색·모양·폰트와 누를 때·뗄 때 소리까지 내 맘대로 바꿔요. 누를 때마다 딸깍.</p>
+      <a class="cta" href="https://play.google.com/store/apps/details?id=com.acidmonk.keyva&amp;hl=ko&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dkeyva_ko">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"/></svg>
+        Google Play에서 무료로 받기
+      </a>
+      <p class="meta">무료 · 인앱 구매(키바 Pro) · 3세 이상</p>
+    </div>
+    <div class="hero-art">
+      <img src="/keyva/screens/1.webp" alt="키바 키캡 키보드 - 누를 때마다 딸깍" width="720" height="1280" fetchpriority="high">
+      <img src="/keyva/screens/3.webp" alt="키바 타건음 선택 화면 - 청축, 야옹, 판다 등 50가지 넘는 소리" width="720" height="1280">
+    </div>
+  </section>
+
+  <section aria-labelledby="shots-h">
+    <h2 id="shots-h">이렇게 생겼어요</h2>
+    <p class="section-lead">레트로부터 오로라까지, 고르는 재미가 있는 키보드 테마.</p>
+    <div class="shots">
+      <figure><img src="/keyva/screens/2.webp" alt="키바 키보드 테마 20종 모음" width="720" height="1280" loading="lazy"><figcaption>테마 20종, 골라 쓰는 재미</figcaption></figure>
+      <figure><img src="/keyva/screens/3.webp" alt="타건음 고르기 - 스위치, 기계식, 말랑, 목재, 동물, 게임 소리" width="720" height="1280" loading="lazy"><figcaption>타건음도 내 맘대로</figcaption></figure>
+      <figure><img src="/keyva/screens/4.webp" alt="키 색, 입체·평면, 둥근·각진 키캡 모양 설정 화면" width="720" height="1280" loading="lazy"><figcaption>키 색부터 모양까지</figcaption></figure>
+      <figure><img src="/keyva/screens/5.webp" alt="메신저에서 키바 키보드로 입력하는 모습" width="720" height="1280" loading="lazy"><figcaption>어떤 앱에서든 내 키보드로</figcaption></figure>
+      <figure><img src="/keyva/screens/6.webp" alt="두벌식, 천지인, 나랏글, 단모음 자판" width="720" height="1280" loading="lazy"><figcaption>익숙한 자판 그대로</figcaption></figure>
+      <figure><img src="/keyva/screens/7.webp" alt="키바 Pro - 사진 배경, 문자 즐겨찾기, 복사·붙여넣기" width="720" height="1280" loading="lazy"><figcaption>사진 배경까지, 키바 Pro</figcaption></figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="feat-h">
+    <h2 id="feat-h">키보드 꾸미기, 이만큼 세심하게</h2>
+    <p class="section-lead">테마를 고르기만 해도 되고, 키 하나하나 직접 바꿔도 돼요. 바꾸는 즉시 키보드에 보여요.</p>
+    <div class="grid three">
+      <div class="card"><div class="ico" aria-hidden="true">🎨</div><h3>나만의 키캡</h3><p>기본 키·기능 키·강조 키 색, 글자 각인 색과 폰트, 입체/평면, 둥근/각진 키캡 모양까지 골라요.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🔊</div><h3>타건음 50여 종</h3><p>청량한 기계식부터 몽글몽글한 소리까지. 누를 때와 뗄 때 소리를 따로 고를 수 있어요.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🎙️</div><h3>직접 만드는 타건음</h3><p>사운드 파일을 올리거나 5초 녹음으로 세상에 하나뿐인 타건음을 만들어요. (Pro)</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">⌨️</div><h3>익숙한 한글 자판</h3><p>두벌식·단모음·천지인·천지인 플러스·나랏글과 영어 QWERTY. 천지인 계열과 나랏글은 가운데 정렬도 돼요.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">⭐</div><h3>문자 즐겨찾기</h3><p>자주 쓰는 특수문자 10개를 키보드 위에 올려 두고 바로 입력해요. (Pro)</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🔒</div><h3>입력 내용 수집 없음</h3><p>입력한 글자는 저장하지도, 휴대폰 밖으로 보내지도 않아요. 로그인은 선택이고, 테마만 백업해요.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="sound-h">
+    <h2 id="sound-h">어떤 소리를 좋아하세요?</h2>
+    <p class="section-lead">기계식 키보드 소리, 말랑한 소리, 동물 소리까지. 카테고리별로 들어 보고 골라요.</p>
+    <ul class="chips">
+      <li>스위치</li><li>기계식</li><li>말랑</li><li>목재</li><li>맑은</li><li>바스락</li><li>동물</li><li>게임</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="pro-h">
+    <div class="plan">
+      <h2 id="pro-h">키바 Pro</h2>
+      <ul>
+        <li>프로 테마 12종과 모든 타건음</li>
+        <li>나만의 타건음 만들기 (파일 올리기, 5초 녹음)</li>
+        <li>사진 배경, 색상표에 없는 색 직접 고르기</li>
+        <li>문자 즐겨찾기, 복사·붙여넣기 버튼</li>
+        <li>타건음 볼륨 조절, 내 키보드 5개 저장</li>
+      </ul>
+      <p>월 구독, 연 구독(<span class="price">7일 무료 체험</span>), 평생권 중에서 고를 수 있어요. 구독은 Google Play에서 언제든 해지할 수 있어요.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="faq-h">
+    <h2 id="faq-h">자주 묻는 질문</h2>
+    <details><summary>키바 키보드는 어떻게 켜나요?</summary><p>앱의 설정 › 도움 › 키보드 켜는 방법을 따라가면 돼요. 휴대폰 키보드 목록에서 키바를 켜고, 키보드 고르기 창에서 키바를 고르면 끝이에요.</p></details>
+    <details><summary>켤 때 '입력하는 모든 텍스트를 수집할 수 있다'는 안내가 떠요.</summary><p>어떤 키보드 앱을 켜도 똑같이 뜨는 Android 기본 안내예요. 키바는 입력한 글자를 저장하지도, 휴대폰 밖으로 보내지도 않아요. 자세한 내용은 <a href="/keyva/privacy.html">개인정보 처리방침</a>에 있어요.</p></details>
+    <details><summary>천지인이나 나랏글로 쓸 수 있나요?</summary><p>네. 홈에서 커스텀 › 입력 › 한글 자판을 누르면 두벌식·단모음·천지인·천지인 플러스·나랏글 중에 고를 수 있어요. 천지인 계열과 나랏글은 가운데 정렬로도 쓸 수 있어요.</p></details>
+    <details><summary>타건음이 안 들려요.</summary><p>앱 홈에 '볼륨이 0이라 타건음이 안 들려요'가 보이면 눌러서 볼륨을 올려요. 휴대폰이 무음·진동일 때도 소리를 내려면 설정 › 소리에서 '무음 모드에서도 소리 내기'를 켜요.</p></details>
+    <details><summary>구독은 어디서 해지하나요?</summary><p>Google Play 앱 › 프로필 › 결제 및 정기 결제 › 정기 결제에서 해지할 수 있어요. 해지해도 이미 결제한 기간이 끝날 때까지는 Pro를 쓸 수 있고, 앱을 지우는 것만으로는 해지되지 않아요.</p></details>
+    <p class="section-lead" style="margin-top:20px"><a href="/keyva/faq.html">자주 묻는 질문 전체 보기 →</a></p>
+  </section>
+
+  <section class="closing" aria-labelledby="end-h">
+    <h2 id="end-h">오늘부터 누를 때마다 딸깍</h2>
+    <p class="section-lead">상상만 하던 나만의 완벽한 키보드를 만들어 써 보세요.</p>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=com.acidmonk.keyva&amp;hl=ko&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dkeyva_ko">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"/></svg>
+      Google Play에서 받기
+    </a>
+  </section>
 </main>
+
+<footer>
+  <div class="wrap">
+    <nav aria-label="키바 정책 및 도움말">
+      <a href="/keyva/faq.html">자주 묻는 질문</a>
+      <a href="/keyva/privacy.html">개인정보 처리방침</a>
+      <a href="/keyva/terms.html">이용약관</a>
+      <a href="/keyva/delete-account.html">계정 삭제</a>
+      <a href="mailto:monkmindlab@gmail.com">문의</a>
+      <a href="/dayflip/">데이플립</a>
+    </nav>
+    <address>
+      애시드몽크(Acidmonk) · 대표 송창근 · 사업자등록번호 586-09-01582 · 통신판매업신고 제2026-수원영통-1398호<br>
+      경기도 수원시 영통구 신원로250번길 53, 6층 645호 · <a href="mailto:monkmindlab@gmail.com">monkmindlab@gmail.com</a>
+    </address>
+    <p>© 2026 애시드몽크 Acidmonk</p>
+  </div>
+</footer>
 </body>
 </html>
