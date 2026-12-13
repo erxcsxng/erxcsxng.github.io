@@ -216,7 +216,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
   <h2>SHARE</h2>
   <h3>청첩장 공유하기</h3>
   <div class="btns">
-    <button class="kakao" id="kakao">카카오톡으로 공유하기</button>
+    <button class="kakao" id="kakao">카카오톡 · 문자로 공유하기</button>
     <button class="link" id="link">링크 복사하기</button>
   </div>
 </section>
@@ -255,7 +255,7 @@ document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return
 // 복사·공유
 document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>copy(b.dataset.copy,'복사했어요')));
 $('link').onclick=()=>copy(location.href.split('#')[0],'링크를 복사했어요');
-$('kakao').onclick=()=>toast('카카오 공유는 배포 후 연결돼요');
+$('kakao').onclick=async()=>{const url=location.href.split('#')[0];if(navigator.share){try{await navigator.share({title:document.title,url})}catch(e){}}else copy(url,'링크를 복사했어요. 카톡에 붙여 넣어 주세요')};
 }
 </script>
 </body>
