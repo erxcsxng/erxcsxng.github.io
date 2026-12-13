@@ -111,7 +111,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
 .copy{margin-top:12px;background:none;border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:13px;color:#5c544d;min-height:36px}
 .maps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:28px 0 8px}
 .maps a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;border-radius:8px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:13.5px}
-.maps a i,.maps a .ico{width:20px;height:20px;border-radius:5px;display:inline-block;flex:none}
+.maps a i,.maps a .ico{width:20px;height:20px;border-radius:5px;display:inline-block;flex:none;object-fit:contain}
 .how{text-align:left;margin-top:36px}
 .how h4{margin:0 0 10px;font-size:14px;font-weight:600;color:var(--acc)}
 .how div{padding:22px 0;border-top:1px solid var(--line)}
@@ -129,9 +129,9 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
   <p class="addr">서울 영등포구 은행로 30 (중소기업중앙회)</p>
   <button class="copy" data-copy="서울 영등포구 은행로 30">주소 복사</button>
   <div class="maps">
-    <a href="https://map.naver.com/p/search/%EB%8D%94%ED%8C%8C%ED%8B%B0%EC%9B%80%EC%97%AC%EC%9D%98%EB%8F%84" target="_blank" rel="noopener"><img class="ico" src="img/naver-map.png" alt="" data-c="#03c75a">네이버지도</a>
-    <a href="https://map.kakao.com/link/search/%EB%8D%94%ED%8C%8C%ED%8B%B0%EC%9B%80%EC%97%AC%EC%9D%98%EB%8F%84" target="_blank" rel="noopener"><img class="ico" src="img/kakao-map.png" alt="" data-c="#fee500">카카오맵</a>
-    <a href="tmap://search?name=%EB%8D%94%ED%8C%8C%ED%8B%B0%EC%9B%80%EC%97%AC%EC%9D%98%EB%8F%84"><img class="ico" src="img/tmap.png" alt="" data-c="#ef4040">티맵</a>
+    <a href="https://map.naver.com/p/search/%EB%8D%94%ED%8C%8C%ED%8B%B0%EC%9B%80%EC%97%AC%EC%9D%98%EB%8F%84" target="_blank" rel="noopener"><img class="ico" src="https://i.namu.wiki/i/NiP4Sg6KWuATqfoWBwdtyPviQ_-X5MYHC0QOFBxq9aQN6i0waVzymjMW_NnDmC0ALHzkedh4jQWfMeHUNYehRg.svg" referrerpolicy="no-referrer" alt="" data-c="#03c75a">네이버지도</a>
+    <a href="https://map.kakao.com/link/search/%EB%8D%94%ED%8C%8C%ED%8B%B0%EC%9B%80%EC%97%AC%EC%9D%98%EB%8F%84" target="_blank" rel="noopener"><img class="ico" src="https://developers.kakao.com/tool/images/resource/preview/map-icon-symbol.png" referrerpolicy="no-referrer" alt="" data-c="#fee500">카카오맵</a>
+    <a href="tmap://search?name=%EB%8D%94%ED%8C%8C%ED%8B%B0%EC%9B%80%EC%97%AC%EC%9D%98%EB%8F%84"><img class="ico" src="https://i.namu.wiki/i/wAQY69bxQDvdruV0Tds4oqP3BJToPjlIC-PW4Gy-kFQrC4qw3yoY2clcDIVcyY0NrX4T39vFiq_5mtyvWTH2Pg.svg" referrerpolicy="no-referrer" alt="" data-c="#ef4040">티맵</a>
   </div>
   <div class="how">
     <div>
