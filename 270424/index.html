@@ -58,6 +58,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
 <style>
 .poem{margin:0 auto;max-width:300px;white-space:pre-line;font:300 15.5px/2.15 "Noto Serif KR",serif;color:#4b443e}
 .poem:empty::before{content:"";display:block;padding:40px 0;border:1px dashed var(--line);border-radius:8px;color:#a59b92;font-size:13px}
+.greet h2{margin-bottom:32px}
 .credit{margin:18px 0 0;font-size:13px;color:var(--sub)}
 .invite{margin:40px 0 0;font-size:14.5px;color:#5c544d;line-height:1.9}
 .family{margin:36px auto 0;display:grid;gap:12px;max-width:300px}
@@ -67,7 +68,6 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
 </style>
 <section class="greet">
   <h2>INVITATION</h2>
-  <h3>꽃구경</h3>
   <!-- POEM: 아래 <p> 태그 사이에 시 본문을 그대로 붙여 넣으세요. 줄바꿈은 그대로 반영됩니다. -->
   <p class="poem" id="poem">그 사람이 꽃구경을 간대요
 뭐가 좋아서 가냐 물었더니
@@ -106,42 +106,12 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
 </section>
 
 <style>
-.gal{padding-inline:20px}
-.thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
-.thumbs button{border:0;padding:0;aspect-ratio:3/4;overflow:hidden;background:var(--line);border-radius:2px}
-.thumbs img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
-.thumbs button:hover img{transform:scale(1.03)}
-.hint{margin-top:14px;font-size:12px;color:var(--sub)}
-.lb{position:fixed;inset:0;z-index:50;background:rgba(28,24,21,.96);display:none;flex-direction:column}
-.lb.open{display:flex}
-.lb .bar{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;color:#e9e3dc;font-size:14px}
-.lb .bar button{background:none;border:0;color:#e9e3dc;width:44px;height:44px;font-size:26px;line-height:1}
-.lb .track{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
-.lb .track::-webkit-scrollbar{display:none}
-.lb .track figure{flex:0 0 100%;margin:0;scroll-snap-align:center;display:grid;place-items:center;padding:0 12px}
-.lb .track img{max-width:100%;max-height:calc(100vh - 150px);object-fit:contain}
-.lb .nav{display:flex;justify-content:center;gap:40px;padding:14px 0 24px}
-.lb .nav button{background:none;border:1px solid rgba(233,227,220,.35);color:#e9e3dc;width:44px;height:44px;border-radius:50%;font-size:18px}
-</style>
-<section class="gal">
-  <h2>GALLERY</h2>
-  <h3>우리의 순간들</h3>
-  <div class="thumbs" id="thumbs"></div>
-  <p class="hint">사진을 누르면 크게 볼 수 있어요</p>
-</section>
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
-  <div class="bar"><span id="cnt"></span><button id="lbClose" aria-label="닫기">×</button></div>
-  <div class="track" id="track"></div>
-  <div class="nav"><button id="prev" aria-label="이전 사진">‹</button><button id="next" aria-label="다음 사진">›</button></div>
-</div>
-
-<style>
 .place .venue{font:400 19px/1.5 "Noto Serif KR",serif;margin:-14px 0 4px}
 .place .addr{color:var(--sub);font-size:14px;margin:0}
 .copy{margin-top:12px;background:none;border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:13px;color:#5c544d;min-height:36px}
 .maps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:28px 0 8px}
 .maps a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;border-radius:8px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:13.5px}
-.maps a i{width:16px;height:16px;border-radius:4px;display:inline-block}
+.maps a i,.maps a .ico{width:20px;height:20px;border-radius:5px;display:inline-block;flex:none}
 .how{text-align:left;margin-top:36px}
 .how h4{margin:0 0 10px;font-size:14px;font-weight:600;color:var(--acc)}
 .how div{padding:22px 0;border-top:1px solid var(--line)}
@@ -159,9 +129,9 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
   <p class="addr">서울 영등포구 은행로 30 (중소기업중앙회)</p>
   <button class="copy" data-copy="서울 영등포구 은행로 30">주소 복사</button>
   <div class="maps">
-    <a href="https://map.naver.com/p/search/%EB%8D%94%ED%8C%8C%ED%8B%B0%EC%9B%80%EC%97%AC%EC%9D%98%EB%8F%84" target="_blank" rel="noopener"><i style="background:#03c75a"></i>네이버지도</a>
-    <a href="https://map.kakao.com/link/search/%EB%8D%94%ED%8C%8C%ED%8B%B0%EC%9B%80%EC%97%AC%EC%9D%98%EB%8F%84" target="_blank" rel="noopener"><i style="background:#fee500"></i>카카오맵</a>
-    <a href="tmap://search?name=%EB%8D%94%ED%8C%8C%ED%8B%B0%EC%9B%80%EC%97%AC%EC%9D%98%EB%8F%84"><i style="background:#ef4040"></i>티맵</a>
+    <a href="https://map.naver.com/p/search/%EB%8D%94%ED%8C%8C%ED%8B%B0%EC%9B%80%EC%97%AC%EC%9D%98%EB%8F%84" target="_blank" rel="noopener"><img class="ico" src="img/naver-map.png" alt="" data-c="#03c75a">네이버지도</a>
+    <a href="https://map.kakao.com/link/search/%EB%8D%94%ED%8C%8C%ED%8B%B0%EC%9B%80%EC%97%AC%EC%9D%98%EB%8F%84" target="_blank" rel="noopener"><img class="ico" src="img/kakao-map.png" alt="" data-c="#fee500">카카오맵</a>
+    <a href="tmap://search?name=%EB%8D%94%ED%8C%8C%ED%8B%B0%EC%9B%80%EC%97%AC%EC%9D%98%EB%8F%84"><img class="ico" src="img/tmap.png" alt="" data-c="#ef4040">티맵</a>
   </div>
   <div class="how">
     <div>
@@ -202,6 +172,36 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
 </section>
 
 <style>
+.gal{padding-inline:20px}
+.thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.thumbs button{border:0;padding:0;aspect-ratio:3/4;overflow:hidden;background:var(--line);border-radius:2px}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.thumbs button:hover img{transform:scale(1.03)}
+.hint{margin-top:14px;font-size:12px;color:var(--sub)}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(28,24,21,.96);display:none;flex-direction:column}
+.lb.open{display:flex}
+.lb .bar{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;color:#e9e3dc;font-size:14px}
+.lb .bar button{background:none;border:0;color:#e9e3dc;width:44px;height:44px;font-size:26px;line-height:1}
+.lb .track{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.lb .track::-webkit-scrollbar{display:none}
+.lb .track figure{flex:0 0 100%;margin:0;scroll-snap-align:center;display:grid;place-items:center;padding:0 12px}
+.lb .track img{max-width:100%;max-height:calc(100vh - 150px);object-fit:contain}
+.lb .nav{display:flex;justify-content:center;gap:40px;padding:14px 0 24px}
+.lb .nav button{background:none;border:1px solid rgba(233,227,220,.35);color:#e9e3dc;width:44px;height:44px;border-radius:50%;font-size:18px}
+</style>
+<section class="gal">
+  <h2>GALLERY</h2>
+  <h3>우리의 순간들</h3>
+  <div class="thumbs" id="thumbs"></div>
+  <p class="hint">사진을 누르면 크게 볼 수 있어요</p>
+</section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
+  <div class="bar"><span id="cnt"></span><button id="lbClose" aria-label="닫기">×</button></div>
+  <div class="track" id="track"></div>
+  <div class="nav"><button id="prev" aria-label="이전 사진">‹</button><button id="next" aria-label="다음 사진">›</button></div>
+</div>
+
+<style>
 .share{padding-bottom:40px}
 .share .btns{display:grid;gap:8px;max-width:300px;margin:0 auto}
 .share .btns button{min-height:50px;border-radius:10px;border:0;font-size:15px}
@@ -238,7 +238,7 @@ for(let d=1;d<=last;d++){const w=(first+d-1)%7;cells+=`<span class="${d==D?'on':
 $('grid').innerHTML=head+cells;
 const now=new Date();const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
 const diff=Math.round((new Date(Y,M,D)-today)/864e5);
-$('dday').innerHTML=diff>0?`창근, 주은의 결혼식이 <b>${diff}</b>일 남았습니다`:diff==0?'오늘, 창근과 주은이 <b>결혼합니다</b>':'창근과 주은이 <b>부부가 되었습니다</b>';
+$('dday').innerHTML=diff>0?`결혼식이 <b>${diff}</b>일 남았습니다`:diff==0?'오늘 <b>결혼합니다</b>':'<b>부부가 되었습니다</b>';
 
 // 갤러리
 const pics=['p2','p3','p4','p5','p6','p7'];
@@ -251,6 +251,9 @@ const close=()=>{lb.classList.remove('open');document.body.style.overflow=''};
 $('lbClose').onclick=close;$('prev').onclick=()=>go(cur-1);$('next').onclick=()=>go(cur+1);
 tr.addEventListener('scroll',()=>{const i=Math.round(tr.scrollLeft/tr.clientWidth);if(i!==cur){cur=i;$('cnt').textContent=`${cur+1} / ${pics.length}`}},{passive:true});
 document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key=='Escape')close();if(e.key=='ArrowLeft')go(cur-1);if(e.key=='ArrowRight')go(cur+1)});
+
+// 지도 아이콘이 없으면 색 사각형으로 대체
+document.querySelectorAll('.maps .ico').forEach(im=>{const f=()=>{const i=document.createElement('i');i.style.background=im.dataset.c;im.replaceWith(i)};if(im.complete&&!im.naturalWidth)f();else im.addEventListener('error',f)});
 
 // 복사·공유
 document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>copy(b.dataset.copy,'복사했어요')));
