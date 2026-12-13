@@ -272,6 +272,13 @@ document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return
 // 지도 아이콘이 없으면 색 사각형으로 대체
 document.querySelectorAll('.maps .ico').forEach(im=>{const f=()=>{const i=document.createElement('i');i.style.background=im.dataset.c;im.replaceWith(i)};if(im.complete&&!im.naturalWidth)f();else im.addEventListener('error',f)});
 
+// 네이버 지도: 키를 넣으면 구글 지도 대신 네이버 지도로 바뀜
+const NAVER_KEY='';
+if(NAVER_KEY){const box=document.querySelector('.map');const sc=document.createElement('script');
+sc.src='https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId='+NAVER_KEY+'&submodules=geocoder';
+sc.onload=()=>{naver.maps.Service.geocode({query:'서울 영등포구 은행로 30'},(st,r)=>{const a=r&&r.v2&&r.v2.addresses&&r.v2.addresses[0];if(st!==naver.maps.Service.Status.OK||!a)return;const pos=new naver.maps.LatLng(+a.y,+a.x);box.innerHTML='';const m=new naver.maps.Map(box,{center:pos,zoom:16,scaleControl:false,mapDataControl:false});new naver.maps.Marker({position:pos,map:m})})};
+document.body.appendChild(sc)}
+
 // 복사·공유
 document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>copy(b.dataset.copy,'복사했어요')));
 $('link').onclick=()=>copy(location.href.split('#')[0],'링크를 복사했어요');
