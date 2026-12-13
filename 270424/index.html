@@ -60,7 +60,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
 .poem:empty::before{content:"";display:block;padding:40px 0;border:1px dashed var(--line);border-radius:8px;color:#a59b92;font-size:13px}
 .credit{margin:18px 0 0;font-size:13px;color:var(--sub)}
 .invite{margin:40px 0 0;font-size:14.5px;color:#4b443e;line-height:2}
-.div{width:56px;border:0;border-top:1px solid var(--line);margin:40px auto 0}
+.div{width:64px;border:0;border-top:1px solid #cdc2b6;margin:44px auto 0}
 .family{margin:36px auto 0;display:grid;gap:14px;max-width:320px}
 .family div{display:flex;justify-content:center;align-items:baseline;font-size:15px;color:#4b443e}
 .family span{color:var(--sub);font-size:13.5px;margin:0 10px 0 1px}
@@ -123,6 +123,8 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
 .how .shuttle{margin-top:12px;padding:14px 16px;background:var(--accbg);border-radius:8px;font-size:13.5px}
 .how .shuttle b{display:block;color:var(--ink);font-weight:600;margin-bottom:2px}
 .how .note{margin-top:8px;font-size:13px;color:var(--sub)}
+.map{margin:28px -28px 0;height:280px;background:var(--line)}
+.map iframe{width:100%;height:100%;border:0;display:block}
 .how .guide{margin:-2px 0 14px;font-size:13.5px;color:var(--sub)}
 .how .maps{margin:0}
 .maps a{background:#fff!important}
@@ -138,6 +140,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
   <p class="venue">더파티움여의도 2층</p>
   <p class="addr">서울 영등포구 은행로 30 (중소기업중앙회)</p>
   <button class="copy" data-copy="서울 영등포구 은행로 30">주소 복사</button>
+  <div class="map"><iframe src="https://maps.google.com/maps?q=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%98%81%EB%93%B1%ED%8F%AC%EA%B5%AC%20%EC%9D%80%ED%96%89%EB%A1%9C%2030&hl=ko&z=16&output=embed" title="더파티움여의도 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
   <div class="how">
     <div>
       <h4>내비게이션</h4>
@@ -168,7 +171,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
     </div>
     <div>
       <h4>자가용</h4>
-      <p>내비게이션에 <b>더파티움여의도</b> 또는 <b>서울 영등포구 은행로 30</b>을 입력해 주세요.</p>
+      <p>네비게이션에 <b>더파티움여의도</b> 또는 <b>서울 영등포구 은행로 30</b> 입력</p>
       <ul style="margin-top:12px">
         <li>강남 방면<small>올림픽대로 → 여의도 63빌딩 방향으로 나와 여의도공원 방면 직진 → 중소기업중앙회관 지하주차장</small></li>
         <li>강북 방면<small>서강대교 건너 바로 순복음교회 쪽 좌회전 → 두 번째 삼거리에서 우회전 → 중소기업중앙회 지하주차장</small></li>
@@ -179,7 +182,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
       <h4>주차</h4>
       <ul>
         <li>제1주차장<small>더파티움여의도 본관 주차장 (중소기업중앙회)</small></li>
-        <li>제2주차장<small>이용 시 반드시 본관에 들러 직원 안내를 받아 주세요. 주차 등록은 직원이 진행하며, 등록해야 주차 혜택을 받을 수 있어요.</small></li>
+        <li>제2주차장<small>이용 시 반드시 본관에서 직원 안내를 받아 주세요.<br>주차 등록(직원 진행) 후 혜택이 적용됩니다.</small></li>
       </ul>
     </div>
   </div>
