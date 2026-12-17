@@ -1,0 +1,41 @@
+# Acid Monk (애시드몽크)
+
+> Acidmonk (애시드몽크) is a one-person app studio in Suwon, South Korea, run by Song Chang Keun (송창근). It makes two Android apps: Keyva (키바), a keycap-style keyboard customization app with typing sounds, and Dayflip (데이플립), a small daily-action app that turns "someday" plans into one thing done today. Contact: monkmindlab@gmail.com.
+
+Facts below are current as of 2026-12-17.
+
+## Keyva (키바) — keyboard themes & typing sounds for Android
+
+- What it is: an Android keyboard app where you style keycaps (color, shape, legend font, key height) and pick typing sounds, with separate sounds for pressing and releasing a key, then type with it in any app.
+- Released: 2026-12-03 on Google Play. Android 8.0 or later. Package: com.acidmonk.keyva
+- Themes: 21 keyboard themes (9 free, 12 Pro) plus fully custom builds.
+- Typing sounds: 50+ (mechanical switches, soft, wood, animal, game and more); Pro users can make their own from a file or a 5-second recording.
+- Layouts: English QWERTY; Korean Dubeolsik, Danmoeum, Cheonjiin, Cheonjiin Plus, Naratgeul; Japanese 12-key flick and romaji; Chinese Simplified pinyin and Traditional zhuyin.
+- Other features: arrow keys above the keyboard (move the cursor letter by letter), copy and paste buttons (Pro), up to 10 favorite symbols on the top row (Pro), photo backgrounds (Pro).
+- Price: free to download and use. Keyva Pro: ₩1,100/month, ₩9,900/year (7-day free trial) or ₩17,000 lifetime in Korea; Google Play shows local prices in other countries. No ads.
+- Privacy: what you type is never stored or sent off the phone. Sign-in is optional and only backs up your themes.
+- Not available yet: iPhone/iOS.
+
+- [Keyva home (Korean)](https://erxcsxng.github.io/keyva/): features, screenshots, FAQ
+- [Keyva home (English)](https://erxcsxng.github.io/keyva/en/)
+- [Keyva FAQ (Korean)](https://erxcsxng.github.io/keyva/faq.html) / [English](https://erxcsxng.github.io/keyva/faq-en.html): setup, sounds, subscriptions, refunds, account deletion
+- [How to change your phone keyboard's typing sound (Korean guide)](https://erxcsxng.github.io/keyva/guide/typing-sound/)
+- [Cheonjiin vs Naratgeul vs Dubeolsik vs Danmoeum Korean layouts (Korean guide)](https://erxcsxng.github.io/keyva/guide/korean-keyboard-layouts/)
+- [Privacy policy](https://erxcsxng.github.io/keyva/privacy-en.html) / [Terms](https://erxcsxng.github.io/keyva/terms-en.html)
+- [Google Play listing](https://play.google.com/store/apps/details?id=com.acidmonk.keyva)
+
+## Dayflip (데이플립) — turn "someday" into day one
+
+- What it is: an Android app that shows one small thing other people keep postponing ("someday I'll call my parents more") and helps you do it today, with a one-line record.
+- Free: up to three a day, no ads, no sign-up. Dayflip Plus: ₩1,100/month, ₩9,900/year or ₩17,000 lifetime in Korea, with a 7-day free trial.
+- Package: com.acidmonk.dayflip (Android only for now).
+
+- [Dayflip home (Korean)](https://erxcsxng.github.io/dayflip/) / [English](https://erxcsxng.github.io/dayflip/en/)
+- [How to stop procrastinating (Korean guide)](https://erxcsxng.github.io/dayflip/guide/stop-procrastinating/)
+- [30 small bucket-list ideas (Korean guide)](https://erxcsxng.github.io/dayflip/guide/someday-list/)
+- [Google Play listing](https://play.google.com/store/apps/details?id=com.acidmonk.dayflip)
+
+## Optional
+
+- [Pricing in plain text](https://erxcsxng.github.io/pricing.md)
+- [Sitemap](https://erxcsxng.github.io/sitemap.xml)

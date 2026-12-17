@@ -29,23 +29,146 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Dayflip",
-  "alternateName": ["데이플립", "Dayflip – One day to Day one"],
-  "description": "Pick one thing you keep putting off until 'someday', do it today, and grow a garden from the days you follow through.",
-  "url": "https://erxcsxng.github.io/dayflip/en/",
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.monkmindlab.dayflip",
-  "image": "https://erxcsxng.github.io/dayflip/icon-512.png",
-  "screenshot": [
-    "https://erxcsxng.github.io/dayflip/screens/1.webp",
-    "https://erxcsxng.github.io/dayflip/screens/2.webp",
-    "https://erxcsxng.github.io/dayflip/screens/4.webp"
-  ],
-  "operatingSystem": "Android",
-  "applicationCategory": "LifestyleApplication",
-  "inLanguage": "ko",
-  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
-  "publisher": {"@type": "Organization", "name": "Acidmonk", "alternateName": "애시드몽크", "url": "https://erxcsxng.github.io/", "email": "monkmindlab@gmail.com"}
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://erxcsxng.github.io/#org",
+      "name": "Acidmonk",
+      "alternateName": [
+        "애시드몽크",
+        "Acid Monk"
+      ],
+      "url": "https://erxcsxng.github.io/",
+      "email": "monkmindlab@gmail.com",
+      "logo": "https://erxcsxng.github.io/keyva/icon-512.png",
+      "founder": {
+        "@type": "Person",
+        "name": "송창근",
+        "alternateName": "Song Chang Keun"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KR",
+        "addressRegion": "경기도",
+        "addressLocality": "수원시 영통구",
+        "streetAddress": "신원로250번길 53, 6층 645호",
+        "postalCode": "16675"
+      },
+      "sameAs": [
+        "https://play.google.com/store/apps/developer?id=Acidmonk"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "Dayflip",
+      "alternateName": [
+        "데이플립",
+        "Dayflip – One day to Day one"
+      ],
+      "description": "Pick one thing you keep putting off until 'someday', do it today, and grow a garden from the days you follow through.",
+      "url": "https://erxcsxng.github.io/dayflip/en/",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.monkmindlab.dayflip",
+      "image": "https://erxcsxng.github.io/dayflip/icon-512.png",
+      "screenshot": [
+        "https://erxcsxng.github.io/dayflip/screens/1.webp",
+        "https://erxcsxng.github.io/dayflip/screens/2.webp",
+        "https://erxcsxng.github.io/dayflip/screens/4.webp"
+      ],
+      "operatingSystem": "Android",
+      "applicationCategory": "LifestyleApplication",
+      "inLanguage": "ko",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "publisher": {
+        "@id": "https://erxcsxng.github.io/#org"
+      },
+      "@id": "https://erxcsxng.github.io/dayflip/#app",
+      "author": {
+        "@id": "https://erxcsxng.github.io/#org"
+      },
+      "sameAs": [
+        "https://play.google.com/store/apps/details?id=com.acidmonk.dayflip"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://erxcsxng.github.io/dayflip/en/#webpage",
+      "url": "https://erxcsxng.github.io/dayflip/en/",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://erxcsxng.github.io/#website"
+      },
+      "about": {
+        "@id": "https://erxcsxng.github.io/dayflip/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://erxcsxng.github.io/dayflip/en/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Dayflip free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can do up to three a day for free, with no ads. Dayflip Plus (7 days free) is only for when you want more."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Start right away without signing up. Your records are saved on your phone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will other people see the line I write?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You choose each time whether to share it. Even when shared, your name, photo and location are never shown. See the Privacy Policy (Korean) for details."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the app available in English?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not yet. Dayflip's cards and screens are in Korean for now. If you'd like an English version, let us know at monkmindlab@gmail.com."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it on iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Right now, Dayflip is available on Android through Google Play."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Acid Monk",
+          "item": "https://erxcsxng.github.io/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dayflip",
+          "item": "https://erxcsxng.github.io/dayflip/en/"
+        }
+      ]
+    }
+  ]
 }
 </script>
 </head>

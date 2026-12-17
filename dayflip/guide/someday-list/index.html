@@ -22,15 +22,73 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "소소한 버킷리스트 30가지 - 미뤄 두기 쉬운 '언젠가' 목록",
-  "inLanguage": "ko",
-  "datePublished": "2026-12-05",
-  "dateModified": "2026-12-05",
-  "image": "https://erxcsxng.github.io/dayflip/og-ko.png",
-  "author": {"@type": "Organization", "name": "Acidmonk", "alternateName": "애시드몽크", "url": "https://erxcsxng.github.io/"},
-  "publisher": {"@type": "Organization", "name": "Acidmonk", "logo": {"@type": "ImageObject", "url": "https://erxcsxng.github.io/dayflip/icon-512.png"}},
-  "mainEntityOfPage": "https://erxcsxng.github.io/dayflip/guide/someday-list/"
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://erxcsxng.github.io/#org",
+      "name": "Acidmonk",
+      "alternateName": [
+        "애시드몽크",
+        "Acid Monk"
+      ],
+      "url": "https://erxcsxng.github.io/",
+      "email": "monkmindlab@gmail.com",
+      "logo": "https://erxcsxng.github.io/keyva/icon-512.png",
+      "founder": {
+        "@type": "Person",
+        "name": "송창근",
+        "alternateName": "Song Chang Keun"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KR",
+        "addressRegion": "경기도",
+        "addressLocality": "수원시 영통구",
+        "streetAddress": "신원로250번길 53, 6층 645호",
+        "postalCode": "16675"
+      },
+      "sameAs": [
+        "https://play.google.com/store/apps/developer?id=Acidmonk"
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "소소한 버킷리스트 30가지 - 미뤄 두기 쉬운 '언젠가' 목록",
+      "inLanguage": "ko",
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "image": "https://erxcsxng.github.io/dayflip/og-ko.png",
+      "author": {
+        "@id": "https://erxcsxng.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://erxcsxng.github.io/#org"
+      },
+      "mainEntityOfPage": "https://erxcsxng.github.io/dayflip/guide/someday-list/",
+      "@id": "https://erxcsxng.github.io/dayflip/guide/someday-list/#article",
+      "about": {
+        "@id": "https://erxcsxng.github.io/dayflip/#app"
+      },
+      "description": "부모님께 안부 전화, 20분 산책, 미뤄 둔 책 한 권. 거창하지 않아서 오히려 계속 미루게 되는 일상 속 소소한 버킷리스트 30가지를 가족, 친구, 몸, 마음, 돈, 배움 등 10가지 주제로 정리했어요."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "데이플립",
+          "item": "https://erxcsxng.github.io/dayflip/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "소소한 버킷리스트 30가지 - 미뤄 두기 쉬운 '언젠가' 목록",
+          "item": "https://erxcsxng.github.io/dayflip/guide/someday-list/"
+        }
+      ]
+    }
+  ]
 }
 </script>
 </head>

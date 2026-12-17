@@ -29,23 +29,146 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "데이플립 (Dayflip)",
-  "alternateName": ["Dayflip", "데이플립"],
-  "description": "미뤄 둔 '언젠가'를 카드로 골라 오늘 해내고, 해낸 하루를 정원에 쌓는 작은 실천 앱",
-  "url": "https://erxcsxng.github.io/dayflip/",
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.monkmindlab.dayflip",
-  "image": "https://erxcsxng.github.io/dayflip/icon-512.png",
-  "screenshot": [
-    "https://erxcsxng.github.io/dayflip/screens/1.webp",
-    "https://erxcsxng.github.io/dayflip/screens/2.webp",
-    "https://erxcsxng.github.io/dayflip/screens/4.webp"
-  ],
-  "operatingSystem": "Android",
-  "applicationCategory": "LifestyleApplication",
-  "inLanguage": "ko",
-  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
-  "publisher": {"@type": "Organization", "name": "Acidmonk", "alternateName": "애시드몽크", "url": "https://erxcsxng.github.io/", "email": "monkmindlab@gmail.com"}
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://erxcsxng.github.io/#org",
+      "name": "Acidmonk",
+      "alternateName": [
+        "애시드몽크",
+        "Acid Monk"
+      ],
+      "url": "https://erxcsxng.github.io/",
+      "email": "monkmindlab@gmail.com",
+      "logo": "https://erxcsxng.github.io/keyva/icon-512.png",
+      "founder": {
+        "@type": "Person",
+        "name": "송창근",
+        "alternateName": "Song Chang Keun"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KR",
+        "addressRegion": "경기도",
+        "addressLocality": "수원시 영통구",
+        "streetAddress": "신원로250번길 53, 6층 645호",
+        "postalCode": "16675"
+      },
+      "sameAs": [
+        "https://play.google.com/store/apps/developer?id=Acidmonk"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "데이플립 (Dayflip)",
+      "alternateName": [
+        "Dayflip",
+        "데이플립"
+      ],
+      "description": "미뤄 둔 '언젠가'를 카드로 골라 오늘 해내고, 해낸 하루를 정원에 쌓는 작은 실천 앱",
+      "url": "https://erxcsxng.github.io/dayflip/",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.monkmindlab.dayflip",
+      "image": "https://erxcsxng.github.io/dayflip/icon-512.png",
+      "screenshot": [
+        "https://erxcsxng.github.io/dayflip/screens/1.webp",
+        "https://erxcsxng.github.io/dayflip/screens/2.webp",
+        "https://erxcsxng.github.io/dayflip/screens/4.webp"
+      ],
+      "operatingSystem": "Android",
+      "applicationCategory": "LifestyleApplication",
+      "inLanguage": "ko",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "publisher": {
+        "@id": "https://erxcsxng.github.io/#org"
+      },
+      "@id": "https://erxcsxng.github.io/dayflip/#app",
+      "author": {
+        "@id": "https://erxcsxng.github.io/#org"
+      },
+      "sameAs": [
+        "https://play.google.com/store/apps/details?id=com.acidmonk.dayflip"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://erxcsxng.github.io/dayflip/#webpage",
+      "url": "https://erxcsxng.github.io/dayflip/",
+      "inLanguage": "ko",
+      "isPartOf": {
+        "@id": "https://erxcsxng.github.io/#website"
+      },
+      "about": {
+        "@id": "https://erxcsxng.github.io/dayflip/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://erxcsxng.github.io/dayflip/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "무료로 쓸 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 하루 세 개까지 무료로 쓸 수 있고, 광고도 없어요. 더 많이 하고 싶을 때만 Dayflip 플러스(7일 무료)를 고르면 돼요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "회원가입이 필요한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 회원가입 없이 바로 시작하고, 내 기록은 휴대폰에 저장돼요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "내가 남긴 한 줄이 다른 사람에게 보이나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "공개할지는 기록할 때마다 직접 골라요. 공개해도 이름, 사진, 사는 곳은 보이지 않아요. 자세한 내용은 개인정보처리방침에 있어요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "어떤 일을 하게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "부모님께 안부 전화 한 통, 퇴근 후 20분 산책, 작은 금액 기부처럼 많은 사람이 '언젠가'로 미뤄 두는 일이에요. 가족, 친구, 사랑, 몸, 마음, 돈, 일, 배움, 쉼, 나눔 열 가지 주제의 카드 500장이 있어요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "아이폰에서도 쓸 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "지금은 안드로이드(Google Play)에서 받을 수 있어요."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "애시드몽크",
+          "item": "https://erxcsxng.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "데이플립",
+          "item": "https://erxcsxng.github.io/dayflip/"
+        }
+      ]
+    }
+  ]
 }
 </script>
 </head>
