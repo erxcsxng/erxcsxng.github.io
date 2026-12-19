@@ -258,9 +258,9 @@ const diff=Math.round((new Date(Y,M,D)-today)/864e5);
 $('dday').innerHTML=diff>0?`결혼식이 <b>${diff}</b>일 남았습니다`:diff==0?'오늘 <b>결혼합니다</b>':'<b>부부가 되었습니다</b>';
 
 // 갤러리
-const pics=['p2','p3','p4','p5','p6','p7'];
-$('thumbs').innerHTML=pics.map((p,i)=>`<button data-i="${i}" aria-label="사진 ${i+1} 크게 보기"><img src="img/${p}.jpg" alt="" loading="lazy"></button>`).join('');
-$('track').innerHTML=pics.map(p=>`<figure><img src="img/${p}.jpg" alt="" loading="lazy"></figure>`).join('');
+const pics=Array.from({length:12},(_,i)=>String(i+1).padStart(3,'0'));
+$('thumbs').innerHTML=pics.map((p,i)=>`<button data-i="${i}" aria-label="사진 ${i+1} 크게 보기"><img src="img/g/${p}_t.jpg" alt="" loading="lazy"></button>`).join('');
+$('track').innerHTML=pics.map(p=>`<figure><img src="img/g/${p}.jpg" alt="" loading="lazy"></figure>`).join('');
 const tr=$('track'),lb=$('lb');let cur=0;
 const go=i=>{cur=(i+pics.length)%pics.length;tr.children[cur].scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});$('cnt').textContent=`${cur+1} / ${pics.length}`};
 $('thumbs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;lb.classList.add('open');document.body.style.overflow='hidden';cur=+b.dataset.i;tr.scrollLeft=tr.clientWidth*cur;$('cnt').textContent=`${cur+1} / ${pics.length}`;$('lbClose').focus()});
