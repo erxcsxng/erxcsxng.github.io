@@ -35,6 +35,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
 .sample{display:block;margin-top:14px;font-size:12px;color:#a59b92}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<link rel="stylesheet" href="vendor/photoswipe.css">
 </head>
 <body>
 
@@ -191,33 +192,17 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
 <style>
 .gal{padding-inline:20px}
 .thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
-.thumbs button{border:0;padding:0;aspect-ratio:3/4;overflow:hidden;background:var(--line);border-radius:2px}
+.thumbs a{display:block;aspect-ratio:3/4;overflow:hidden;background:var(--line);border-radius:2px}
 .thumbs img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
-.thumbs button:hover img{transform:scale(1.03)}
+.thumbs a:hover img{transform:scale(1.03)}
 .hint{margin-top:14px;font-size:12px;color:var(--sub)}
-.lb{position:fixed;inset:0;z-index:50;background:rgba(28,24,21,.96);display:none;flex-direction:column}
-.lb.open{display:flex}
-.lb .bar{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;color:#e9e3dc;font-size:14px}
-.lb .bar button{background:none;border:0;color:#e9e3dc;width:44px;height:44px;font-size:26px;line-height:1}
-.lb .track{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
-.lb .track::-webkit-scrollbar{display:none}
-.lb .track figure{flex:0 0 100%;margin:0;scroll-snap-align:center;display:grid;place-items:center;padding:0 12px}
-.lb .track img{max-width:100%;max-height:calc(100vh - 150px);object-fit:contain}
-.lb .nav{display:flex;justify-content:center;gap:40px;padding:14px 0 24px}
-.lb .nav button{background:none;border:1px solid rgba(233,227,220,.35);color:#e9e3dc;width:44px;height:44px;border-radius:50%;font-size:18px}
 </style>
 <section class="gal">
   <h2>GALLERY</h2>
   <h3>우리의 순간들</h3>
   <div class="thumbs" id="thumbs"></div>
-  <p class="hint">사진을 누르면 크게 볼 수 있어요</p>
+  <p class="hint">사진을 누르면 크게 볼 수 있어요 · 두 번 탭하거나 두 손가락으로 확대</p>
 </section>
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
-  <div class="bar"><span id="cnt"></span><button id="lbClose" aria-label="닫기">×</button></div>
-  <div class="track" id="track"></div>
-  <div class="nav"><button id="prev" aria-label="이전 사진">‹</button><button id="next" aria-label="다음 사진">›</button></div>
-</div>
-
 <style>
 .share{padding-bottom:40px}
 .share .btns{display:grid;gap:8px;max-width:300px;margin:0 auto}
@@ -257,17 +242,10 @@ const now=new Date();const today=new Date(now.getFullYear(),now.getMonth(),now.g
 const diff=Math.round((new Date(Y,M,D)-today)/864e5);
 $('dday').innerHTML=diff>0?`결혼식이 <b>${diff}</b>일 남았습니다`:diff==0?'오늘 <b>결혼합니다</b>':'<b>부부가 되었습니다</b>';
 
-// 갤러리
+// 갤러리 (확대·이동은 PhotoSwipe가 처리)
 const pics=Array.from({length:12},(_,i)=>String(i+1).padStart(3,'0'));
-$('thumbs').innerHTML=pics.map((p,i)=>`<button data-i="${i}" aria-label="사진 ${i+1} 크게 보기"><img src="img/g/${p}_t.jpg" alt="" loading="lazy"></button>`).join('');
-$('track').innerHTML=pics.map(p=>`<figure><img src="img/g/${p}.jpg" alt="" loading="lazy"></figure>`).join('');
-const tr=$('track'),lb=$('lb');let cur=0;
-const go=i=>{cur=(i+pics.length)%pics.length;tr.children[cur].scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});$('cnt').textContent=`${cur+1} / ${pics.length}`};
-$('thumbs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;lb.classList.add('open');document.body.style.overflow='hidden';cur=+b.dataset.i;tr.scrollLeft=tr.clientWidth*cur;$('cnt').textContent=`${cur+1} / ${pics.length}`;$('lbClose').focus()});
-const close=()=>{lb.classList.remove('open');document.body.style.overflow=''};
-$('lbClose').onclick=close;$('prev').onclick=()=>go(cur-1);$('next').onclick=()=>go(cur+1);
-tr.addEventListener('scroll',()=>{const i=Math.round(tr.scrollLeft/tr.clientWidth);if(i!==cur){cur=i;$('cnt').textContent=`${cur+1} / ${pics.length}`}},{passive:true});
-document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key=='Escape')close();if(e.key=='ArrowLeft')go(cur-1);if(e.key=='ArrowRight')go(cur+1)});
+const SZ=[[1429, 2000], [1333, 2000], [1333, 2000], [2000, 1333], [2000, 1333], [1333, 2000], [1333, 2000], [2000, 1333], [1383, 2000], [1320, 2000], [1321, 2000], [1315, 2000]];
+$('thumbs').innerHTML=pics.map((p,i)=>`<a href="img/g/${p}.jpg" data-pswp-width="${SZ[i][0]}" data-pswp-height="${SZ[i][1]}" aria-label="사진 ${i+1} 크게 보기"><img src="img/g/${p}_t.jpg" alt="" loading="lazy"></a>`).join('');
 
 // 지도 아이콘이 없으면 색 사각형으로 대체
 document.querySelectorAll('.maps .ico').forEach(im=>{const f=()=>{const i=document.createElement('i');i.style.background=im.dataset.c;im.replaceWith(i)};if(im.complete&&!im.naturalWidth)f();else im.addEventListener('error',f)});
@@ -284,6 +262,13 @@ document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',(
 $('link').onclick=()=>copy(location.href.split('#')[0],'링크를 복사했어요');
 $('kakao').onclick=async()=>{const url=location.href.split('#')[0];if(navigator.share){try{await navigator.share({title:document.title,url})}catch(e){}}else copy(url,'링크를 복사했어요. 카톡에 붙여 넣어 주세요')};
 }
+</script>
+<script type="module">
+import PhotoSwipeLightbox from './vendor/photoswipe-lightbox.esm.min.js';
+const lb=new PhotoSwipeLightbox({gallery:'#thumbs',children:'a',pswpModule:()=>import('./vendor/photoswipe.esm.min.js'),
+  bgOpacity:.96,padding:{top:40,bottom:40,left:0,right:0},initialZoomLevel:'fit',secondaryZoomLevel:2.5,maxZoomLevel:4,
+  closeTitle:'닫기',zoomTitle:'확대',arrowPrevTitle:'이전 사진',arrowNextTitle:'다음 사진',errorMsg:'사진을 불러오지 못했어요'});
+lb.init();
 </script>
 </body>
 </html>
