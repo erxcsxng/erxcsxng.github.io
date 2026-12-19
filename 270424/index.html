@@ -266,9 +266,9 @@ $('kakao').onclick=async()=>{const url=location.href.split('#')[0];if(navigator.
 <script type="module">
 import PhotoSwipeLightbox from './vendor/photoswipe-lightbox.esm.min.js';
 const lb=new PhotoSwipeLightbox({gallery:'#thumbs',children:'a',pswpModule:()=>import('./vendor/photoswipe.esm.min.js'),
-  bgOpacity:.96,padding:{top:40,bottom:40,left:0,right:0},initialZoomLevel:'fit',secondaryZoomLevel:1,maxZoomLevel:1.5,
+  bgOpacity:.96,padding:{top:40,bottom:40,left:0,right:0},initialZoomLevel:'fit',secondaryZoomLevel:z=>z.fit*2,maxZoomLevel:z=>z.fit*2,
   closeTitle:'닫기',zoomTitle:'확대',arrowPrevTitle:'이전 사진',arrowNextTitle:'다음 사진',errorMsg:'사진을 불러오지 못했어요'});
-lb.init();
+lb.init();window.pswpLightbox=lb;
 </script>
 </body>
 </html>
