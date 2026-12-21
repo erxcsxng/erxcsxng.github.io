@@ -1,9 +1,13 @@
 name: appstore-watch
-# 키바 아이폰 앱이 App Store에 올라왔는지 1시간마다 애플 공개 조회 API로 확인하고, 올라왔으면 사이트에 한 번 반영한다.
-# 반영한 뒤에는 매번 '이미 반영됨'으로 바로 끝난다.
+# 키바 아이폰 앱이 App Store에 올라왔는지 2시간마다 정각(한국 시간 짝수 시: 18시, 20시, … 16시)에 애플 공개 조회 API로 확인하고,
+# 올라왔으면 사이트에 한 번 반영한다. 반영한 뒤에는 매번 '이미 반영됨'으로 바로 끝난다.
+# cron은 UTC 기준: 홀수 시(1,3,…,23시 UTC) = 한국 시간 짝수 시. 이 파일이나 스크립트를 고치면 한 번 바로 돌아 동작을 확인한다.
 on:
   schedule:
-    - cron: '23 * * * *'
+    - cron: '0 1-23/2 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/appstore-watch.yml', '.github/scripts/appstore_live.py']
   workflow_dispatch:
 
 permissions:
