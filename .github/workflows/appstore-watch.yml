@@ -1,0 +1,38 @@
+name: appstore-watch
+# 키바 아이폰 앱이 App Store에 올라왔는지 1시간마다 애플 공개 조회 API로 확인하고, 올라왔으면 사이트에 한 번 반영한다.
+# 반영한 뒤에는 매번 '이미 반영됨'으로 바로 끝난다.
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: appstore-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check App Store and update site
+        run: python3 .github/scripts/appstore_live.py
+      - name: Publish
+        if: hashFiles('changed.txt') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rm changed.txt
+          git config user.name "appstore-watch"
+          git config user.email "appstore-watch@users.noreply.github.com"
+          git add -A
+          git commit -m "키바 아이폰 App Store 출시 반영: App Store 버튼, 출시일, 구조화 데이터"
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+          curl -s -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json' \
+            -d '{"host":"erxcsxng.github.io","key":"6997f4388ae924823e652c045a081ab4","keyLocation":"https://erxcsxng.github.io/6997f4388ae924823e652c045a081ab4.txt","urlList":["https://erxcsxng.github.io/keyva/","https://erxcsxng.github.io/keyva/en/","https://erxcsxng.github.io/llms.txt","https://erxcsxng.github.io/pricing.md"]}' || true
