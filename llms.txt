@@ -1,21 +1,20 @@
 # Acid Monk (애시드몽크)
 
-> Acidmonk (애시드몽크) is a one-person app studio in Suwon, South Korea, run by Song Chang Keun (송창근). It makes two Android apps: Keyva (키바), a keycap-style keyboard customization app with typing sounds, and Dayflip (데이플립), a small daily-action app that turns "someday" plans into one thing done today. Contact: monkmindlab@gmail.com.
+> Acidmonk (애시드몽크) is a one-person app studio in Suwon, South Korea, run by Song Chang Keun (송창근). It makes two apps: Keyva (키바), a keycap-style keyboard customization app with typing sounds (Android, iPhone version in App Store review), and Dayflip (데이플립, Android), a small daily-action app that turns "someday" plans into one thing done today. Contact: monkmindlab@gmail.com.
 
-Facts below are current as of 2026-12-17.
+Facts below are current as of 2026-12-21.
 
-## Keyva (키바) — keyboard themes & typing sounds for Android
+## Keyva (키바) — keyboard themes & typing sounds for Android and iPhone
 
 - Names: Keyva (English), 키바 (Korean), キーバ (Japanese), 奇哇 Keyva (Chinese; 奇哇 is pronounced "qí wā", Cantonese "kei waa"). All refer to the same app by Acidmonk.
-- What it is: an Android keyboard app where you style keycaps (color, shape, legend font, key height) and pick typing sounds, with separate sounds for pressing and releasing a key, then type with it in any app.
-- Released: 2026-12-03 on Google Play. Android 8.0 or later. Package: com.acidmonk.keyva
-- Themes: 21 keyboard themes (9 free, 12 Pro) plus fully custom builds.
-- Typing sounds: 50+ (mechanical switches, soft, wood, animal, game and more); Pro users can make their own from a file or a 5-second recording.
+- What it is: a keyboard app where you style keycaps (color, shape, legend font, key height) and pick typing sounds, with separate sounds for pressing and releasing a key, then type with it in any app.
+- Released: 2026-12-03 on Google Play (Android 8.0 or later, package com.acidmonk.keyva). iPhone version (iOS 15.0 or later) is in App Store review as of 2026-12-21.
+- Themes: 55 keyboard themes (10 free, 45 Pro) plus fully custom builds. Every key color is free; per-key color patterns (gradient, point) and two legend colors are Pro.
+- Typing sounds: 90+ (20 free; real mechanical keyboard recordings, soft, wood, animal, game and more); Pro users can make their own from a file or a recording of up to 5 seconds.
 - Layouts: English QWERTY; Korean Dubeolsik, Danmoeum, Cheonjiin, Cheonjiin Plus, Naratgeul; Japanese 12-key flick and romaji; Chinese Simplified pinyin and Traditional zhuyin.
-- Other features: arrow keys above the keyboard (move the cursor letter by letter), copy and paste buttons (Pro), up to 10 favorite symbols on the top row (Pro), photo backgrounds (Pro).
-- Price: free to download and use. Keyva Pro: ₩1,100/month, ₩9,900/year (7-day free trial) or ₩17,000 lifetime in Korea; Google Play shows local prices in other countries. No ads.
-- Privacy: what you type is never stored or sent off the phone. Sign-in is optional and only backs up your themes.
-- Not available yet: iPhone/iOS.
+- Other features: arrow keys above the keyboard (move the cursor letter by letter), a palette button to switch themes without opening the app, emoji search, light/dark app appearance, copy and paste buttons (Pro), photo backgrounds (Pro), up to 5 saved keyboards (Pro; 1 free).
+- Price: free to download and use. Keyva Pro: ₩1,100/month, ₩9,900/year (7-day free trial) or ₩17,000 lifetime in Korea; the store shows local prices in other countries. No ads.
+- Privacy: what you type is never stored or sent off the phone. On Android, sign-in is optional and only backs up your themes; the iPhone app has no sign-in and sends no personal data.
 
 - [Keyva home (Korean)](https://erxcsxng.github.io/keyva/): features, screenshots, FAQ
 - [Keyva home (English)](https://erxcsxng.github.io/keyva/en/)
