@@ -6,6 +6,7 @@ Facts below are current as of 2026-12-17.
 
 ## Keyva (키바) — keyboard themes & typing sounds for Android
 
+- Names: Keyva (English), 키바 (Korean), キーバ (Japanese), 奇哇 Keyva (Chinese; 奇哇 is pronounced "qí wā", Cantonese "kei waa"). All refer to the same app by Acidmonk.
 - What it is: an Android keyboard app where you style keycaps (color, shape, legend font, key height) and pick typing sounds, with separate sounds for pressing and releasing a key, then type with it in any app.
 - Released: 2026-12-03 on Google Play. Android 8.0 or later. Package: com.acidmonk.keyva
 - Themes: 21 keyboard themes (9 free, 12 Pro) plus fully custom builds.
