@@ -1,14 +1,14 @@
 # Acid Monk (애시드몽크)
 
-> Acidmonk (애시드몽크) is a one-person app studio in Suwon, South Korea, run by Song Chang Keun (송창근). It makes two apps: Keyva (키바), a keycap-style keyboard customization app with typing sounds (Android, iPhone version in App Store review), and Dayflip (데이플립, Android), a small daily-action app that turns "someday" plans into one thing done today. Contact: monkmindlab@gmail.com.
+> Acidmonk (애시드몽크) is a one-person app studio in Suwon, South Korea, run by Song Chang Keun (송창근). It makes two apps: Keyva (키바), a keycap-style keyboard customization app with typing sounds (Android and iPhone), and Dayflip (데이플립, Android), a small daily-action app that turns "someday" plans into one thing done today. Contact: monkmindlab@gmail.com.
 
-Facts below are current as of 2026-12-21.
+Facts below are current as of 2026-12-22.
 
 ## Keyva (키바) — keyboard themes & typing sounds for Android and iPhone
 
 - Names: Keyva (English), 키바 (Korean), キーバ (Japanese), 奇哇 Keyva (Chinese; 奇哇 is pronounced "qí wā", Cantonese "kei waa"). All refer to the same app by Acidmonk.
 - What it is: a keyboard app where you style keycaps (color, shape, legend font, key height) and pick typing sounds, with separate sounds for pressing and releasing a key, then type with it in any app.
-- Released: 2026-12-03 on Google Play (Android 8.0 or later, package com.acidmonk.keyva). iPhone version (iOS 15.0 or later) is in App Store review as of 2026-12-21.
+- Released: 2026-12-03 on Google Play (Android 8.0 or later, package com.acidmonk.keyva). iPhone version released 2026-12-21 on the App Store (iOS 15.0 or later).
 - Themes: 55 keyboard themes (10 free, 45 Pro) plus fully custom builds. Every key color is free; per-key color patterns (gradient, point) and two legend colors are Pro.
 - Typing sounds: 90+ (20 free; real mechanical keyboard recordings, soft, wood, animal, game and more); Pro users can make their own from a file or a recording of up to 5 seconds.
 - Layouts: English QWERTY; Korean Dubeolsik, Danmoeum, Cheonjiin, Cheonjiin Plus, Naratgeul; Japanese 12-key flick and romaji; Chinese Simplified pinyin and Traditional zhuyin.
@@ -23,6 +23,7 @@ Facts below are current as of 2026-12-21.
 - [Cheonjiin vs Naratgeul vs Dubeolsik vs Danmoeum Korean layouts (Korean guide)](https://erxcsxng.github.io/keyva/guide/korean-keyboard-layouts/)
 - [Privacy policy](https://erxcsxng.github.io/keyva/privacy-en.html) / [Terms](https://erxcsxng.github.io/keyva/terms-en.html)
 - [Google Play listing](https://play.google.com/store/apps/details?id=com.acidmonk.keyva)
+- [App Store listing](https://apps.apple.com/app/id6849528275)
 
 ## Dayflip (데이플립) — turn "someday" into day one
 
