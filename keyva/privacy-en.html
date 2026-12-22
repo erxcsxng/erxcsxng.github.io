@@ -96,6 +96,7 @@
       <li>The iPhone app will also send <b>usage statistics</b> to Google Analytics. You can turn this off in Settings.</li>
       <li><b>In-app contact (Contact us and My messages)</b> comes to the iPhone app. Messages are handled the same way as on Android.</li>
       <li>We now state that usage statistics include the product you bought and its price.</li>
+      <li>In Korea, <b>only if you agree</b>, we provide Meta with information used to measure Keyva's own ads. Every feature works without it. (Added December 22, 2026)</li>
     </ul>
   </div>
 
@@ -109,7 +110,7 @@
       <li>The app sends usage statistics, such as which features you used, to Google Analytics. You can turn this off in Settings on both Android and iPhone.</li>
       <li>If you send us a message in the app, we receive the message and device details so we can reply.</li>
       <li>Payments are handled by Google Play and the App Store. We never receive your card or payment details.</li>
-      <li>No ads, and we never sell your information. We don't collect your advertising ID.</li>
+      <li>There are no ads in the app, and we never sell your information. We measure whether a Keyva ad led to an install only in Korea and only if you agree, and only then use your advertising ID.</li>
     </ul>
   </div>
 
@@ -126,9 +127,12 @@
     <tr><th>Year-end 1+1 friend invite (Android, only if you take part)</th><td><b>Buyer</b>: Google Play purchase verification data (purchase token), product type, invite code, app language, and a device token for invite notifications<br><b>Friend</b>: signed-in account identifier, the code used and the benefit period<br>To verify purchases, issue invite codes, grant the benefit and prevent duplicates · Until the benefit period ends (lifetime benefits: until you delete your account)</td></tr>
     <tr><th>Payments</th><td>Payments are handled by Google Play (Android) and the App Store (iPhone). The app only checks on your phone whether you've bought Pro; we never receive your payment details.<br>If you buy while signed in on Android, an <b>irreversibly hashed account identifier</b> is attached to the Google Play purchase so we know which sign-in it belongs to. · While the purchase is active</td></tr>
     <tr><th>Usage statistics (can be turned off)</th><td><b>Features used in the app screens (for example, finishing keyboard setup, applying a theme, changing a sound, viewing Pro, the rating prompt being shown), the product you bought and its price, app instance ID (a random value created per install), device model, OS version, app version, time spent in the app, approximate location estimated from your IP address (country/city level)</b><br>To see which features are used and where people get stuck, so we can improve the app · 14 months from collection</td></tr>
+    <tr><th>Ad measurement (optional, Korea only, with your consent)</th><td><b>Advertising ID (Android advertising ID, iPhone IDFA) and a random identifier created by the Meta SDK, install referrer (Android), app installs and opens, finishing keyboard setup, whether you started a trial, subscription or lifetime purchase (no amounts), IP address, and device information such as model, OS version and app version</b><br>To measure Keyva's ads and choose who sees them · Kept by Meta for up to 2 years (see section 4)</td></tr>
   </table>
   <p>Usage statistics and the device details attached to messages never include <b>what you type, which app you were typing in, clipboard contents, your sign-in email or your advertising ID</b>. The keyboard itself records no statistics; only features used in the app screens are recorded.</p>
   <p><b>Turning off usage statistics</b>: turn off "Send usage statistics" in Settings › About and nothing more is sent.</p>
+  <p>Ad measurement also never includes <b>what you type, which app you were typing in, clipboard contents or your sign-in email</b>, and nothing is measured in the keyboard.</p>
+  <p><b>Turning off ad measurement</b>: turn off "Ad measurement" in Settings › About to withdraw your consent. On iPhone you can also turn it off in your phone's Settings › Privacy &amp; Security › Tracking.</p>
   <p>If you don't sign in, your themes and settings stay only on your phone and we never receive them. They're removed when you uninstall the app. The iPhone app has no sign-in, so it always keeps your themes and settings only on your phone.</p>
   <p>To show "Last used" accounts in Settings, the app keeps up to 4 Google emails you've signed in with on this phone, only on the phone. This list is never backed up or sent anywhere.</p>
   <p><b>Connections without personal information</b>: the app downloads new sound and theme lists and sound files from our website (erxcsxng.github.io, hosted on GitHub Pages). No personal information is sent, but like any website visit, GitHub may keep access logs such as your IP address. On Android, the rating prompt shows translated 5-star reviews that other people posted publicly on Google Play, with only the first letter of the reviewer's name.</p>
@@ -176,7 +180,17 @@
     <tr><th>Retention</th><td>14 months from collection</td></tr>
     <tr><th>How to refuse</th><td>Turn off "Send usage statistics" in Settings. Every feature keeps working.</td></tr>
   </table>
-  <p>If you don't sign in, turn off usage statistics and don't use in-app contact or friend invites, no information is transferred abroad. Every feature works without signing in (except backup).</p>
+  <h3>Ad measurement (provided to a third party, only with your consent)</h3>
+  <table>
+    <tr><th>Recipient</th><td>Meta Platforms, Inc.<br>Contact: <a href="https://www.facebook.com/about/privacy/korea">facebook.com/about/privacy/korea</a></td></tr>
+    <tr><th>Country</th><td>Data centers operated by Meta, in the United States and elsewhere</td></tr>
+    <tr><th>Items</th><td>The ad measurement information in section 2</td></tr>
+    <tr><th>Recipient's purpose</th><td>Measuring Keyva's ads and choosing who sees them, and providing and improving Meta's ads and services</td></tr>
+    <tr><th>When and how</th><td>Sent over an encrypted network after you agree, when you open the app or do the actions in section 2</td></tr>
+    <tr><th>Retention</th><td>Up to 2 years (<a href="https://www.facebook.com/legal/terms/businesstools">Meta Business Tools Terms</a>)</td></tr>
+    <tr><th>How to refuse</th><td>Don't agree, or turn off "Ad measurement" in Settings. Every feature keeps working.</td></tr>
+  </table>
+  <p>If you don't sign in, turn off usage statistics, don't agree to ad measurement and don't use in-app contact or friend invites, no information is transferred abroad. Every feature works without signing in (except backup).</p>
 
   <h2>5. Deleting your account and data</h2>
   <ul>
@@ -197,7 +211,7 @@
   <p>All transfers are encrypted (TLS), and access rules make sure only you can read and write your backup. A message thread can only be opened with a secret key stored on the phone that sent it. We don't look at backup contents unless it's necessary.</p>
 
   <h2>8. Children</h2>
-  <p>Sign-in and backup, in-app contact and friend invites are not intended for children under 14 (or the minimum age in your country). If we learn that such a child's information was collected without guardian consent, we delete it promptly.</p>
+  <p>Sign-in and backup, in-app contact, friend invites and ad measurement are not intended for children under 14 (or the minimum age in your country). If we learn that such a child's information was collected without guardian consent, we delete it promptly.</p>
 
   <h2>9. Contact</h2>
   <table>
