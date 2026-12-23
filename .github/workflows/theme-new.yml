@@ -1,0 +1,40 @@
+name: theme-new
+# 키바 테마의 NEW 뱃지를 처음 나온 날부터 7일 뒤에 끈다. 매일 한국 시간 0시 5분과, 카탈로그가 바뀔 때마다 돈다.
+on:
+  schedule:
+    - cron: '5 15 * * *'
+  push:
+    branches: [main]
+    paths: ['keyva/sounds/catalog.json', '.github/workflows/theme-new.yml', '.github/scripts/theme_new.py']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: theme-new
+  cancel-in-progress: false
+
+jobs:
+  badge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Turn off expired NEW badges
+        run: python3 .github/scripts/theme_new.py
+      - name: Publish
+        if: hashFiles('changed.txt') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rm changed.txt
+          git config user.name "keyva-theme-new"
+          git config user.email "keyva-theme-new@users.noreply.github.com"
+          git add keyva/sounds/catalog.json keyva/sounds/theme-dates.json
+          git commit -m "키바 테마 NEW 뱃지 정리 (나온 지 7일)"
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
