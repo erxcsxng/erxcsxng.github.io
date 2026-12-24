@@ -95,7 +95,7 @@
     <ul>
       <li>The iPhone app adds <b>optional sign-in with Apple or Google</b> to back up your themes. With the same Google account, Android and iPhone share the same backup.</li>
       <li>When you delete an account you signed in to with Apple on iPhone, we <b>also revoke the Sign in with Apple connection</b>.</li>
-      <li>From app version 1.24 you can use <b>clipboard history (only if you turn it on) and saved phrases</b>. These texts are stored only on your phone and are never sent to us. See section 1 for details.</li>
+      <li>From app version 1.24 you can use <b>clipboard history (only if you turn it on) and saved phrases</b>. Clipboard history is stored only on your phone. Phrases are saved to the account you sign in with, so you can use them on a new phone. See section 1 for details.</li>
       <li>Section 1 now spells out <b>what the keyboard remembers only on your phone</b> to improve conversion and typo fixing: candidates you pick in Japanese and Chinese and, from version 1.24, typo fixes you undo.</li>
       <li>The changes from December 30, 2026 (iPhone usage statistics and in-app contact, ad measurement and more) are in the <a href="privacy-en-20261230.html">previous policy</a> and are carried over unchanged into this one.</li>
     </ul>
@@ -106,7 +106,7 @@
   <div class="box"><b>At a glance</b>
     <ul>
       <li>What you type never leaves your phone. The keyboard remembers only the candidates you pick in Japanese and Chinese and the typo fixes you undo, on your phone; nothing else you type is stored. This is the same on Android and iPhone.</li>
-      <li>Clipboard history is kept only if you turn it on. It is stored only on your phone, as are your saved phrases, and we never receive either.</li>
+      <li>Clipboard history is kept only if you turn it on, and only on your phone. Phrases are saved to the account you sign in with.</li>
       <li>Sign-in is optional. Sign in with Google on Android, or with Apple or Google on iPhone, and your themes are backed up to your account so you can use them on a new phone.</li>
       <li>The app sends usage statistics, such as which features you used and whether you used the keyboard that day (Android only), to Google Analytics. You can turn this off in Settings on both Android and iPhone.</li>
       <li>If you send us a message in the app, we receive the message and device details so we can reply.</li>
@@ -129,16 +129,16 @@
   <h3>Clipboard history and phrases (from version 1.24)</h3>
   <ul>
     <li><b>Clipboard history</b> (optional, off by default): when on, the app stores texts you copied so you can insert them again, up to 3 on the free plan and 30 with Pro. On iPhone, only texts you copy or paste with Keyva are stored. On Android, texts that another app marks as sensitive, such as passwords, are not stored.</li>
-    <li><b>Phrases</b> (optional): texts you write yourself to reuse often.</li>
-    <li><b>Where they are stored</b>: only on your phone. They are never sent to us and are not part of the theme backup, even if you sign in. If your phone's own backup (Google or iCloud) is on, they may be included in it; we cannot see that backup.</li>
-    <li><b>Deletion</b>: clipboard texts you haven't pinned are deleted automatically once a day has passed, the next time the keyboard or app opens. Pinned texts and phrases stay until you delete them. Turning clipboard history off deletes all of it, including pinned texts, and removing the app also deletes your phrases.</li>
+    <li><b>Phrases</b> (optional): texts you write yourself to reuse often. You need to sign in to add them.</li>
+    <li><b>Where they are stored</b>: clipboard history stays only on your phone; it is never sent to us or backed up to your account. Phrases are stored on your phone and in the account you sign in with, and access rules let only you read and write them. If your phone's own backup (Google or iCloud) is on, they may be included in it; we cannot see that backup.</li>
+    <li><b>Deletion</b>: clipboard texts you haven't pinned are deleted automatically once a day has passed, the next time the keyboard or app opens. Pinned texts and phrases stay until you delete them. Turning clipboard history off deletes all of it, including pinned texts, and removing the app also deletes the phrases on your phone. Phrases saved to your account are deleted when you delete them or delete your account.</li>
   </ul>
 
   <h2>2. Information we process and why</h2>
   <table>
     <tr><th>Category</th><td><b>What</b> · Why · How long</td></tr>
     <tr><th>Sign-in (optional)</th><td><b>Android: Google account email, name and account identifier<br>iPhone: Apple or Google account email and account identifier</b> (if you choose Hide My Email with Apple, the relay address Apple creates)<br>To sign you in and link your backup · Until you delete your account</td></tr>
-    <tr><th>Theme backup (only if signed in)</th><td><b>Themes you made (colors, sounds, names), keyboard settings, photos you chose as backgrounds, sounds you made (up to 1 second)</b><br>To restore them on a new phone or after reinstalling · Until you delete your account</td></tr>
+    <tr><th>Backup (only if signed in)</th><td><b>Themes you made (colors, sounds, names), keyboard settings, photos you chose as backgrounds, sounds you made (up to 1 second), phrases (from version 1.24)</b><br>To restore them on a new phone or after reinstalling · Until you delete your account</td></tr>
     <tr><th>In-app contact (only when you send a message)</th><td><b>Your message and its translation, message type, app language, device model, OS version, app version, plan (Free or Pro), keyboard status, and, on Android, a device token for reply notifications</b><br>To answer you and deliver replies in the app (and by notification on Android) · Deleted automatically once the inquiry is resolved (see below)<br>To prevent abuse, we keep <b>an irreversibly hashed value of your IP address</b>, deleted automatically within an hour after 2 hours.</td></tr>
     <tr><th>Year-end 1+1 friend invite (Android, only if you take part)</th><td><b>Buyer</b>: Google Play purchase verification data (purchase token), product type, invite code, app language, and a device token for invite notifications<br><b>Friend</b>: signed-in account identifier, the code used and the benefit period<br>To verify purchases, issue invite codes, grant the benefit and prevent duplicates · Until the benefit period ends (lifetime benefits: until you delete your account)</td></tr>
     <tr><th>Payments</th><td>Payments are handled by Google Play (Android) and the App Store (iPhone). The app only checks on your phone whether you've bought Pro; we never receive your payment details.<br>If you buy while signed in on Android, an <b>irreversibly hashed account identifier</b> is attached to the Google Play purchase so we know which sign-in it belongs to. · While the purchase is active</td></tr>
@@ -207,7 +207,7 @@
     <tr><th>Retention</th><td>Up to 2 years (<a href="https://www.facebook.com/legal/terms/businesstools">Meta Business Tools Terms</a>)</td></tr>
     <tr><th>How to refuse</th><td>Don't agree, or turn off "Ad measurement" in Settings. Every feature keeps working.</td></tr>
   </table>
-  <p>If you don't sign in, turn off usage statistics, don't agree to ad measurement and don't use in-app contact or friend invites, no information is transferred abroad. Every feature works without signing in (except backup).</p>
+  <p>If you don't sign in, turn off usage statistics, don't agree to ad measurement and don't use in-app contact or friend invites, no information is transferred abroad. Every feature works without signing in (except backup and phrases).</p>
 
   <h2>5. Deleting your account and data</h2>
   <ul>
