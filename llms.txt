@@ -18,6 +18,7 @@ Facts below are current as of 2026-12-26 (Keyva 1.24).
 
 - [Keyva home (Korean)](https://erxcsxng.github.io/keyva/): features, screenshots, FAQ
 - [Keyva home (English)](https://erxcsxng.github.io/keyva/en/)
+- Keyva home in other languages: [日本語](https://erxcsxng.github.io/keyva/ja/) · [繁體中文](https://erxcsxng.github.io/keyva/zh-hant/) · [简体中文](https://erxcsxng.github.io/keyva/zh-hans/) · [Español](https://erxcsxng.github.io/keyva/es/) · [Português (Brasil)](https://erxcsxng.github.io/keyva/pt-br/) · [Français](https://erxcsxng.github.io/keyva/fr/)
 - [Keyva FAQ (Korean)](https://erxcsxng.github.io/keyva/faq.html) / [English](https://erxcsxng.github.io/keyva/faq-en.html): setup, sounds, subscriptions, refunds, account deletion
 - [How to change your phone keyboard's typing sound (Korean guide)](https://erxcsxng.github.io/keyva/guide/typing-sound/)
 - [Cheonjiin vs Naratgeul vs Dubeolsik vs Danmoeum Korean layouts (Korean guide)](https://erxcsxng.github.io/keyva/guide/korean-keyboard-layouts/)

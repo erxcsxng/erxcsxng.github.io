@@ -15,20 +15,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/"/>
   </url>
   <url>
-    <loc>https://erxcsxng.github.io/keyva/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://erxcsxng.github.io/keyva/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://erxcsxng.github.io/keyva/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/"/>
-  </url>
-  <url>
-    <loc>https://erxcsxng.github.io/keyva/en/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://erxcsxng.github.io/keyva/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://erxcsxng.github.io/keyva/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/"/>
-  </url>
-  <url>
     <loc>https://erxcsxng.github.io/dayflip/</loc>
     <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://erxcsxng.github.io/dayflip/"/>
@@ -75,5 +61,109 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://erxcsxng.github.io/keyva/terms.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://erxcsxng.github.io/keyva/terms-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/terms.html"/>
+  </url>
+  <url>
+    <loc>https://erxcsxng.github.io/keyva/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://erxcsxng.github.io/keyva/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erxcsxng.github.io/keyva/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://erxcsxng.github.io/keyva/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://erxcsxng.github.io/keyva/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://erxcsxng.github.io/keyva/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://erxcsxng.github.io/keyva/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://erxcsxng.github.io/keyva/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://erxcsxng.github.io/keyva/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/"/>
+  </url>
+  <url>
+    <loc>https://erxcsxng.github.io/keyva/en/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://erxcsxng.github.io/keyva/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erxcsxng.github.io/keyva/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://erxcsxng.github.io/keyva/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://erxcsxng.github.io/keyva/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://erxcsxng.github.io/keyva/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://erxcsxng.github.io/keyva/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://erxcsxng.github.io/keyva/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://erxcsxng.github.io/keyva/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/"/>
+  </url>
+  <url>
+    <loc>https://erxcsxng.github.io/keyva/ja/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://erxcsxng.github.io/keyva/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erxcsxng.github.io/keyva/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://erxcsxng.github.io/keyva/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://erxcsxng.github.io/keyva/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://erxcsxng.github.io/keyva/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://erxcsxng.github.io/keyva/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://erxcsxng.github.io/keyva/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://erxcsxng.github.io/keyva/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/"/>
+  </url>
+  <url>
+    <loc>https://erxcsxng.github.io/keyva/zh-hant/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://erxcsxng.github.io/keyva/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erxcsxng.github.io/keyva/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://erxcsxng.github.io/keyva/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://erxcsxng.github.io/keyva/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://erxcsxng.github.io/keyva/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://erxcsxng.github.io/keyva/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://erxcsxng.github.io/keyva/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://erxcsxng.github.io/keyva/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/"/>
+  </url>
+  <url>
+    <loc>https://erxcsxng.github.io/keyva/zh-hans/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://erxcsxng.github.io/keyva/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erxcsxng.github.io/keyva/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://erxcsxng.github.io/keyva/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://erxcsxng.github.io/keyva/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://erxcsxng.github.io/keyva/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://erxcsxng.github.io/keyva/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://erxcsxng.github.io/keyva/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://erxcsxng.github.io/keyva/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/"/>
+  </url>
+  <url>
+    <loc>https://erxcsxng.github.io/keyva/es/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://erxcsxng.github.io/keyva/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erxcsxng.github.io/keyva/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://erxcsxng.github.io/keyva/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://erxcsxng.github.io/keyva/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://erxcsxng.github.io/keyva/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://erxcsxng.github.io/keyva/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://erxcsxng.github.io/keyva/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://erxcsxng.github.io/keyva/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/"/>
+  </url>
+  <url>
+    <loc>https://erxcsxng.github.io/keyva/pt-br/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://erxcsxng.github.io/keyva/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erxcsxng.github.io/keyva/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://erxcsxng.github.io/keyva/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://erxcsxng.github.io/keyva/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://erxcsxng.github.io/keyva/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://erxcsxng.github.io/keyva/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://erxcsxng.github.io/keyva/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://erxcsxng.github.io/keyva/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/"/>
+  </url>
+  <url>
+    <loc>https://erxcsxng.github.io/keyva/fr/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://erxcsxng.github.io/keyva/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erxcsxng.github.io/keyva/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://erxcsxng.github.io/keyva/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://erxcsxng.github.io/keyva/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://erxcsxng.github.io/keyva/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://erxcsxng.github.io/keyva/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://erxcsxng.github.io/keyva/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://erxcsxng.github.io/keyva/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/"/>
   </url>
 </urlset>
