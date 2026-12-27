@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/assets/lang.js"></script>
 <title>奇哇 Keyva - 键盘皮肤美化・机械键盘打字音效 App</title>
 <meta name="description" content="奇哇（Keyva）是一款键盘美化 App：100+ 款键盘皮肤、50+ 种机械键盘打字音效，键帽颜色、形状、3D 键帽和背光都能按喜好自定义。支持滑动复制粘贴、错字纠正、单手模式，以及拼音、注音、英文、日文、韩文键盘。不会保存你输入的文字。">
 <link rel="canonical" href="https://erxcsxng.github.io/keyva/zh-hans/">
@@ -14,7 +15,7 @@
 <link rel="alternate" hreflang="es" href="https://erxcsxng.github.io/keyva/es/">
 <link rel="alternate" hreflang="pt-BR" href="https://erxcsxng.github.io/keyva/pt-br/">
 <link rel="alternate" hreflang="fr" href="https://erxcsxng.github.io/keyva/fr/">
-<link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/">
+<link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/en/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Acid Monk">
 <meta property="og:locale" content="zh_CN">
@@ -45,7 +46,7 @@
       ],
       "url": "https://erxcsxng.github.io/",
       "email": "monkmindlab@gmail.com",
-      "logo": "https://erxcsxng.github.io/keyva/icon-512.png",
+      "logo": "https://erxcsxng.github.io/assets/acidmonk-logo-512.png",
       "founder": {
         "@type": "Person",
         "name": "송창근",
@@ -117,7 +118,7 @@
         "Fixes typos from hitting the neighboring key (English, Korean, Japanese)",
         "One-handed mode (left or right), text shortcuts",
         "Korean Dubeolsik, Danmoeum, Cheonjiin, Cheonjiin Plus, Naratgeul",
-        "English QWERTY, Japanese 12-key flick and romaji, Chinese Simplified pinyin and Traditional zhuyin",
+        "English QWERTY, T9 and Dvorak; Japanese 12-key flick, romaji and GODAN; Simplified Chinese pinyin (QWERTY, 9-key) and handwriting; Traditional Chinese zhuyin, pinyin and handwriting",
         "Photo backgrounds (Pro)",
         "Never stores or sends what you type, no ads"
       ],
@@ -221,8 +222,8 @@
 </head>
 <body class="app-keyva">
 <div class="top">
-  <a class="home" href="/en/">Acid Monk</a>
-  <details class="langs"><summary>🌐 简体中文</summary><nav aria-label="Language"><a href="/keyva/" hreflang="ko" lang="ko">한국어</a><a href="/keyva/en/" hreflang="en" lang="en">English</a><a href="/keyva/ja/" hreflang="ja" lang="ja">日本語</a><a href="/keyva/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/keyva/zh-hans/" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">简体中文</a><a href="/keyva/es/" hreflang="es" lang="es">Español</a><a href="/keyva/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/keyva/fr/" hreflang="fr" lang="fr">Français</a></nav></details>
+  <a class="home" href="/en/"><picture><source srcset="/assets/acidmonk-logo-white.png" media="(prefers-color-scheme:dark)"><img src="/assets/acidmonk-logo-black.png" alt="Acid Monk" width="138" height="17" style="display:block"></picture></a>
+  <details class="langs"><summary>🌐 简体中文</summary><nav aria-label="Language"><a href="/keyva/en/" hreflang="en" lang="en">English</a><a href="/keyva/" hreflang="ko" lang="ko">한국어</a><a href="/keyva/ja/" hreflang="ja" lang="ja">日本語</a><a href="/keyva/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/keyva/zh-hans/" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">简体中文</a><a href="/keyva/es/" hreflang="es" lang="es">Español</a><a href="/keyva/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/keyva/fr/" hreflang="fr" lang="fr">Français</a></nav></details>
 </div>
 
 <main class="wrap">
@@ -275,7 +276,7 @@
         <tr><th scope="row">上架</th><td>Android：2026 年 12 月 3 日 Google Play（Android 8.0 以上）<br>iPhone：2026 年 12 月 21 日 App Store（iOS 15.0 以上）</td></tr>
         <tr><th scope="row">键盘皮肤</th><td>100+ 款（免费 15 款）＋自己组装的自定义键盘，包括 3D 键帽和按下会发光的背光皮肤</td></tr>
         <tr><th scope="row">打字音效</th><td>50+ 种（免费 10+ 种），从真实机械键盘录音到果冻键帽 ASMR。按下和松开的声音可分别设置，也能自制</td></tr>
-        <tr><th scope="row">键盘布局</th><td>简体中文拼音、繁体中文注音、英文 QWERTY、日文（12 键／QWERTY）、韩文</td></tr>
+        <tr><th scope="row">键盘布局</th><td>简体中文（全键盘拼音／九键拼音／手写）、繁体中文（注音／拼音／手写）、英文（QWERTY／T9／Dvorak）、日文（12 键／QWERTY／GODAN）、韩文</td></tr>
         <tr><th scope="row">App 语言</th><td>简体中文、繁体中文、英文、日文、韩文</td></tr>
         <tr><th scope="row">价格</th><td>免费。奇哇 Pro 提供包月、包年（7 天免费试用）和永久方案，商店会显示当地价格</td></tr>
         <tr><th scope="row">广告</th><td>无</td></tr>
@@ -288,11 +289,11 @@
     <h2 id="feat-h">键盘美化，细致到每个细节</h2>
     <p class="section-lead">直接套用皮肤也行，一个一个按键自己调也行。改了马上就会出现在键盘上。</p>
     <div class="grid three">
-      <div class="card"><div class="ico" aria-hidden="true">🎨</div><h3>专属键帽</h3><p>普通键、功能键、强调键的颜色，字符颜色，立体／平面、圆角／方角键帽都能选。按键颜色全部免费。</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🎨</div><h3>专属键帽</h3><p>普通键、功能键、强调键的颜色，文字颜色和大小，立体／平面、圆角／方角键帽都能选。按键颜色全部免费。</p></div>
       <div class="card"><div class="ico" aria-hidden="true">🌈</div><h3>每个键不同颜色</h3><p>让按键颜色渐变晕开，或只点选想要的按键上色。字符也能分成两种颜色（配色为 Pro）。</p></div>
       <div class="card"><div class="ico" aria-hidden="true">🔊</div><h3>50+ 种机械键盘音效</h3><p>从真实机械键盘录音到软糯的声音应有尽有。按下和松开可以分别选。免费 10+ 种。</p></div>
       <div class="card"><div class="ico" aria-hidden="true">🎙️</div><h3>自制打字音</h3><p>上传音频或录 5 秒，做出独一无二的打字音（Pro）。</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">⌨️</div><h3>熟悉的布局，5 种语言</h3><p>拼音、注音、英文 QWERTY、日文、韩文键盘都支持。</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">⌨️</div><h3>熟悉的布局，5 种语言</h3><p>拼音、注音、手写、英文 QWERTY／T9／Dvorak、日文、韩文键盘都支持。</p></div>
       <div class="card"><div class="ico" aria-hidden="true">✂️</div><h3>滑动复制粘贴</h3><p>和电脑一样，滑动选中后在同一个界面复制、粘贴。也有 ← → 方向键。复制粘贴免费。</p></div>
       <div class="card"><div class="ico" aria-hidden="true">✅</div><h3>误触错字自动纠正</h3><p>按到旁边按键的错字会自动纠正（英文、日文、韩文），按一次删除键就能撤销。还有单手模式。</p></div>
       <div class="card"><div class="ico" aria-hidden="true">💡</div><h3>3D 键帽和背光</h3><p>立体的 3D 键帽，加上每按一下就发光的背光皮肤。在手机上感受机械键盘的氛围。</p></div>
@@ -303,9 +304,9 @@
 
   <section aria-labelledby="sound-h">
     <h2 id="sound-h">你喜欢哪种声音？</h2>
-    <p class="section-lead">机械键盘声、软糯声，甚至动物声。按分类试听再挑选。</p>
+    <p class="section-lead">从机械轴体声、软糯的 ASMR 到旋律音。按种类试听再挑选。</p>
     <ul class="chips">
-      <li>轴体</li><li>机械</li><li>软糯</li><li>木质</li><li>清脆</li><li>沙沙</li><li>动物</li><li>游戏</li>
+      <li>线性轴</li><li>段落轴</li><li>点击轴</li><li>静电容·复古</li><li>ASMR</li><li>旋律</li>
     </ul>
   </section>
 

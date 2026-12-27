@@ -73,7 +73,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://erxcsxng.github.io/keyva/es/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://erxcsxng.github.io/keyva/pt-br/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://erxcsxng.github.io/keyva/fr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/en/"/>
   </url>
   <url>
     <loc>https://erxcsxng.github.io/keyva/en/</loc>
@@ -86,7 +86,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://erxcsxng.github.io/keyva/es/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://erxcsxng.github.io/keyva/pt-br/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://erxcsxng.github.io/keyva/fr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/en/"/>
   </url>
   <url>
     <loc>https://erxcsxng.github.io/keyva/ja/</loc>
@@ -99,7 +99,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://erxcsxng.github.io/keyva/es/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://erxcsxng.github.io/keyva/pt-br/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://erxcsxng.github.io/keyva/fr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/en/"/>
   </url>
   <url>
     <loc>https://erxcsxng.github.io/keyva/zh-hant/</loc>
@@ -112,7 +112,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://erxcsxng.github.io/keyva/es/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://erxcsxng.github.io/keyva/pt-br/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://erxcsxng.github.io/keyva/fr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/en/"/>
   </url>
   <url>
     <loc>https://erxcsxng.github.io/keyva/zh-hans/</loc>
@@ -125,7 +125,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://erxcsxng.github.io/keyva/es/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://erxcsxng.github.io/keyva/pt-br/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://erxcsxng.github.io/keyva/fr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/en/"/>
   </url>
   <url>
     <loc>https://erxcsxng.github.io/keyva/es/</loc>
@@ -138,7 +138,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://erxcsxng.github.io/keyva/es/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://erxcsxng.github.io/keyva/pt-br/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://erxcsxng.github.io/keyva/fr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/en/"/>
   </url>
   <url>
     <loc>https://erxcsxng.github.io/keyva/pt-br/</loc>
@@ -151,7 +151,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://erxcsxng.github.io/keyva/es/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://erxcsxng.github.io/keyva/pt-br/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://erxcsxng.github.io/keyva/fr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/en/"/>
   </url>
   <url>
     <loc>https://erxcsxng.github.io/keyva/fr/</loc>
@@ -164,6 +164,6 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://erxcsxng.github.io/keyva/es/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://erxcsxng.github.io/keyva/pt-br/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://erxcsxng.github.io/keyva/fr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/en/"/>
   </url>
 </urlset>

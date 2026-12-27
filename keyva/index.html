@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/assets/lang.js"></script>
 <meta name="google-site-verification" content="mlbyxBN4Y4aytEFEbUPDbuNUzX4X2lrt2GbR2L3nOk4" />
 <title>키바(Keyva) - 키보드 꾸미기·키보드 테마 앱 | 기계식 키보드 타건음</title>
 <meta name="description" content="키바(Keyva)는 키보드 테마 100종+와 기계식 키보드 타건음 50종+로 키캡 색·모양·3D·백라이트까지 내 취향대로 꾸미는 키보드 앱이에요. 드래그 복사·붙여넣기, 옆 키 오타 수정, 한 손 모드, 두벌식·천지인·나랏글·단모음과 일본어·중국어 자판을 지원하고, 입력한 글자는 저장하지 않아요.">
@@ -15,7 +16,7 @@
 <link rel="alternate" hreflang="es" href="https://erxcsxng.github.io/keyva/es/">
 <link rel="alternate" hreflang="pt-BR" href="https://erxcsxng.github.io/keyva/pt-br/">
 <link rel="alternate" hreflang="fr" href="https://erxcsxng.github.io/keyva/fr/">
-<link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/">
+<link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/en/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Acid Monk 애시드몽크">
 <meta property="og:locale" content="ko_KR">
@@ -47,7 +48,7 @@
       ],
       "url": "https://erxcsxng.github.io/",
       "email": "monkmindlab@gmail.com",
-      "logo": "https://erxcsxng.github.io/keyva/icon-512.png",
+      "logo": "https://erxcsxng.github.io/assets/acidmonk-logo-512.png",
       "founder": {
         "@type": "Person",
         "name": "송창근",
@@ -122,7 +123,7 @@
         "옆 키를 잘못 누른 오타 자동 수정 (한국어·영어·일본어)",
         "한 손 모드(왼손·오른손), 줄임말 자동 바꾸기",
         "한글 두벌식·단모음·천지인·천지인 플러스·나랏글",
-        "영어 QWERTY, 일본어 12키 플릭·로마자, 중국어 간체 병음·번체 주음",
+        "영어 QWERTY·T9·Dvorak, 일본어 12키 플릭·로마자·GODAN, 중국어 간체 병음(QWERTY·9키)·필기, 번체 주음·병음·필기",
         "사진 배경 (Pro)",
         "입력한 글자 저장·전송 안 함, 광고 없음"
       ],
@@ -278,8 +279,8 @@
 </head>
 <body class="app-keyva">
 <div class="top">
-  <a class="home" href="/">Acid Monk</a>
-  <details class="langs"><summary>🌐 한국어</summary><nav aria-label="Language"><a href="/keyva/" hreflang="ko" lang="ko" aria-current="page">한국어</a><a href="/keyva/en/" hreflang="en" lang="en">English</a><a href="/keyva/ja/" hreflang="ja" lang="ja">日本語</a><a href="/keyva/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/keyva/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/keyva/es/" hreflang="es" lang="es">Español</a><a href="/keyva/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/keyva/fr/" hreflang="fr" lang="fr">Français</a></nav></details>
+  <a class="home" href="/"><picture><source srcset="/assets/acidmonk-logo-white.png" media="(prefers-color-scheme:dark)"><img src="/assets/acidmonk-logo-black.png" alt="Acid Monk" width="138" height="17" style="display:block"></picture></a>
+  <details class="langs"><summary>🌐 한국어</summary><nav aria-label="Language"><a href="/keyva/en/" hreflang="en" lang="en">English</a><a href="/keyva/" hreflang="ko" lang="ko" aria-current="page">한국어</a><a href="/keyva/ja/" hreflang="ja" lang="ja">日本語</a><a href="/keyva/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/keyva/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/keyva/es/" hreflang="es" lang="es">Español</a><a href="/keyva/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/keyva/fr/" hreflang="fr" lang="fr">Français</a></nav></details>
 </div>
 
 <main class="wrap">
@@ -324,7 +325,7 @@
 
   <section aria-labelledby="facts-h">
     <h2 id="facts-h">키바 한눈에 보기</h2>
-    <p class="section-lead">키바(Keyva)는 애시드몽크가 만든 키보드 꾸미기 앱이에요. 키캡 색·모양·각인 폰트와 타건음(키를 누를 때와 뗄 때 나는 소리)을 직접 골라 실제 키보드로 쓰고, 입력한 글자는 저장하거나 휴대폰 밖으로 보내지 않아요. 일본에서는 キーバ, 중화권에서는 奇哇 Keyva라는 이름으로 나와요.</p>
+    <p class="section-lead">키바(Keyva)는 애시드몽크가 만든 키보드 꾸미기 앱이에요. 키캡 색·모양·글자 크기와 타건음(키를 누를 때와 뗄 때 나는 소리)을 직접 골라 실제 키보드로 쓰고, 입력한 글자는 저장하거나 휴대폰 밖으로 보내지 않아요. 일본에서는 キーバ, 중화권에서는 奇哇 Keyva라는 이름으로 나와요.</p>
     <table class="facts">
       <caption>2026년 12월 28일 기준 (안드로이드 1.26)</caption>
       <tbody>
@@ -332,7 +333,7 @@
         <tr><th scope="row">출시</th><td>안드로이드: 2026년 12월 3일 Google Play 출시 (안드로이드 8.0 이상)<br>아이폰: 2026년 12월 21일 App Store 출시 (iOS 15.0 이상)</td></tr>
         <tr><th scope="row">키보드 테마</th><td>100종+ (무료 15종) + 직접 조립하는 커스텀. 3D 키캡, 누를 때 빛나는 백라이트 테마 포함</td></tr>
         <tr><th scope="row">타건음</th><td>50종+ (무료 10종+). 실제 기계식 키보드 녹음부터 젤리 키캡 ASMR까지. 누를 때·뗄 때 소리를 따로 고르고, 내 소리도 만들 수 있어요</td></tr>
-        <tr><th scope="row">자판</th><td>한국어 두벌식·단모음·천지인·천지인 플러스·나랏글, 영어 QWERTY, 일본어 12키 플릭·로마자, 중국어 간체 병음·번체 주음</td></tr>
+        <tr><th scope="row">자판</th><td>한국어 두벌식·단모음·천지인·천지인 플러스·나랏글, 영어 QWERTY·T9·Dvorak, 일본어 12키 플릭·로마자·GODAN, 중국어 간체 병음(QWERTY·9키)·필기, 번체 주음·병음·필기</td></tr>
         <tr><th scope="row">가격</th><td>무료. 키바 Pro는 월 2,900원, 연 14,900원(7일 무료 체험), 평생권 24,900원 (한국 스토어 기준, 다른 나라는 스토어에 현지 가격으로 표시)</td></tr>
         <tr><th scope="row">광고</th><td>없음</td></tr>
         <tr><th scope="row">개인정보</th><td>입력한 글자는 저장·전송하지 않음. 로그인은 선택(안드로이드, 테마 백업용)</td></tr>
@@ -344,11 +345,11 @@
     <h2 id="feat-h">키보드 꾸미기, 이만큼 세심하게</h2>
     <p class="section-lead">테마를 고르기만 해도 되고, 키 하나하나 직접 바꿔도 돼요. 바꾸는 즉시 키보드에 보여요.</p>
     <div class="grid three">
-      <div class="card"><div class="ico" aria-hidden="true">🎨</div><h3>나만의 키캡</h3><p>기본 키·기능 키·강조 키 색, 글자 각인 색과 폰트, 입체/평면, 둥근/각진 키캡 모양까지 골라요. 키 색은 모두 무료예요.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🎨</div><h3>나만의 키캡</h3><p>기본 키·기능 키·강조 키 색, 글자 색과 크기, 입체/평면, 둥근/각진 키캡 모양까지 골라요. 키 색은 모두 무료예요.</p></div>
       <div class="card"><div class="ico" aria-hidden="true">🌈</div><h3>키마다 다른 색</h3><p>키 색을 그라데이션으로 번지게 하거나, 원하는 키만 톡톡 눌러 물들여요. 글자 색도 두 가지로 나눠 칠해요. (배색은 Pro)</p></div>
       <div class="card"><div class="ico" aria-hidden="true">🔊</div><h3>기계식 키보드 타건음 50종+</h3><p>실제 기계식 키보드 녹음부터 몽글몽글한 소리까지. 누를 때와 뗄 때 소리를 따로 고를 수 있어요. 무료로 10종 이상 써요.</p></div>
       <div class="card"><div class="ico" aria-hidden="true">🎙️</div><h3>직접 만드는 타건음</h3><p>사운드 파일을 올리거나 5초 녹음으로 세상에 하나뿐인 타건음을 만들어요. (Pro)</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">⌨️</div><h3>익숙한 자판, 4개 언어</h3><p>두벌식·단모음·천지인·천지인 플러스·나랏글과 영어 QWERTY, 일본어(12키 플릭·로마자), 중국어(간체 병음·번체 주음)까지. 천지인 계열과 나랏글은 가운데 정렬도 돼요.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">⌨️</div><h3>익숙한 자판, 4개 언어</h3><p>두벌식·단모음·천지인·천지인 플러스·나랏글과 영어 QWERTY·T9·Dvorak, 일본어(12키 플릭·로마자·GODAN), 중국어(병음·주음·필기)까지. 천지인 계열과 나랏글은 가운데 정렬도 돼요.</p></div>
       <div class="card"><div class="ico" aria-hidden="true">✂️</div><h3>드래그해서 바로 복붙</h3><p>PC처럼 드래그해서 고르고 복사·붙여넣기까지 한 화면에서 끝내요. ← → 화살표 키도 있어요. 복붙은 무료예요.</p></div>
       <div class="card"><div class="ico" aria-hidden="true">✅</div><h3>옆 키 오타는 알아서</h3><p>옆 키를 잘못 누른 오타를 알아서 고쳐요(한국어·영어·일본어). 원치 않으면 지우기 한 번으로 되돌려요. 한 손 모드와 줄임말 바꾸기도 있어요.</p></div>
       <div class="card"><div class="ico" aria-hidden="true">💡</div><h3>3D 키캡과 백라이트</h3><p>입체감 있는 3D 키캡에, 누를 때마다 빛이 퍼지는 백라이트 테마까지. 실제 기계식 키보드 감성을 폰에서 그대로.</p></div>
@@ -359,9 +360,9 @@
 
   <section aria-labelledby="sound-h">
     <h2 id="sound-h">어떤 소리를 좋아하세요?</h2>
-    <p class="section-lead">기계식 키보드 소리, 말랑한 소리, 동물 소리까지. 카테고리별로 들어 보고 골라요.</p>
+    <p class="section-lead">기계식 스위치부터 말랑한 ASMR, 멜로디까지. 종류별로 들어 보고 골라요.</p>
     <ul class="chips">
-      <li>스위치</li><li>기계식</li><li>말랑</li><li>목재</li><li>맑은</li><li>바스락</li><li>동물</li><li>게임</li>
+      <li>리니어</li><li>택타일</li><li>클릭</li><li>무접점·빈티지</li><li>ASMR</li><li>멜로디</li>
     </ul>
   </section>
 

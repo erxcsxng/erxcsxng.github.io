@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/assets/lang.js"></script>
 <title>キーバ（Keyva）- キーボードきせかえ・メカニカル打鍵音アプリ</title>
 <meta name="description" content="キーバ（Keyva）は、キーボードのきせかえテーマ100種以上とメカニカルキーボードの打鍵音50種以上で、キーキャップの色・形・3D・バックライトまで自分好みにできるキーボードアプリです。なぞってコピペ、誤タップ修正、片手モード、日本語12キーフリック・ローマ字入力に対応。入力した文字は保存しません。">
 <link rel="canonical" href="https://erxcsxng.github.io/keyva/ja/">
@@ -14,7 +15,7 @@
 <link rel="alternate" hreflang="es" href="https://erxcsxng.github.io/keyva/es/">
 <link rel="alternate" hreflang="pt-BR" href="https://erxcsxng.github.io/keyva/pt-br/">
 <link rel="alternate" hreflang="fr" href="https://erxcsxng.github.io/keyva/fr/">
-<link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/">
+<link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/en/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Acid Monk">
 <meta property="og:locale" content="ja_JP">
@@ -45,7 +46,7 @@
       ],
       "url": "https://erxcsxng.github.io/",
       "email": "monkmindlab@gmail.com",
-      "logo": "https://erxcsxng.github.io/keyva/icon-512.png",
+      "logo": "https://erxcsxng.github.io/assets/acidmonk-logo-512.png",
       "founder": {
         "@type": "Person",
         "name": "송창근",
@@ -117,7 +118,7 @@
         "Fixes typos from hitting the neighboring key (English, Korean, Japanese)",
         "One-handed mode (left or right), text shortcuts",
         "Korean Dubeolsik, Danmoeum, Cheonjiin, Cheonjiin Plus, Naratgeul",
-        "English QWERTY, Japanese 12-key flick and romaji, Chinese Simplified pinyin and Traditional zhuyin",
+        "English QWERTY, T9 and Dvorak; Japanese 12-key flick, romaji and GODAN; Simplified Chinese pinyin (QWERTY, 9-key) and handwriting; Traditional Chinese zhuyin, pinyin and handwriting",
         "Photo backgrounds (Pro)",
         "Never stores or sends what you type, no ads"
       ],
@@ -221,8 +222,8 @@
 </head>
 <body class="app-keyva">
 <div class="top">
-  <a class="home" href="/en/">Acid Monk</a>
-  <details class="langs"><summary>🌐 日本語</summary><nav aria-label="Language"><a href="/keyva/" hreflang="ko" lang="ko">한국어</a><a href="/keyva/en/" hreflang="en" lang="en">English</a><a href="/keyva/ja/" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="/keyva/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/keyva/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/keyva/es/" hreflang="es" lang="es">Español</a><a href="/keyva/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/keyva/fr/" hreflang="fr" lang="fr">Français</a></nav></details>
+  <a class="home" href="/en/"><picture><source srcset="/assets/acidmonk-logo-white.png" media="(prefers-color-scheme:dark)"><img src="/assets/acidmonk-logo-black.png" alt="Acid Monk" width="138" height="17" style="display:block"></picture></a>
+  <details class="langs"><summary>🌐 日本語</summary><nav aria-label="Language"><a href="/keyva/en/" hreflang="en" lang="en">English</a><a href="/keyva/" hreflang="ko" lang="ko">한국어</a><a href="/keyva/ja/" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="/keyva/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/keyva/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/keyva/es/" hreflang="es" lang="es">Español</a><a href="/keyva/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/keyva/fr/" hreflang="fr" lang="fr">Français</a></nav></details>
 </div>
 
 <main class="wrap">
@@ -275,7 +276,7 @@
         <tr><th scope="row">リリース</th><td>Android：2026年12月3日 Google Play（Android 8.0以上）<br>iPhone：2026年12月21日 App Store（iOS 15.0以上）</td></tr>
         <tr><th scope="row">きせかえテーマ</th><td>100種以上（無料15種）＋自分で組み立てるカスタム。3Dキーキャップ、押すと光るバックライトのテーマも</td></tr>
         <tr><th scope="row">打鍵音</th><td>50種以上（無料10種以上）。本物のメカニカルキーボードの録音からゼリーキーキャップASMRまで。押す音・離す音を別々に選べて、自作もできます</td></tr>
-        <tr><th scope="row">キー配列</th><td>日本語12キーフリック・ローマ字（QWERTY）、英語QWERTY、中国語（簡体字ピンイン・繁体字注音）、韓国語</td></tr>
+        <tr><th scope="row">キー配列</th><td>日本語12キーフリック・ローマ字（QWERTY）・GODAN、英語QWERTY・T9・Dvorak、中国語（簡体字：ピンイン・9キー・手書き／繁体字：注音・ピンイン・手書き）、韓国語</td></tr>
         <tr><th scope="row">アプリの言語</th><td>日本語・英語・韓国語・中国語</td></tr>
         <tr><th scope="row">料金</th><td>無料。キーバ Proは月額・年額（7日間無料体験）・買い切り。価格はストアに現地通貨で表示</td></tr>
         <tr><th scope="row">広告</th><td>なし</td></tr>
@@ -288,11 +289,11 @@
     <h2 id="feat-h">すみずみまで、自分好みに</h2>
     <p class="section-lead">テーマを選ぶだけでも、キーをひとつずつ変えてもOK。変えたらすぐキーボードに反映されます。</p>
     <div class="grid three">
-      <div class="card"><div class="ico" aria-hidden="true">🎨</div><h3>自分だけのキーキャップ</h3><p>基本キー・機能キー・アクセントキーの色、刻印の色、立体／平面、丸い／角ばったキーキャップまで選べます。キーの色はすべて無料。</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🎨</div><h3>自分だけのキーキャップ</h3><p>基本キー・機能キー・アクセントキーの色、文字の色とサイズ、立体／平面、丸い／角ばったキーキャップまで選べます。キーの色はすべて無料。</p></div>
       <div class="card"><div class="ico" aria-hidden="true">🌈</div><h3>キーごとに違う色</h3><p>キーの色をグラデーションでにじませたり、好きなキーだけタップして染めたり。文字色も2色に分けられます（配色はPro）。</p></div>
       <div class="card"><div class="ico" aria-hidden="true">🔊</div><h3>メカニカル打鍵音50種以上</h3><p>本物のメカニカルキーボードの録音から、ぷにぷにの音まで。押す音と離す音を別々に選べます。10種以上は無料。</p></div>
       <div class="card"><div class="ico" aria-hidden="true">🎙️</div><h3>打鍵音を自作</h3><p>音声ファイルを読み込むか5秒録音して、世界にひとつの打鍵音を作れます（Pro）。</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">⌨️</div><h3>なじみの配列で4言語</h3><p>日本語12キーフリック・ローマ字、英語QWERTY、中国語（ピンイン・注音）、韓国語の配列に対応。</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">⌨️</div><h3>なじみの配列で4言語</h3><p>日本語12キーフリック・ローマ字・GODAN、英語QWERTY・T9・Dvorak、中国語（ピンイン・注音・手書き）、韓国語の配列に対応。</p></div>
       <div class="card"><div class="ico" aria-hidden="true">✂️</div><h3>なぞってコピペ</h3><p>パソコンのように、なぞって選択してコピー＆ペーストまでひと画面で。← →の矢印キーもあります。コピペは無料。</p></div>
       <div class="card"><div class="ico" aria-hidden="true">✅</div><h3>誤タップはおまかせ</h3><p>となりのキーを押してしまった打ち間違いを自動で直します（日本語・英語・韓国語）。削除キー1回で元に戻せます。片手モードも。</p></div>
       <div class="card"><div class="ico" aria-hidden="true">💡</div><h3>3Dキーキャップとバックライト</h3><p>立体感のある3Dキーキャップに、押すたびに光が広がるバックライトのテーマ。メカニカルキーボードの雰囲気をスマホで。</p></div>
@@ -303,9 +304,9 @@
 
   <section aria-labelledby="sound-h">
     <h2 id="sound-h">どんな音が好きですか？</h2>
-    <p class="section-lead">メカニカルキーボードの音、やわらかい音、動物の音まで。カテゴリごとに聴いて選べます。</p>
+    <p class="section-lead">メカニカルスイッチの音からやわらかいASMR、メロディまで。種類ごとに聴いて選べます。</p>
     <ul class="chips">
-      <li>スイッチ</li><li>メカニカル</li><li>やわらか</li><li>ウッド</li><li>クリア</li><li>カサカサ</li><li>動物</li><li>ゲーム</li>
+      <li>リニア</li><li>タクタイル</li><li>クリッキー</li><li>無接点・ビンテージ</li><li>ASMR</li><li>メロディ</li>
     </ul>
   </section>
 

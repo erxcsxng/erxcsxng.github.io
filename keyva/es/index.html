@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/assets/lang.js"></script>
 <title>Keyva: temas de teclado a medida y sonidos de teclado mecánico</title>
 <meta name="description" content="Keyva es una app para personalizar el teclado del móvil: más de 100 temas de teclado y más de 50 sonidos de teclado mecánico, con teclas 3D, retroiluminación, colores por tecla, copiar y pegar arrastrando, corrección de erratas y modo a una mano. No guarda nada de lo que escribes.">
 <link rel="canonical" href="https://erxcsxng.github.io/keyva/es/">
@@ -14,7 +15,7 @@
 <link rel="alternate" hreflang="es" href="https://erxcsxng.github.io/keyva/es/">
 <link rel="alternate" hreflang="pt-BR" href="https://erxcsxng.github.io/keyva/pt-br/">
 <link rel="alternate" hreflang="fr" href="https://erxcsxng.github.io/keyva/fr/">
-<link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/">
+<link rel="alternate" hreflang="x-default" href="https://erxcsxng.github.io/keyva/en/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Acid Monk">
 <meta property="og:locale" content="es_ES">
@@ -45,7 +46,7 @@
       ],
       "url": "https://erxcsxng.github.io/",
       "email": "monkmindlab@gmail.com",
-      "logo": "https://erxcsxng.github.io/keyva/icon-512.png",
+      "logo": "https://erxcsxng.github.io/assets/acidmonk-logo-512.png",
       "founder": {
         "@type": "Person",
         "name": "송창근",
@@ -117,7 +118,7 @@
         "Fixes typos from hitting the neighboring key (English, Korean, Japanese)",
         "One-handed mode (left or right), text shortcuts",
         "Korean Dubeolsik, Danmoeum, Cheonjiin, Cheonjiin Plus, Naratgeul",
-        "English QWERTY, Japanese 12-key flick and romaji, Chinese Simplified pinyin and Traditional zhuyin",
+        "English QWERTY, T9 and Dvorak; Japanese 12-key flick, romaji and GODAN; Simplified Chinese pinyin (QWERTY, 9-key) and handwriting; Traditional Chinese zhuyin, pinyin and handwriting",
         "Photo backgrounds (Pro)",
         "Never stores or sends what you type, no ads"
       ],
@@ -221,8 +222,8 @@
 </head>
 <body class="app-keyva">
 <div class="top">
-  <a class="home" href="/en/">Acid Monk</a>
-  <details class="langs"><summary>🌐 Español</summary><nav aria-label="Language"><a href="/keyva/" hreflang="ko" lang="ko">한국어</a><a href="/keyva/en/" hreflang="en" lang="en">English</a><a href="/keyva/ja/" hreflang="ja" lang="ja">日本語</a><a href="/keyva/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/keyva/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/keyva/es/" hreflang="es" lang="es" aria-current="page">Español</a><a href="/keyva/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/keyva/fr/" hreflang="fr" lang="fr">Français</a></nav></details>
+  <a class="home" href="/en/"><picture><source srcset="/assets/acidmonk-logo-white.png" media="(prefers-color-scheme:dark)"><img src="/assets/acidmonk-logo-black.png" alt="Acid Monk" width="138" height="17" style="display:block"></picture></a>
+  <details class="langs"><summary>🌐 Español</summary><nav aria-label="Language"><a href="/keyva/en/" hreflang="en" lang="en">English</a><a href="/keyva/" hreflang="ko" lang="ko">한국어</a><a href="/keyva/ja/" hreflang="ja" lang="ja">日本語</a><a href="/keyva/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/keyva/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/keyva/es/" hreflang="es" lang="es" aria-current="page">Español</a><a href="/keyva/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/keyva/fr/" hreflang="fr" lang="fr">Français</a></nav></details>
 </div>
 
 <main class="wrap">
@@ -275,7 +276,7 @@
         <tr><th scope="row">Lanzamiento</th><td>Android: 3 de diciembre de 2026 en Google Play (Android 8.0 o superior)<br>iPhone: 21 de diciembre de 2026 en el App Store (iOS 15.0 o superior)</td></tr>
         <tr><th scope="row">Temas de teclado</th><td>Más de 100 (15 gratis), además de tus propios diseños, con teclas 3D y temas retroiluminados</td></tr>
         <tr><th scope="row">Sonidos</th><td>Más de 50 (más de 10 gratis), desde grabaciones de teclados mecánicos reales hasta ASMR de teclas de gelatina. Sonido distinto al pulsar y al soltar, y puedes crear el tuyo</td></tr>
-        <tr><th scope="row">Distribuciones</th><td>QWERTY (mantén pulsada una tecla para á, é, ñ, ü…), coreano, japonés y chino</td></tr>
+        <tr><th scope="row">Distribuciones</th><td>QWERTY (mantén pulsada una tecla para á, é, ñ, ü…), T9 y Dvorak en inglés, coreano, japonés y chino</td></tr>
         <tr><th scope="row">Idioma de la app</th><td>Inglés, coreano, japonés y chino (en dispositivos en español la app se muestra en inglés)</td></tr>
         <tr><th scope="row">Precio</th><td>Gratis. Keyva Pro: mensual, anual (7 días de prueba gratis) o de por vida; la tienda muestra el precio en tu moneda</td></tr>
         <tr><th scope="row">Anuncios</th><td>Ninguno</td></tr>
@@ -288,7 +289,7 @@
     <h2 id="feat-h">Personaliza cada detalle</h2>
     <p class="section-lead">Elige un tema hecho o ajusta cada tecla tú mismo. Cada cambio se ve al instante en el teclado.</p>
     <div class="grid three">
-      <div class="card"><div class="ico" aria-hidden="true">🎨</div><h3>Tus propias teclas</h3><p>Colores para teclas normales, de función y de acento, color de las letras, teclas en relieve o planas, redondas o cuadradas. Todos los colores de tecla son gratis.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🎨</div><h3>Tus propias teclas</h3><p>Colores para teclas normales, de función y de acento, color y tamaño de las letras, teclas en relieve o planas, redondas o cuadradas. Todos los colores de tecla son gratis.</p></div>
       <div class="card"><div class="ico" aria-hidden="true">🌈</div><h3>Un color para cada tecla</h3><p>Funde los colores en un degradado o toca solo las teclas que quieras teñir. También puedes usar dos colores de letra (los patrones son Pro).</p></div>
       <div class="card"><div class="ico" aria-hidden="true">🔊</div><h3>Más de 50 sonidos mecánicos</h3><p>Desde grabaciones de teclados mecánicos reales hasta sonidos suaves y blanditos. Elige un sonido para pulsar y otro para soltar. Más de 10 son gratis.</p></div>
       <div class="card"><div class="ico" aria-hidden="true">🎙️</div><h3>Crea tu propio sonido</h3><p>Sube un archivo de audio o graba 5 segundos y crea un sonido que nadie más tiene (Pro).</p></div>
@@ -303,9 +304,9 @@
 
   <section aria-labelledby="sound-h">
     <h2 id="sound-h">¿Qué sonido te gusta?</h2>
-    <p class="section-lead">Sonidos de teclado mecánico, sonidos suaves e incluso de animales. Escúchalos por categorías y elige tu favorito.</p>
+    <p class="section-lead">Interruptores mecánicos, ASMR suave e incluso melodías. Escúchalos por tipo y elige tu favorito.</p>
     <ul class="chips">
-      <li>Interruptor</li><li>Mecánico</li><li>Suave</li><li>Madera</li><li>Nítido</li><li>Crujiente</li><li>Animales</li><li>Juegos</li>
+      <li>Lineal</li><li>Táctil</li><li>Clicky</li><li>Topre y vintage</li><li>ASMR</li><li>Melodía</li>
     </ul>
   </section>
 
