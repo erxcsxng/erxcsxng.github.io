@@ -17,7 +17,7 @@ function draw(id,lay,live){
 // 백라이트: 누른 키에서 물결처럼 퍼진다. 거리·속도·잔광은 앱의 값
 function Glow(kb,rain){
   const mk=c=>{const e=document.createElement('canvas');e.className=c;kb.append(e);return e};
-  const a=mk('gl'),b=mk('gtop'),ca=a.getContext('2d'),cb=b.getContext('2d'),W=kb.offsetWidth,H=kb.offsetHeight,S=1.5;
+  const a=mk('gl'),b=mk('gtop'),ca=a.getContext('2d'),cb=b.getContext('2d'),W=kb.offsetWidth,H=kb.offsetHeight,S=.5;
   a.width=b.width=W*S;a.height=b.height=H*S;ca.scale(S,S);
   const at=k=>{let x=k.offsetWidth/2,y=k.offsetHeight/2,e=k;while(e&&e!=kb){x+=e.offsetLeft;y+=e.offsetTop;e=e.offsetParent}return {x,y}};
   const ks=$$('.key',kb).map(k=>({k,...at(k),w:k.offsetWidth})),U=W/10,RH=62,rgb=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16)),c1=[63,107,255],c2=[190,70,255];
@@ -31,7 +31,7 @@ function Glow(kb,rain){
         if(v>best){best=v;const m=Math.min(1,d/re*1.25);col=rain?hue(r.h+d/re*.7):c1.map((c,i)=>Math.round(c+(c2[i]-c)*m))}}
       lv=Math.min(1,lv);
       if(lv>.015){const R=Math.max(52,s.w*.72),g=ca.createRadialGradient(s.x,s.y,4,s.x,s.y,R);g.addColorStop(0,`rgba(${col},${lv})`);g.addColorStop(.5,`rgba(${col},${lv*.75})`);g.addColorStop(1,`rgba(${col},0)`);ca.fillStyle=g;ca.fillRect(s.x-R,s.y-R,R*2,R*2)}
-      const q=Math.round(lv*12),c=q?`color-mix(in srgb,rgb(${col.map(v=>Math.round(v+(255-v)*.45))}) ${q/12*100}%,var(--kl))`:'';
+      const q=Math.round(lv*6),c=q?`color-mix(in srgb,rgb(${col.map(v=>Math.round((v+(255-v)*.45)/24)*24)}) ${Math.round(q/6*100)}%,var(--kl))`:'';
       if(lit.get(s.k)!=c){lit.set(s.k,c);s.k.firstElementChild.style.color=c}
     }
     cb.clearRect(0,0,b.width,b.height);cb.drawImage(a,0,0);
@@ -58,7 +58,7 @@ function hangul(a){
 
 // 폰
 const esc=s=>s.replace(/[&<]/g,c=>c=='&'?'&amp;':'&lt;');
-let sent=[],typed=[];
+let sent=[],typed=[],chatF=0;
 const SB='<svg viewBox="0 0 62 18"><path d="M0 12h3v5H0zM5 9h3v8H5zM10 6h3v11h-3zM15 2h3v15h-3z"/><path d="M31 4c3 0 5.700 1.100 7.700 3l-1.800 1.900A8.500 8.500 0 0 0 31 6.600c-2.300 0-4.300.8-5.900 2.300L23.300 7A11 11 0 0 1 31 4zm0 5c1.700 0 3.100.6 4.200 1.600L31 15.500l-4.200-4.900A6.200 6.200 0 0 1 31 9z"/><rect x="42" y="3" width="17" height="12" rx="3.500"/><path d="M60 7h2v4h-2z"/></svg>';
 const phone=os=>`<div class="kbox" data-w="444" data-h="900" style="width:444px"><div class="ph ${os}"><div class="scr"><div class="sb"><b>9:41</b>${SB}</div><div class="who"><i></i>Keyva</div><div class="msgs"></div><div class="inp"></div>${draw(st.theme,os+st.kb,1)}<div class="nav" style="background:${th(st.theme).plate}"></div></div></div></div>`;
 const chat=()=>{const [a,b,ph]=T.m,t=hangul(typed);
@@ -68,7 +68,8 @@ const write=k=>{
   if(!$('.inp'))return;const t=k.textContent.trim();
   if(k.classList.contains('acc')){const s=hangul(typed).trim();if(s)sent=[...sent,s].slice(-4);typed=[]}
   else if(t=='⌫')typed.pop();else if(k.classList.contains('space')||/^空/.test(t))typed.push(' ');
-  else if(/^[^\s⇧]$/.test(t)&&t!='←'&&t!='→')typed.push(t);else return;chat();
+  else if(/^[^\s⇧]$/.test(t)&&t!='←'&&t!='→')typed.push(t);else return;
+  cancelAnimationFrame(chatF);chatF=requestAnimationFrame(chat);
 };
 
 // 무대: 크게 / 폰에서
@@ -109,20 +110,31 @@ let ac,idx=0;const raw={},buf={};
 const load=n=>raw[n]??=Promise.all(['d','d2','d3','d4','u'].map(v=>fetch(`/keyva/home/s/${n}_${v}.wav`).then(r=>r.arrayBuffer())));
 KB.S.forEach(s=>load(s.id).catch(()=>{delete raw[s.id]}));
 const ready=n=>buf[n]??=load(n).then(a=>Promise.all(a.map(b=>ac.decodeAudioData(b.slice(0))))).then(a=>buf[n]=a).catch(()=>{delete buf[n];delete raw[n]});
-const wake=()=>{if(!ac){ac=new (window.AudioContext||webkitAudioContext)({latencyHint:'interactive'});KB.S.forEach(s=>ready(s.id))}if(ac.state!='running')ac.resume()};
+const prep=async()=>{if(ac)return;ac=new (window.AudioContext||webkitAudioContext)({latencyHint:'interactive'});await ready(st.snd);for(const s of KB.S)await ready(s.id)};
+const wake=()=>{if(!ac)prep();if(ac.state!='running')ac.resume()};
+// 첫 누름이 늦지 않게 화면이 뜨면 바로 소리를 풀어 둔다
+addEventListener('load',()=>setTimeout(prep,150));
 const out=(b,g)=>{const s=ac.createBufferSource(),v=ac.createGain();s.buffer=b;v.gain.value=g;s.connect(v).connect(ac.destination);s.start()};
 async function play(up){
   wake();const n=st.snd;let b=buf[n];if(!Array.isArray(b)){if(up)return;await ready(n);b=buf[n];if(!Array.isArray(b))return}
   if(up)out(b[4],.7);else out(b[idx++%4],1);
 }
 // 아이폰은 손을 뗄 때 비로소 소리가 열린다
-addEventListener('touchend',()=>{if(ac&&ac.state!='running')ac.resume()},{passive:true});
+for(const t of['touchend','pointerup','keydown'])addEventListener(t,()=>{if(ac&&ac.state!='running')ac.resume()},{passive:true,capture:true});
 const tick=()=>{play();setTimeout(()=>play(1),110)};
 
 // 누르기: 손가락·마우스와 컴퓨터 자판. 소리를 맨 먼저 낸다
-const dn=k=>{play();k.classList.add('down');glow.get(k.closest('.kb'))?.(k);write(k)},up=k=>{if(k.classList.contains('down')){k.classList.remove('down');play(1)}};
+const dn=k=>{play();clearTimeout(k.tm);k.at=performance.now();k.classList.add('down');glow.get(k.closest('.kb'))?.(k);write(k)};
+// 톡 치고 바로 떼도 눌린 모습과 뗄 때 소리가 살도록 잠깐은 눌러 둔다
+const up=k=>{if(!k.classList.contains('down'))return;clearTimeout(k.tm);const f=()=>{k.classList.remove('down');play(1)},w=55-(performance.now()-k.at);w>0?k.tm=setTimeout(f,w):f()};
+// 키 사이 틈을 눌러도 가장 가까운 키가 눌린다
+const near=e=>{const k=e.target.closest('.key');if(k)return k;const kb=e.target.closest('.kb');if(!kb)return;
+  let b,m=14;for(const q of $$('.key',kb)){const r=q.getBoundingClientRect(),d=Math.hypot(Math.max(r.left-e.clientX,0,e.clientX-r.right),Math.max(r.top-e.clientY,0,e.clientY-r.bottom));if(d<m){m=d;b=q}}return b};
 const held=new Map();
-stage.addEventListener('pointerdown',e=>{const k=e.target.closest('.key');if(k){held.set(e.pointerId,k);dn(k)}});
+stage.addEventListener('pointerdown',e=>{if(e.button)return;const k=near(e);if(k){held.set(e.pointerId,k);dn(k)}});
+// 누른 키에 초점이 남으면 컴퓨터 자판의 스페이스가 그 키를 누른다
+stage.addEventListener('mousedown',e=>e.preventDefault());
+addEventListener('click',e=>{if(e.detail&&e.target.closest('.tw,.ch,.seg'))document.activeElement.blur()});
 stage.addEventListener('contextmenu',e=>e.preventDefault());
 for(const t of['pointerup','pointercancel'])addEventListener(t,e=>{
   const k=held.get(e.pointerId);if(!k)return;held.delete(e.pointerId);up(k);
@@ -132,16 +144,18 @@ const Q='QWERTYUIOPASDFGHJKLZXCVBNM',K=s=>[...s].map(c=>'Key'+c);
 const Z=[...'1234567890'].map(d=>'Digit'+d).concat('Minus',K('QWERTYUIOPASDFGHJKL'),'Semicolon',K('ZXCVBNM'),'Comma','Period','Slash');
 const el=c=>{
   const kb=$('.kb',stage),q=s=>$$(s,kb);
-  if(c=='Backspace')return q('.key').find(k=>k.textContent.trim()=='⌫');if(c=='Enter')return q('.key.acc')[0];
+  if(c=='Space')return q('.key.space')[0];if(c=='Backspace')return q('.key').find(k=>k.textContent.trim()=='⌫');if(c=='Enter')return q('.key.acc')[0];
   if(st.kb=='zht')return q('.key.zy')[Z.indexOf(c)];if(!/^Key/.test(c))return;
   const i=Q.indexOf(c[3]),j=q('.key.cj');return st.kb=='ja'?j[i%j.length]:q('.key.l')[i];
 };
 const kd={};
 addEventListener('keydown',e=>{
   if(e.ctrlKey||e.metaKey||e.altKey||lm.contains(e.target))return;
-  const f=e.target.closest?.('.key');if(e.code=='Enter'&&!f&&e.target!=document.body)return;
+  const f=e.target.closest?.('.key');if(/^(Enter|Space)$/.test(e.code)&&!f&&e.target!=document.body)return;
+  // 키보드가 보일 때만 스페이스로 친다. 안 보이면 원래대로 화면이 내려간다
+  if(e.code=='Space'){const r=stage.getBoundingClientRect();if(r.bottom<80||r.top>innerHeight-80)return}
   const k=f&&/^(Enter|Space)$/.test(e.code)?f:el(e.code);
-  if(k){if(!e.repeat){kd[e.code]=k;dn(k)}if(f)e.preventDefault()}
+  if(k){if(!e.repeat){kd[e.code]=k;dn(k)}if(f||/^(Space|Backspace|Slash)$/.test(e.code))e.preventDefault()}
 });
 addEventListener('keyup',e=>{if(kd[e.code]){up(kd[e.code]);delete kd[e.code]}});
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();scrollTo({top:0,behavior:'smooth'})}});
