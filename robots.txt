@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /keyva/go/
 
 Sitemap: https://erxcsxng.github.io/sitemap.xml
