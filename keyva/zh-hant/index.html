@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/assets/lang.js"></script>
+<script>try{if(localStorage.getItem('keyva-mode')=='dark')document.documentElement.dataset.m='dark'}catch(e){}</script>
 <title>奇哇 Keyva - 鍵盤主題美化・機械鍵盤打字音效 App</title>
-<meta name="description" content="奇哇（Keyva）是一款鍵盤美化 App：100+ 款鍵盤主題、50+ 種機械鍵盤打字音效，鍵帽顏色、形狀、3D 鍵帽和背光都能依照喜好自訂。支援滑動複製貼上、錯字修正、單手模式，以及注音、拼音、英文、日文、韓文鍵盤。不會儲存你輸入的文字。">
+<meta name="description" content="奇哇（Keyva）是一款鍵盤美化 App：100+ 款鍵盤主題、50+ 種機械鍵盤打字音效，鍵帽顏色、形狀、3D 鍵帽和背光都能依照喜好自訂。支援滑動複製貼上、錯字修正、單手模式，以及注音、拼音、英文、日文、韓文鍵盤。你輸入的文字不會傳出手機。">
 <link rel="canonical" href="https://erxcsxng.github.io/keyva/zh-hant/">
 <link rel="alternate" hreflang="ko" href="https://erxcsxng.github.io/keyva/">
 <link rel="alternate" hreflang="en" href="https://erxcsxng.github.io/keyva/en/">
@@ -26,341 +27,185 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#e4521e">
+<meta name="theme-color" content="#f5f5f7">
 <link rel="icon" href="/keyva/icon.png">
 <link rel="apple-touch-icon" href="/keyva/icon-512.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/keyva/home/home.css?v=2d698919">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://erxcsxng.github.io/#org",
+   "name": "Acidmonk",
+   "alternateName": [
+    "애시드몽크",
+    "Acid Monk"
+   ],
+   "url": "https://erxcsxng.github.io/",
+   "email": "monkmindlab@gmail.com",
+   "logo": "https://erxcsxng.github.io/assets/acidmonk-logo-512.png",
+   "founder": {
+    "@type": "Person",
+    "name": "송창근",
+    "alternateName": "Song Chang Keun"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "KR",
+    "addressRegion": "경기도",
+    "addressLocality": "수원시 영통구",
+    "streetAddress": "신원로250번길 53, 6층 645호",
+    "postalCode": "16675"
+   },
+   "sameAs": [
+    "https://play.google.com/store/apps/developer?id=Acidmonk"
+   ]
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://erxcsxng.github.io/keyva/#app",
+   "name": "奇哇 Keyva",
+   "alternateName": [
+    "Keyva",
+    "키바",
+    "키바: 내 취향대로 꾸미는 기계식 키보드 & 타건음",
+    "Keyva: Keyboard Theme & Sounds",
+    "キーバ",
+    "奇哇",
+    "奇哇 Keyva",
+    "キーバ：きせかえメカニカルキーボード＆打鍵音",
+    "奇哇 Keyva：自訂機械鍵盤主題＆打字音效",
+    "奇哇 Keyva：自定义机械键盘皮肤＆打字音效"
+   ],
+   "description": "奇哇（Keyva）是一款鍵盤美化 App：100+ 款鍵盤主題、50+ 種機械鍵盤打字音效，鍵帽顏色、形狀、3D 鍵帽和背光都能依照喜好自訂。支援滑動複製貼上、錯字修正、單手模式，以及注音、拼音、英文、日文、韓文鍵盤。你輸入的文字不會傳出手機。",
+   "url": "https://erxcsxng.github.io/keyva/zh-hant/",
+   "downloadUrl": "https://play.google.com/store/apps/details?id=com.acidmonk.keyva",
+   "installUrl": "https://play.google.com/store/apps/details?id=com.acidmonk.keyva",
+   "sameAs": [
+    "https://play.google.com/store/apps/details?id=com.acidmonk.keyva",
+    "https://apps.apple.com/app/id6849528275"
+   ],
+   "image": "https://erxcsxng.github.io/keyva/icon-512.png",
+   "screenshot": [
+    "https://erxcsxng.github.io/keyva/screens/zh-hant/1.webp",
+    "https://erxcsxng.github.io/keyva/screens/zh-hant/2.webp",
+    "https://erxcsxng.github.io/keyva/screens/zh-hant/3.webp",
+    "https://erxcsxng.github.io/keyva/screens/zh-hant/4.webp",
+    "https://erxcsxng.github.io/keyva/screens/zh-hant/5.webp",
+    "https://erxcsxng.github.io/keyva/screens/zh-hant/6.webp",
+    "https://erxcsxng.github.io/keyva/screens/zh-hant/7.webp",
+    "https://erxcsxng.github.io/keyva/screens/zh-hant/8.webp"
+   ],
+   "operatingSystem": "Android 8.0+, iOS 15.0+",
+   "applicationCategory": "UtilitiesApplication",
+   "applicationSubCategory": "Keyboard",
+   "inLanguage": [
+    "ko",
+    "en",
+    "ja",
+    "zh"
+   ],
+   "datePublished": "2026-12-03",
+   "isAccessibleForFree": true,
+   "featureList": [
+    "100+ keyboard themes (15 free), plus fully custom builds",
+    "Keycap color, shape, 3D keycaps and key height; every key color is free",
+    "Backlight that glows as you type (Pro themes)",
+    "Per-key colors: gradient and point patterns, two legend colors",
+    "50+ mechanical keyboard typing sounds (10+ free) with separate press and release sounds",
+    "Make your own typing sound (upload a file or record up to 5 seconds)",
+    "Drag to select, copy and paste (free), clipboard history",
+    "Fixes typos from hitting the neighboring key (English, Korean, Japanese)",
+    "One-handed mode (left or right), text shortcuts",
+    "Korean Dubeolsik, Danmoeum, Cheonjiin, Cheonjiin Plus, Naratgeul",
+    "English QWERTY, T9 and Dvorak; Japanese 12-key flick, romaji and GODAN; Simplified Chinese pinyin (QWERTY, 9-key) and handwriting; Traditional Chinese zhuyin, pinyin and handwriting",
+    "Photo backgrounds (Pro)",
+    "What you type never leaves your phone, no ads"
+   ],
+   "offers": [
     {
-      "@type": "Organization",
-      "@id": "https://erxcsxng.github.io/#org",
-      "name": "Acidmonk",
-      "alternateName": [
-        "애시드몽크",
-        "Acid Monk"
-      ],
-      "url": "https://erxcsxng.github.io/",
-      "email": "monkmindlab@gmail.com",
-      "logo": "https://erxcsxng.github.io/assets/acidmonk-logo-512.png",
-      "founder": {
-        "@type": "Person",
-        "name": "송창근",
-        "alternateName": "Song Chang Keun"
-      },
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "KR",
-        "addressRegion": "경기도",
-        "addressLocality": "수원시 영통구",
-        "streetAddress": "신원로250번길 53, 6층 645호",
-        "postalCode": "16675"
-      },
-      "sameAs": [
-        "https://play.google.com/store/apps/developer?id=Acidmonk"
-      ]
-    },
-    {
-      "@type": "MobileApplication",
-      "@id": "https://erxcsxng.github.io/keyva/#app",
-      "name": "奇哇 Keyva",
-      "alternateName": [
-        "Keyva",
-        "키바",
-        "키바: 내 취향대로 꾸미는 기계식 키보드 & 타건음",
-        "Keyva: Keyboard Theme & Sounds",
-        "キーバ",
-        "奇哇",
-        "奇哇 Keyva",
-        "キーバ：きせかえメカニカルキーボード＆打鍵音",
-        "奇哇 Keyva：自訂機械鍵盤主題＆打字音效",
-        "奇哇 Keyva：自定义机械键盘皮肤＆打字音效"
-      ],
-      "description": "奇哇（Keyva）是一款鍵盤美化 App：100+ 款鍵盤主題、50+ 種機械鍵盤打字音效，鍵帽顏色、形狀、3D 鍵帽和背光都能依照喜好自訂。支援滑動複製貼上、錯字修正、單手模式，以及注音、拼音、英文、日文、韓文鍵盤。不會儲存你輸入的文字。",
-      "url": "https://erxcsxng.github.io/keyva/zh-hant/",
-      "downloadUrl": "https://play.google.com/store/apps/details?id=com.acidmonk.keyva",
-      "installUrl": "https://play.google.com/store/apps/details?id=com.acidmonk.keyva",
-      "sameAs": [
-        "https://play.google.com/store/apps/details?id=com.acidmonk.keyva",
-        "https://apps.apple.com/app/id6849528275"
-      ],
-      "image": "https://erxcsxng.github.io/keyva/icon-512.png",
-      "screenshot": [
-        "https://erxcsxng.github.io/keyva/screens/zh-hant/1.webp",
-        "https://erxcsxng.github.io/keyva/screens/zh-hant/2.webp",
-        "https://erxcsxng.github.io/keyva/screens/zh-hant/3.webp",
-        "https://erxcsxng.github.io/keyva/screens/zh-hant/4.webp",
-        "https://erxcsxng.github.io/keyva/screens/zh-hant/5.webp",
-        "https://erxcsxng.github.io/keyva/screens/zh-hant/6.webp",
-        "https://erxcsxng.github.io/keyva/screens/zh-hant/7.webp",
-        "https://erxcsxng.github.io/keyva/screens/zh-hant/8.webp"
-      ],
-      "operatingSystem": "Android 8.0+, iOS 15.0+",
-      "applicationCategory": "UtilitiesApplication",
-      "applicationSubCategory": "Keyboard",
-      "inLanguage": [
-        "zh-Hant"
-      ],
-      "datePublished": "2026-12-03",
-      "isAccessibleForFree": true,
-      "featureList": [
-        "100+ keyboard themes (15 free), plus fully custom builds",
-        "Keycap color, shape, 3D keycaps and key height; every key color is free",
-        "Backlight that glows as you type (Pro themes)",
-        "Per-key colors: gradient and point patterns, two legend colors",
-        "50+ mechanical keyboard typing sounds (10+ free) with separate press and release sounds",
-        "Make your own typing sound (upload a file or record up to 5 seconds)",
-        "Drag to select, copy and paste (free), clipboard history",
-        "Fixes typos from hitting the neighboring key (English, Korean, Japanese)",
-        "One-handed mode (left or right), text shortcuts",
-        "Korean Dubeolsik, Danmoeum, Cheonjiin, Cheonjiin Plus, Naratgeul",
-        "English QWERTY, T9 and Dvorak; Japanese 12-key flick, romaji and GODAN; Simplified Chinese pinyin (QWERTY, 9-key) and handwriting; Traditional Chinese zhuyin, pinyin and handwriting",
-        "Photo backgrounds (Pro)",
-        "Never stores or sends what you type, no ads"
-      ],
-      "author": {
-        "@id": "https://erxcsxng.github.io/#org"
-      },
-      "publisher": {
-        "@id": "https://erxcsxng.github.io/#org"
-      },
-      "dateModified": "2026-12-28",
-      "softwareVersion": "1.26",
-      "keywords": "鍵盤主題, 鍵盤美化, 機械鍵盤, 打字音效, 按鍵音, 鍵帽, 背光鍵盤, 注音鍵盤",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD",
-        "url": "https://play.google.com/store/apps/details?id=com.acidmonk.keyva"
-      }
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://erxcsxng.github.io/keyva/zh-hant/#webpage",
-      "url": "https://erxcsxng.github.io/keyva/zh-hant/",
-      "name": "奇哇 Keyva - 鍵盤主題美化・機械鍵盤打字音效 App",
-      "inLanguage": "zh-Hant",
-      "isPartOf": {
-        "@id": "https://erxcsxng.github.io/#website"
-      },
-      "about": {
-        "@id": "https://erxcsxng.github.io/keyva/#app"
-      },
-      "dateModified": "2026-12-28",
-      "primaryImageOfPage": "https://erxcsxng.github.io/keyva/og-zh-hant.png"
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://erxcsxng.github.io/keyva/zh-hant/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "複製貼上是免費的嗎？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "是的。從 1.24 版開始，滑動選取並複製貼上的編輯功能人人免費。剪貼簿紀錄免費可留 3 筆，Pro 最多 30 筆，還能釘選。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "這是會發出機械鍵盤聲的鍵盤 App 嗎？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "是的。奇哇收錄 50+ 種打字音效，從真實機械鍵盤錄音到軟Q果凍鍵帽 ASMR 都有，按下和放開按鍵的聲音可以分開選。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "怎麼啟用奇哇鍵盤？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "依照 App 的設定 › 說明 › 使用方式操作即可。Android 在鍵盤清單中開啟並選擇奇哇；iPhone 到 設定 › 一般 › 鍵盤 › 鍵盤 › 新增鍵盤 選擇 Keyva，再按地球（🌐）鍵切換。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "在 iPhone 開啟「允許完整取用」安全嗎？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "安全。iPhone 規定鍵盤 App 要發出聲音和震動就必須開啟「允許完整取用」，出現的警告是所有鍵盤 App 都一樣的 iOS 標準文字。奇哇不會儲存或傳送你輸入的文字。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "要在哪裡取消訂閱？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Android 在 Google Play 應用程式 › 個人資料 › 付款和訂閱 › 訂閱；iPhone 在 設定 › Apple 帳號 › 訂閱 取消。只刪除 App 不會取消訂閱。"
-          }
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Acidmonk",
-          "item": "https://erxcsxng.github.io/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "奇哇 Keyva",
-          "item": "https://erxcsxng.github.io/keyva/zh-hant/"
-        }
-      ]
+     "@type": "Offer",
+     "price": "0",
+     "priceCurrency": "KRW",
+     "url": "https://play.google.com/store/apps/details?id=com.acidmonk.keyva"
     }
-  ]
+   ],
+   "author": {
+    "@id": "https://erxcsxng.github.io/#org"
+   },
+   "publisher": {
+    "@id": "https://erxcsxng.github.io/#org"
+   },
+   "dateModified": "2026-12-28",
+   "softwareVersion": "1.26",
+   "keywords": "鍵盤主題, 鍵盤美化, 機械鍵盤, 打字音效, 按鍵音, 鍵帽, 背光鍵盤, 注音鍵盤"
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://erxcsxng.github.io/keyva/zh-hant/#webpage",
+   "url": "https://erxcsxng.github.io/keyva/zh-hant/",
+   "name": "奇哇 Keyva - 鍵盤主題美化・機械鍵盤打字音效 App",
+   "description": "奇哇（Keyva）是一款鍵盤美化 App：100+ 款鍵盤主題、50+ 種機械鍵盤打字音效，鍵帽顏色、形狀、3D 鍵帽和背光都能依照喜好自訂。支援滑動複製貼上、錯字修正、單手模式，以及注音、拼音、英文、日文、韓文鍵盤。你輸入的文字不會傳出手機。",
+   "inLanguage": "zh-Hant",
+   "isPartOf": {
+    "@id": "https://erxcsxng.github.io/#website"
+   },
+   "about": {
+    "@id": "https://erxcsxng.github.io/keyva/#app"
+   },
+   "dateModified": "2026-12-28",
+   "primaryImageOfPage": "https://erxcsxng.github.io/keyva/og-zh-hant.png"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Acidmonk",
+     "item": "https://erxcsxng.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "奇哇 Keyva",
+     "item": "https://erxcsxng.github.io/keyva/zh-hant/"
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
-<body class="app-keyva">
-<div class="top">
-  <a class="home" href="/en/"><picture><source srcset="/assets/acidmonk-logo-white.png" media="(prefers-color-scheme:dark)"><img src="/assets/acidmonk-logo-black.png" alt="Acid Monk" width="138" height="17" style="display:block"></picture></a>
-  <details class="langs"><summary>🌐 繁體中文</summary><nav aria-label="Language"><a href="/keyva/en/" hreflang="en" lang="en">English</a><a href="/keyva/" hreflang="ko" lang="ko">한국어</a><a href="/keyva/ja/" hreflang="ja" lang="ja">日本語</a><a href="/keyva/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" aria-current="page">繁體中文</a><a href="/keyva/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/keyva/es/" hreflang="es" lang="es">Español</a><a href="/keyva/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/keyva/fr/" hreflang="fr" lang="fr">Français</a></nav></details>
+<body>
+<header class="w top"><a href="#top"><img src="/keyva/home/i/logo.png" alt="Acid Monk" width="138" height="17"></a><div class="tr"><button id="md"><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.200"/><path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M18.700 5.300l-1.400 1.400M6.700 17.300l-1.400 1.400"/></svg></button><details class="langs"><summary>繁體中文<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1.500 1.500L6 6l4.500-4.500"/></svg></summary><nav aria-label="Language"><a href="/keyva/" hreflang="ko" lang="ko">한국어</a><a href="/keyva/en/" hreflang="en" lang="en">English</a><a href="/keyva/ja/" hreflang="ja" lang="ja">日本語</a><a href="/keyva/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" aria-current="page">繁體中文</a><a href="/keyva/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/keyva/es/" hreflang="es" lang="es">Español</a><a href="/keyva/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/keyva/fr/" hreflang="fr" lang="fr">Français</a></nav></details></div></header>
+<main class="w">
+<div class="hero">
+<div><div class="id"><img src="/keyva/home/i/keyva.png" alt="" width="46" height="46"><span>奇哇 Keyva</span></div><h1>鍵帽、打字音<br><em>全都隨你喜好</em></h1><p class="lead">100+ 款鍵盤主題，50+ 種機械軸與 ASMR 打字音<br>還有大幅減少錯字的修正功能。</p><div class="get"><a href="https://play.google.com/store/apps/details?id=com.acidmonk.keyva&amp;hl=zh-TW&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dkeyva_zh_hant"><img src="/keyva/home/i/gp-zh-Hant.png" alt="在 Google Play 免費下載" width="646" height="192"></a><a href="https://apps.apple.com/app/id6849528275"><img src="/keyva/home/i/as-zh-Hant.svg" alt="在 App Store 下載" width="109" height="40"></a><p>免費，無廣告</p></div></div>
+<div id="stage"></div>
+<div class="panel"><div id="ts" role="group"></div>
+<div class="ctl"><div class="row"><span>顯示</span><div class="segs"><div class="seg" id="vw" role="group"><button data-v="big">放大</button><button data-v="phone">手機上</button></div><div class="seg" id="os" role="group"><button data-o="ios">iPhone</button><button data-o="android">Android</button></div></div></div>
+<div class="row"><span>機械</span><div class="keys" id="s0"></div></div><div class="row"><span>ASMR</span><div class="keys" id="s1"></div></div></div></div>
 </div>
-
-<main class="wrap">
-  <section class="hero" style="border:0">
-    <div>
-      <div class="app-id">
-        <img src="/keyva/icon-512.png" alt="奇哇 Keyva App 圖示" width="56" height="56">
-        <div><b>奇哇 Keyva</b><span>鍵盤主題美化・機械鍵盤打字音效 · Android · iPhone</span></div>
-      </div>
-      <h1>鍵帽、打字音<br><em>全都隨你喜好</em></h1>
-      <p class="lead">奇哇用 100+ 款鍵盤主題和 50+ 種機械鍵盤打字音效，讓你把手機鍵盤打造成自己的風格。3D 鍵帽、背光、每顆按鍵不同顏色，連按下和放開的聲音都能挑，還有滑動複製貼上、錯字修正和單手模式，打字更順手。</p>
-      <a class="cta" href="https://play.google.com/store/apps/details?id=com.acidmonk.keyva&amp;hl=zh-TW&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dkeyva_zh_hant">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"/></svg>
-        在 Google Play 免費下載
-      </a>
-      <a class="cta cta-ios" href="https://apps.apple.com/app/id6849528275">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.15 6.9c-.95 0-2.42-1.08-3.96-1.04-2.04.03-3.91 1.18-4.96 3.01-2.12 3.68-.55 9.1 1.52 12.09 1.01 1.45 2.21 3.09 3.79 3.04 1.52-.07 2.09-.99 3.94-.99 1.83 0 2.35.99 3.96.95 1.64-.03 2.68-1.48 3.68-2.95 1.16-1.69 1.64-3.33 1.66-3.42-.04-.01-3.18-1.22-3.22-4.86-.03-3.04 2.48-4.49 2.6-4.56-1.43-2.09-3.62-2.32-4.39-2.38-2-.16-3.68 1.09-4.62 1.09zm3.38-3.07c.84-1.01 1.4-2.43 1.25-3.83-1.21.05-2.66.8-3.53 1.82-.78.9-1.45 2.34-1.27 3.71 1.34.1 2.71-.69 3.55-1.7z"/></svg>
-        在 App Store 下載
-      </a>
-      <p class="meta">免費 · App 內購買（奇哇 Pro）· 3 歲以上</p>
-    </div>
-    <div class="hero-art">
-      <img src="/keyva/screens/zh-hant/1.webp" alt="今天用哪個鍵盤打字？每天都能換的 100+ 款主題" width="720" height="1280" fetchpriority="high">
-      <img src="/keyva/screens/zh-hant/2.webp" alt="從機械到軟Q聲，50+ 種打字音效" width="720" height="1280">
-    </div>
-  </section>
-
-  <section aria-labelledby="shots-h">
-    <h2 id="shots-h">畫面預覽</h2>
-    <p class="section-lead">從復古到極光，光是挑選就很有趣的 100+ 款鍵盤主題。</p>
-    <div class="shots">
-      <figure><img src="/keyva/screens/zh-hant/1.webp" alt="今天用哪個鍵盤打字？每天都能換的 100+ 款主題" width="720" height="1280" loading="lazy"><figcaption>100+ 款鍵盤主題</figcaption></figure>
-      <figure><img src="/keyva/screens/zh-hant/2.webp" alt="從機械到軟Q聲，50+ 種打字音效" width="720" height="1280" loading="lazy"><figcaption>50+ 種打字音效</figcaption></figure>
-      <figure><img src="/keyva/screens/zh-hant/3.webp" alt="每按一下光就擴散的背光鍵盤" width="720" height="1280" loading="lazy"><figcaption>按下就發光的背光</figcaption></figure>
-      <figure><img src="/keyva/screens/zh-hant/4.webp" alt="好看又好用：複製貼上、單手模式、錯字修正" width="720" height="1280" loading="lazy"><figcaption>好看又好用</figcaption></figure>
-      <figure><img src="/keyva/screens/zh-hant/5.webp" alt="滑動選取，直接複製貼上" width="720" height="1280" loading="lazy"><figcaption>滑動複製貼上</figcaption></figure>
-      <figure><img src="/keyva/screens/zh-hant/6.webp" alt="鍵帽和字印，每顆鍵都能換成喜歡的顏色" width="720" height="1280" loading="lazy"><figcaption>每顆鍵都能上色</figcaption></figure>
-      <figure><img src="/keyva/screens/zh-hant/7.webp" alt="用自己的照片當鍵盤背景" width="720" height="1280" loading="lazy"><figcaption>照片變鍵盤（Pro）</figcaption></figure>
-      <figure><img src="/keyva/screens/zh-hant/8.webp" alt="輸入的文字不會傳到手機外" width="720" height="1280" loading="lazy"><figcaption>輸入的文字只留在手機裡</figcaption></figure>
-    </div>
-  </section>
-
-  <section aria-labelledby="facts-h">
-    <h2 id="facts-h">奇哇一覽</h2>
-    <p class="section-lead">奇哇（Keyva）是韓國 Acidmonk 開發的鍵盤美化 App。你可以挑選鍵帽顏色、形狀和打字音效（按下與放開按鍵的聲音），當成真正的鍵盤使用。輸入的文字不會被儲存或傳送。英文名稱是 Keyva，日文是 キーバ，韓文是 키바。</p>
-    <table class="facts">
-      <caption>2026 年 12 月 28 日（Android 1.26）</caption>
-      <tbody>
-        <tr><th scope="row">開發者</th><td>Acidmonk（韓國）</td></tr>
-        <tr><th scope="row">上架</th><td>Android：2026 年 12 月 3 日 Google Play（Android 8.0 以上）<br>iPhone：2026 年 12 月 21 日 App Store（iOS 15.0 以上）</td></tr>
-        <tr><th scope="row">鍵盤主題</th><td>100+ 款（免費 15 款）＋自己組裝的自訂鍵盤，包含 3D 鍵帽和按下會發光的背光主題</td></tr>
-        <tr><th scope="row">打字音效</th><td>50+ 種（免費 10+ 種），從真實機械鍵盤錄音到果凍鍵帽 ASMR。按下和放開的聲音可分開設定，也能自製</td></tr>
-        <tr><th scope="row">鍵盤配置</th><td>繁體中文（注音／拼音／手寫）、簡體中文（全鍵盤拼音／九宮格拼音／手寫）、英文（QWERTY／T9／Dvorak）、日文（12 鍵／QWERTY／GODAN）、韓文</td></tr>
-        <tr><th scope="row">App 語言</th><td>繁體中文、簡體中文、英文、日文、韓文</td></tr>
-        <tr><th scope="row">價格</th><td>免費。奇哇 Pro 提供月訂閱、年訂閱（7 天免費試用）和永久方案，商店會顯示當地價格</td></tr>
-        <tr><th scope="row">廣告</th><td>無</td></tr>
-        <tr><th scope="row">隱私</th><td>不儲存、不傳送輸入的文字。登入為選用（僅備份主題）</td></tr>
-      </tbody>
-    </table>
-  </section>
-
-  <section aria-labelledby="feat-h">
-    <h2 id="feat-h">鍵盤美化，細膩到每個細節</h2>
-    <p class="section-lead">直接套用主題也行，一顆一顆按鍵自己調也行。改了馬上就會出現在鍵盤上。</p>
-    <div class="grid three">
-      <div class="card"><div class="ico" aria-hidden="true">🎨</div><h3>專屬鍵帽</h3><p>一般鍵、功能鍵、強調鍵的顏色，文字顏色與大小，立體／平面、圓角／方角鍵帽都能選。按鍵顏色全部免費。</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">🌈</div><h3>每顆鍵不同顏色</h3><p>讓按鍵顏色漸層暈開，或只點選想要的按鍵上色。字印也能分成兩種顏色（配色為 Pro）。</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">🔊</div><h3>50+ 種機械鍵盤音效</h3><p>從真實機械鍵盤錄音到軟Q的聲音都有。按下和放開可以分開選。免費 10+ 種。</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">🎙️</div><h3>自製打字音</h3><p>上傳音檔或錄 5 秒，做出獨一無二的打字音（Pro）。</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">⌨️</div><h3>熟悉的配置，5 種語言</h3><p>注音、拼音、手寫、英文 QWERTY／T9／Dvorak、日文、韓文鍵盤都支援。</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">✂️</div><h3>滑動複製貼上</h3><p>跟電腦一樣，滑動選取後在同一個畫面複製、貼上。也有 ← → 方向鍵。複製貼上免費。</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">✅</div><h3>誤觸錯字自動修正</h3><p>按到旁邊按鍵的錯字會自動修正（英文、日文、韓文），按一次刪除鍵就能復原。還有單手模式。</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">💡</div><h3>3D 鍵帽和背光</h3><p>立體的 3D 鍵帽，加上每按一下就發光的背光主題。在手機上感受機械鍵盤的氛圍。</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">🎛️</div><h3>在鍵盤上直接換主題</h3><p>從鍵盤選單就能換主題，不必打開 App。也能搜尋表情符號。</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">🔒</div><h3>不收集輸入內容</h3><p>輸入的文字不會儲存，也不會傳到手機外。沒有廣告。</p></div>
-    </div>
-  </section>
-
-  <section aria-labelledby="sound-h">
-    <h2 id="sound-h">你喜歡哪種聲音？</h2>
-    <p class="section-lead">從機械軸體聲、軟Q的 ASMR 到旋律音。依種類試聽再挑選。</p>
-    <ul class="chips">
-      <li>線性軸</li><li>段落軸</li><li>點擊軸</li><li>靜電容·復古</li><li>ASMR</li><li>旋律</li>
-    </ul>
-  </section>
-
-  <section aria-labelledby="pro-h">
-    <div class="plan">
-      <h2 id="pro-h">奇哇 Pro</h2>
-      <ul>
-        <li>背光、漸層 Pro 主題與全部 50+ 種打字音效</li>
-        <li>每顆鍵配色、字印雙色</li>
-        <li>自製打字音（上傳音檔、最長 5 秒錄音）</li>
-        <li>照片背景、自由選色</li>
-        <li>剪貼簿紀錄 30 筆並可釘選（免費 3 筆）</li>
-        <li>最多儲存 5 組自訂鍵盤</li>
-      </ul>
-      <p>可選月訂閱、年訂閱（<span class="price">7 天免費試用</span>）或永久方案。購買前可在 App 內試用所有 Pro 功能，訂閱可隨時在 Google Play 或 App Store 取消。</p>
-    </div>
-  </section>
-
-  <section aria-labelledby="faq-h">
-    <h2 id="faq-h">常見問題</h2>
-    <details><summary>複製貼上是免費的嗎？</summary><p>是的。從 1.24 版開始，滑動選取並複製貼上的編輯功能人人免費。剪貼簿紀錄免費可留 3 筆，Pro 最多 30 筆，還能釘選。</p></details>
-    <details><summary>這是會發出機械鍵盤聲的鍵盤 App 嗎？</summary><p>是的。奇哇收錄 50+ 種打字音效，從真實機械鍵盤錄音到軟Q果凍鍵帽 ASMR 都有，按下和放開按鍵的聲音可以分開選。</p></details>
-    <details><summary>怎麼啟用奇哇鍵盤？</summary><p>依照 App 的設定 › 說明 › 使用方式操作即可。Android 在鍵盤清單中開啟並選擇奇哇；iPhone 到 設定 › 一般 › 鍵盤 › 鍵盤 › 新增鍵盤 選擇 Keyva，再按地球（🌐）鍵切換。</p></details>
-    <details><summary>在 iPhone 開啟「允許完整取用」安全嗎？</summary><p>安全。iPhone 規定鍵盤 App 要發出聲音和震動就必須開啟「允許完整取用」，出現的警告是所有鍵盤 App 都一樣的 iOS 標準文字。奇哇不會儲存或傳送你輸入的文字。</p></details>
-    <details><summary>要在哪裡取消訂閱？</summary><p>Android 在 Google Play 應用程式 › 個人資料 › 付款和訂閱 › 訂閱；iPhone 在 設定 › Apple 帳號 › 訂閱 取消。只刪除 App 不會取消訂閱。</p></details>
-    <p class="section-lead" style="margin-top:20px"><a href="/keyva/faq-en.html">查看完整常見問題（英文）→</a></p>
-  </section>
-
-  <section class="closing" aria-labelledby="end-h">
-    <h2 id="end-h">從今天起，每一下都喀噠</h2>
-    <p class="section-lead">打造你一直想要的專屬鍵盤。</p>
-    <a class="cta" href="https://play.google.com/store/apps/details?id=com.acidmonk.keyva&amp;hl=zh-TW&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dkeyva_zh_hant">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"/></svg>
-      在 Google Play 下載
-    </a>
-    <a class="cta cta-ios" href="https://apps.apple.com/app/id6849528275">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.15 6.9c-.95 0-2.42-1.08-3.96-1.04-2.04.03-3.91 1.18-4.96 3.01-2.12 3.68-.55 9.1 1.52 12.09 1.01 1.45 2.21 3.09 3.79 3.04 1.52-.07 2.09-.99 3.94-.99 1.83 0 2.35.99 3.96.95 1.64-.03 2.68-1.48 3.68-2.95 1.16-1.69 1.64-3.33 1.66-3.42-.04-.01-3.18-1.22-3.22-4.86-.03-3.04 2.48-4.49 2.6-4.56-1.43-2.09-3.62-2.32-4.39-2.38-2-.16-3.68 1.09-4.62 1.09zm3.38-3.07c.84-1.01 1.4-2.43 1.25-3.83-1.21.05-2.66.8-3.53 1.82-.78.9-1.45 2.34-1.27 3.71 1.34.1 2.71-.69 3.55-1.7z"/></svg>
-      在 App Store 下載
-    </a>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <nav aria-label="奇哇的政策與說明">
-      <a href="/keyva/faq-en.html">常見問題（英文）</a>
-      <a href="/keyva/privacy-en.html">隱私權政策</a>
-      <a href="/keyva/terms-en.html">使用條款</a>
-      <a href="/keyva/delete-account.html">刪除帳號</a>
-      <a href="mailto:monkmindlab@gmail.com">聯絡我們</a>
-    </nav>
-    <address>Acidmonk · 韓國 · <a href="mailto:monkmindlab@gmail.com">monkmindlab@gmail.com</a></address>
-    <p>© 2026 Acidmonk</p>
-  </div>
-</footer>
+<section class="hl"><h2>每一顆鍵帽都細心打磨</h2>
+<div class="gal" id="gal">
+<figure data-d="wave"><div class="tx"><figcaption>彷彿摸得到的 3D 鍵帽</figcaption></div><div class="kbox" data-kb="retro"></div></figure>
+<figure data-d="color"><div class="tx"><figcaption>每個按鍵都能自訂顏色</figcaption><div class="pal"></div></div><div class="kbox" data-kb="lavender"></div></figure>
+<figure data-d="glow" style="--b:#0f1018;--c:#f4f4f8"><div class="tx"><figcaption>每次按下都會發光的背光</figcaption></div><div class="kbox" data-kb="backlight"></div></figure>
+<figure data-d="typo"><div class="tx"><figcaption>誤觸隔壁鍵，自動幫你修正</figcaption><p class="typo"></p></div><div class="kbox" data-kb="santorini"></div></figure>
+</div>
+<div class="gc"><div class="dots" id="dots"></div><button class="pp" id="pp"><svg class="a" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg><svg class="b" viewBox="0 0 16 16"><path d="M4 2l10 6-10 6z"/></svg><svg class="r" viewBox="0 0 16 16"><path d="M8 2.500a5.500 5.500 0 1 0 5.500 5.500h-2A3.500 3.500 0 1 1 8 4.500V7l4-3.500L8 0z"/></svg></button></div></section>
+<section class="end"><div class="cap" aria-hidden="true"><i class="key"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2a5 5 0 0 0-5 5v3h-.5A2.500 2.500 0 0 0 4 12.500v7A2.500 2.500 0 0 0 6.500 22h11a2.500 2.500 0 0 0 2.500-2.500v-7a2.500 2.500 0 0 0-2.500-2.500H17V7a5 5 0 0 0-5-5zm-2.600 8V7a2.600 2.600 0 0 1 5.200 0v3zm2.600 4a1.500 1.500 0 0 1 .8 2.770v1.730h-1.600v-1.730A1.500 1.500 0 0 1 12 14z"/></svg></i></div>
+<h2>奇哇隱私權政策</h2><p class="b"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.500"/><path d="M5.300 5.300l13.400 13.400"/></svg><span style="margin:0">用鍵盤輸入的文字不會傳出你的手機。</span></p><p><span>此外，App 內沒有廣告，在任何情況下都不會出售你的個人資料。</span><span>登入為選用功能，登入後可將你專屬的主題和常用語備份到帳號。</span></p><a class="go" href="/keyva/privacy-en.html"><span>查看隱私權政策（英文）</span><svg viewBox="0 0 9 14" aria-hidden="true"><path d="M1.500 1.500L7 7l-5.500 5.500"/></svg></a></section>
+<section class="end last"><h2 class="type" id="type"><span class="full">現在就用你的手機<br><em>噠噠噠</em>，敲敲看</span><span class="now" aria-hidden="true"></span></h2><div class="get"><a href="https://play.google.com/store/apps/details?id=com.acidmonk.keyva&amp;hl=zh-TW&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dkeyva_zh_hant"><img src="/keyva/home/i/gp-zh-Hant.png" alt="在 Google Play 免費下載" width="646" height="192"></a><a href="https://apps.apple.com/app/id6849528275"><img src="/keyva/home/i/as-zh-Hant.svg" alt="在 App Store 下載" width="109" height="40"></a></div></section></main>
+<footer><div class="w"><img class="logo" src="/keyva/home/i/logo.png" alt="Acid Monk" width="138" height="17" loading="lazy"><p class="ab">讓指尖觸碰的每個小瞬間，都更加有趣。</p><nav id="fn" aria-label="Keyva"><a href="/keyva/faq-en.html">常見問題（英文）</a><a href="/keyva/privacy-en.html">隱私權政策</a><a href="/keyva/terms-en.html">使用條款</a><a href="/keyva/delete-account.html">刪除帳號</a><a href="/keyva/licenses-en.html">開放原始碼授權</a><a href="mailto:monkmindlab@gmail.com">聯絡我們</a></nav>
+<div class="co"><p><span>상호명: 애시드몽크(Acidmonk)</span><span>대표자명: 송창근</span><span>사업자등록번호: 586-09-01582</span></p><p><span>통신판매업신고: 제2026-수원영통-1398호</span><span>경기도 수원시 영통구 신원로250번길 53, 6층 645호</span></p><p>© 2026 Acidmonk. All rights reserved.</p></div></div></footer>
+<script>const T={"k":"zht","theme":"主題","c":["機械","ASMR"],"m":["換鍵盤了？","對啊，聲音超好聽","訊息"],"pp":["暫停","播放"],"cta":"現在就用你的手機\n[噠噠噠]，敲敲看","lt":"淺色","dk":"深色"}</script>
+<script defer src="/keyva/home/kb-data.js?v=2d698919"></script>
+<script defer src="/keyva/home/home.js?v=2d698919"></script>
 </body>
 </html>

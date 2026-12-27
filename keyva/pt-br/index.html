@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/assets/lang.js"></script>
+<script>try{if(localStorage.getItem('keyva-mode')=='dark')document.documentElement.dataset.m='dark'}catch(e){}</script>
 <title>Keyva: temas de teclado sob medida e sons de teclado mecânico</title>
-<meta name="description" content="Keyva é um app para personalizar o teclado do celular: mais de 100 temas de teclado e mais de 50 sons de teclado mecânico, com teclas 3D, luz de fundo, cores por tecla, copiar e colar arrastando, correção de erros de digitação e modo para uma mão. Nada do que você digita é salvo.">
+<meta name="description" content="Keyva é um app para personalizar o teclado do celular: mais de 100 temas de teclado e mais de 50 sons de teclado mecânico, com teclas 3D, luz de fundo, cores por tecla, copiar e colar arrastando, correção de erros de digitação e modo para uma mão. O que você digita nunca sai do seu celular.">
 <link rel="canonical" href="https://erxcsxng.github.io/keyva/pt-br/">
 <link rel="alternate" hreflang="ko" href="https://erxcsxng.github.io/keyva/">
 <link rel="alternate" hreflang="en" href="https://erxcsxng.github.io/keyva/en/">
@@ -26,341 +27,185 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#e4521e">
+<meta name="theme-color" content="#f5f5f7">
 <link rel="icon" href="/keyva/icon.png">
 <link rel="apple-touch-icon" href="/keyva/icon-512.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/keyva/home/home.css?v=2d698919">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://erxcsxng.github.io/#org",
+   "name": "Acidmonk",
+   "alternateName": [
+    "애시드몽크",
+    "Acid Monk"
+   ],
+   "url": "https://erxcsxng.github.io/",
+   "email": "monkmindlab@gmail.com",
+   "logo": "https://erxcsxng.github.io/assets/acidmonk-logo-512.png",
+   "founder": {
+    "@type": "Person",
+    "name": "송창근",
+    "alternateName": "Song Chang Keun"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "KR",
+    "addressRegion": "경기도",
+    "addressLocality": "수원시 영통구",
+    "streetAddress": "신원로250번길 53, 6층 645호",
+    "postalCode": "16675"
+   },
+   "sameAs": [
+    "https://play.google.com/store/apps/developer?id=Acidmonk"
+   ]
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://erxcsxng.github.io/keyva/#app",
+   "name": "Keyva",
+   "alternateName": [
+    "Keyva",
+    "키바",
+    "키바: 내 취향대로 꾸미는 기계식 키보드 & 타건음",
+    "Keyva: Keyboard Theme & Sounds",
+    "キーバ",
+    "奇哇",
+    "奇哇 Keyva",
+    "キーバ：きせかえメカニカルキーボード＆打鍵音",
+    "奇哇 Keyva：自訂機械鍵盤主題＆打字音效",
+    "奇哇 Keyva：自定义机械键盘皮肤＆打字音效"
+   ],
+   "description": "Keyva é um app para personalizar o teclado do celular: mais de 100 temas de teclado e mais de 50 sons de teclado mecânico, com teclas 3D, luz de fundo, cores por tecla, copiar e colar arrastando, correção de erros de digitação e modo para uma mão. O que você digita nunca sai do seu celular.",
+   "url": "https://erxcsxng.github.io/keyva/pt-br/",
+   "downloadUrl": "https://play.google.com/store/apps/details?id=com.acidmonk.keyva",
+   "installUrl": "https://play.google.com/store/apps/details?id=com.acidmonk.keyva",
+   "sameAs": [
+    "https://play.google.com/store/apps/details?id=com.acidmonk.keyva",
+    "https://apps.apple.com/app/id6849528275"
+   ],
+   "image": "https://erxcsxng.github.io/keyva/icon-512.png",
+   "screenshot": [
+    "https://erxcsxng.github.io/keyva/screens/en/1.webp",
+    "https://erxcsxng.github.io/keyva/screens/en/2.webp",
+    "https://erxcsxng.github.io/keyva/screens/en/3.webp",
+    "https://erxcsxng.github.io/keyva/screens/en/4.webp",
+    "https://erxcsxng.github.io/keyva/screens/en/5.webp",
+    "https://erxcsxng.github.io/keyva/screens/en/6.webp",
+    "https://erxcsxng.github.io/keyva/screens/en/7.webp",
+    "https://erxcsxng.github.io/keyva/screens/en/8.webp"
+   ],
+   "operatingSystem": "Android 8.0+, iOS 15.0+",
+   "applicationCategory": "UtilitiesApplication",
+   "applicationSubCategory": "Keyboard",
+   "inLanguage": [
+    "ko",
+    "en",
+    "ja",
+    "zh"
+   ],
+   "datePublished": "2026-12-03",
+   "isAccessibleForFree": true,
+   "featureList": [
+    "100+ keyboard themes (15 free), plus fully custom builds",
+    "Keycap color, shape, 3D keycaps and key height; every key color is free",
+    "Backlight that glows as you type (Pro themes)",
+    "Per-key colors: gradient and point patterns, two legend colors",
+    "50+ mechanical keyboard typing sounds (10+ free) with separate press and release sounds",
+    "Make your own typing sound (upload a file or record up to 5 seconds)",
+    "Drag to select, copy and paste (free), clipboard history",
+    "Fixes typos from hitting the neighboring key (English, Korean, Japanese)",
+    "One-handed mode (left or right), text shortcuts",
+    "Korean Dubeolsik, Danmoeum, Cheonjiin, Cheonjiin Plus, Naratgeul",
+    "English QWERTY, T9 and Dvorak; Japanese 12-key flick, romaji and GODAN; Simplified Chinese pinyin (QWERTY, 9-key) and handwriting; Traditional Chinese zhuyin, pinyin and handwriting",
+    "Photo backgrounds (Pro)",
+    "What you type never leaves your phone, no ads"
+   ],
+   "offers": [
     {
-      "@type": "Organization",
-      "@id": "https://erxcsxng.github.io/#org",
-      "name": "Acidmonk",
-      "alternateName": [
-        "애시드몽크",
-        "Acid Monk"
-      ],
-      "url": "https://erxcsxng.github.io/",
-      "email": "monkmindlab@gmail.com",
-      "logo": "https://erxcsxng.github.io/assets/acidmonk-logo-512.png",
-      "founder": {
-        "@type": "Person",
-        "name": "송창근",
-        "alternateName": "Song Chang Keun"
-      },
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "KR",
-        "addressRegion": "경기도",
-        "addressLocality": "수원시 영통구",
-        "streetAddress": "신원로250번길 53, 6층 645호",
-        "postalCode": "16675"
-      },
-      "sameAs": [
-        "https://play.google.com/store/apps/developer?id=Acidmonk"
-      ]
-    },
-    {
-      "@type": "MobileApplication",
-      "@id": "https://erxcsxng.github.io/keyva/#app",
-      "name": "Keyva",
-      "alternateName": [
-        "Keyva",
-        "키바",
-        "키바: 내 취향대로 꾸미는 기계식 키보드 & 타건음",
-        "Keyva: Keyboard Theme & Sounds",
-        "キーバ",
-        "奇哇",
-        "奇哇 Keyva",
-        "キーバ：きせかえメカニカルキーボード＆打鍵音",
-        "奇哇 Keyva：自訂機械鍵盤主題＆打字音效",
-        "奇哇 Keyva：自定义机械键盘皮肤＆打字音效"
-      ],
-      "description": "Keyva é um app para personalizar o teclado do celular: mais de 100 temas de teclado e mais de 50 sons de teclado mecânico, com teclas 3D, luz de fundo, cores por tecla, copiar e colar arrastando, correção de erros de digitação e modo para uma mão. Nada do que você digita é salvo.",
-      "url": "https://erxcsxng.github.io/keyva/pt-br/",
-      "downloadUrl": "https://play.google.com/store/apps/details?id=com.acidmonk.keyva",
-      "installUrl": "https://play.google.com/store/apps/details?id=com.acidmonk.keyva",
-      "sameAs": [
-        "https://play.google.com/store/apps/details?id=com.acidmonk.keyva",
-        "https://apps.apple.com/app/id6849528275"
-      ],
-      "image": "https://erxcsxng.github.io/keyva/icon-512.png",
-      "screenshot": [
-        "https://erxcsxng.github.io/keyva/screens/en/1.webp",
-        "https://erxcsxng.github.io/keyva/screens/en/2.webp",
-        "https://erxcsxng.github.io/keyva/screens/en/3.webp",
-        "https://erxcsxng.github.io/keyva/screens/en/4.webp",
-        "https://erxcsxng.github.io/keyva/screens/en/5.webp",
-        "https://erxcsxng.github.io/keyva/screens/en/6.webp",
-        "https://erxcsxng.github.io/keyva/screens/en/7.webp",
-        "https://erxcsxng.github.io/keyva/screens/en/8.webp"
-      ],
-      "operatingSystem": "Android 8.0+, iOS 15.0+",
-      "applicationCategory": "UtilitiesApplication",
-      "applicationSubCategory": "Keyboard",
-      "inLanguage": [
-        "pt-BR"
-      ],
-      "datePublished": "2026-12-03",
-      "isAccessibleForFree": true,
-      "featureList": [
-        "100+ keyboard themes (15 free), plus fully custom builds",
-        "Keycap color, shape, 3D keycaps and key height; every key color is free",
-        "Backlight that glows as you type (Pro themes)",
-        "Per-key colors: gradient and point patterns, two legend colors",
-        "50+ mechanical keyboard typing sounds (10+ free) with separate press and release sounds",
-        "Make your own typing sound (upload a file or record up to 5 seconds)",
-        "Drag to select, copy and paste (free), clipboard history",
-        "Fixes typos from hitting the neighboring key (English, Korean, Japanese)",
-        "One-handed mode (left or right), text shortcuts",
-        "Korean Dubeolsik, Danmoeum, Cheonjiin, Cheonjiin Plus, Naratgeul",
-        "English QWERTY, T9 and Dvorak; Japanese 12-key flick, romaji and GODAN; Simplified Chinese pinyin (QWERTY, 9-key) and handwriting; Traditional Chinese zhuyin, pinyin and handwriting",
-        "Photo backgrounds (Pro)",
-        "Never stores or sends what you type, no ads"
-      ],
-      "author": {
-        "@id": "https://erxcsxng.github.io/#org"
-      },
-      "publisher": {
-        "@id": "https://erxcsxng.github.io/#org"
-      },
-      "dateModified": "2026-12-28",
-      "softwareVersion": "1.26",
-      "keywords": "temas de teclado, personalizar teclado, teclado mecânico, sons de teclado, som de digitação, ASMR teclado, teclado com luz",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD",
-        "url": "https://play.google.com/store/apps/details?id=com.acidmonk.keyva"
-      }
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://erxcsxng.github.io/keyva/pt-br/#webpage",
-      "url": "https://erxcsxng.github.io/keyva/pt-br/",
-      "name": "Keyva: temas de teclado sob medida e sons de teclado mecânico",
-      "inLanguage": "pt-BR",
-      "isPartOf": {
-        "@id": "https://erxcsxng.github.io/#website"
-      },
-      "about": {
-        "@id": "https://erxcsxng.github.io/keyva/#app"
-      },
-      "dateModified": "2026-12-28",
-      "primaryImageOfPage": "https://erxcsxng.github.io/keyva/og-en.png"
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://erxcsxng.github.io/keyva/pt-br/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Copiar e colar é grátis?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sim. Desde a versão 1.24, selecionar arrastando, copiar e colar é grátis para todo mundo. A área de transferência guarda 3 itens no grátis e até 30 no Pro, onde você também pode fixá-los."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "O Keyva tem som de teclado mecânico?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sim. O Keyva tem mais de 50 sons, de gravações de teclados mecânicos reais a ASMR macio de teclas de gelatina, e você escolhe sons diferentes para apertar e soltar a tecla."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Como ativo o Keyva?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No app, vá em Ajustes › Ajuda › Como usar e siga os passos. No Android, ative o Keyva na lista de teclados e selecione-o. No iPhone, vá em Ajustes › Geral › Teclado › Teclados › Adicionar Novo Teclado, escolha Keyva e toque no globo (🌐) para trocar."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "É seguro ativar o “Permitir Acesso Total” no iPhone?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sim. No iPhone, qualquer teclado precisa do “Permitir Acesso Total” para tocar sons e vibrar, e o aviso que aparece é a mensagem padrão do iOS para todos os teclados. O Keyva nunca salva nem envia o que você digita."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Como cancelo a assinatura?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No Android, abra o Google Play › Perfil › Pagamentos e assinaturas › Assinaturas. No iPhone, vá em Ajustes › Conta Apple › Assinaturas. Apagar o app não cancela a assinatura."
-          }
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Acidmonk",
-          "item": "https://erxcsxng.github.io/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Keyva",
-          "item": "https://erxcsxng.github.io/keyva/pt-br/"
-        }
-      ]
+     "@type": "Offer",
+     "price": "0",
+     "priceCurrency": "KRW",
+     "url": "https://play.google.com/store/apps/details?id=com.acidmonk.keyva"
     }
-  ]
+   ],
+   "author": {
+    "@id": "https://erxcsxng.github.io/#org"
+   },
+   "publisher": {
+    "@id": "https://erxcsxng.github.io/#org"
+   },
+   "dateModified": "2026-12-28",
+   "softwareVersion": "1.26",
+   "keywords": "temas de teclado, personalizar teclado, teclado mecânico, sons de teclado, som de digitação, ASMR teclado, teclado com luz"
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://erxcsxng.github.io/keyva/pt-br/#webpage",
+   "url": "https://erxcsxng.github.io/keyva/pt-br/",
+   "name": "Keyva: temas de teclado sob medida e sons de teclado mecânico",
+   "description": "Keyva é um app para personalizar o teclado do celular: mais de 100 temas de teclado e mais de 50 sons de teclado mecânico, com teclas 3D, luz de fundo, cores por tecla, copiar e colar arrastando, correção de erros de digitação e modo para uma mão. O que você digita nunca sai do seu celular.",
+   "inLanguage": "pt-BR",
+   "isPartOf": {
+    "@id": "https://erxcsxng.github.io/#website"
+   },
+   "about": {
+    "@id": "https://erxcsxng.github.io/keyva/#app"
+   },
+   "dateModified": "2026-12-28",
+   "primaryImageOfPage": "https://erxcsxng.github.io/keyva/og-en.png"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Acidmonk",
+     "item": "https://erxcsxng.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Keyva",
+     "item": "https://erxcsxng.github.io/keyva/pt-br/"
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
-<body class="app-keyva">
-<div class="top">
-  <a class="home" href="/en/"><picture><source srcset="/assets/acidmonk-logo-white.png" media="(prefers-color-scheme:dark)"><img src="/assets/acidmonk-logo-black.png" alt="Acid Monk" width="138" height="17" style="display:block"></picture></a>
-  <details class="langs"><summary>🌐 Português (Brasil)</summary><nav aria-label="Language"><a href="/keyva/en/" hreflang="en" lang="en">English</a><a href="/keyva/" hreflang="ko" lang="ko">한국어</a><a href="/keyva/ja/" hreflang="ja" lang="ja">日本語</a><a href="/keyva/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/keyva/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/keyva/es/" hreflang="es" lang="es">Español</a><a href="/keyva/pt-br/" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português (Brasil)</a><a href="/keyva/fr/" hreflang="fr" lang="fr">Français</a></nav></details>
+<body>
+<header class="w top"><a href="#top"><img src="/keyva/home/i/logo.png" alt="Acid Monk" width="138" height="17"></a><div class="tr"><button id="md"><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.200"/><path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M18.700 5.300l-1.400 1.400M6.700 17.300l-1.400 1.400"/></svg></button><details class="langs"><summary>Português (Brasil)<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1.500 1.500L6 6l4.500-4.500"/></svg></summary><nav aria-label="Language"><a href="/keyva/" hreflang="ko" lang="ko">한국어</a><a href="/keyva/en/" hreflang="en" lang="en">English</a><a href="/keyva/ja/" hreflang="ja" lang="ja">日本語</a><a href="/keyva/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/keyva/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/keyva/es/" hreflang="es" lang="es">Español</a><a href="/keyva/pt-br/" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português (Brasil)</a><a href="/keyva/fr/" hreflang="fr" lang="fr">Français</a></nav></details></div></header>
+<main class="w">
+<div class="hero">
+<div><div class="id"><img src="/keyva/home/i/keyva.png" alt="" width="46" height="46"><span>Keyva</span></div><h1>Teclas sob medida.<br><em>Som sob medida.</em></h1><p class="lead">Mais de 100 temas e mais de 50 sons mecânicos e ASMR.<br>E uma correção que reduz muito os erros.</p><div class="get"><a href="https://play.google.com/store/apps/details?id=com.acidmonk.keyva&amp;hl=pt-BR&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dkeyva_pt_br"><img src="/keyva/home/i/gp-pt-BR.png" alt="Baixe grátis no Google Play" width="646" height="192"></a><a href="https://apps.apple.com/app/id6849528275"><img src="/keyva/home/i/as-pt-BR.svg" alt="Baixe na App Store" width="120" height="40"></a><p>Grátis, sem anúncios</p></div></div>
+<div id="stage"></div>
+<div class="panel"><div id="ts" role="group"></div>
+<div class="ctl"><div class="row"><span>Ver</span><div class="segs"><div class="seg" id="vw" role="group"><button data-v="big">Grande</button><button data-v="phone">No celular</button></div><div class="seg" id="os" role="group"><button data-o="ios">iPhone</button><button data-o="android">Android</button></div></div></div>
+<div class="row"><span>Mecânico</span><div class="keys" id="s0"></div></div><div class="row"><span>ASMR</span><div class="keys" id="s1"></div></div></div></div>
 </div>
-
-<main class="wrap">
-  <section class="hero" style="border:0">
-    <div>
-      <div class="app-id">
-        <img src="/keyva/icon-512.png" alt="Ícone do app Keyva" width="56" height="56">
-        <div><b>Keyva</b><span>Temas de teclado · Sons de teclado mecânico · Android · iPhone</span></div>
-      </div>
-      <h1>Teclas sob medida.<br><em>Som sob medida.</em></h1>
-      <p class="lead">Keyva é um app para personalizar o teclado com mais de 100 temas e mais de 50 sons de teclado mecânico. Deixe do seu jeito com teclas 3D, luz de fundo, cores por tecla e sons diferentes ao apertar e ao soltar, e digite com conforto com copiar e colar arrastando, correção de erros e modo para uma mão.</p>
-      <a class="cta" href="https://play.google.com/store/apps/details?id=com.acidmonk.keyva&amp;hl=pt-BR&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dkeyva_pt_br">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"/></svg>
-        Baixe grátis no Google Play
-      </a>
-      <a class="cta cta-ios" href="https://apps.apple.com/app/id6849528275">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.15 6.9c-.95 0-2.42-1.08-3.96-1.04-2.04.03-3.91 1.18-4.96 3.01-2.12 3.68-.55 9.1 1.52 12.09 1.01 1.45 2.21 3.09 3.79 3.04 1.52-.07 2.09-.99 3.94-.99 1.83 0 2.35.99 3.96.95 1.64-.03 2.68-1.48 3.68-2.95 1.16-1.69 1.64-3.33 1.66-3.42-.04-.01-3.18-1.22-3.22-4.86-.03-3.04 2.48-4.49 2.6-4.56-1.43-2.09-3.62-2.32-4.39-2.38-2-.16-3.68 1.09-4.62 1.09zm3.38-3.07c.84-1.01 1.4-2.43 1.25-3.83-1.21.05-2.66.8-3.53 1.82-.78.9-1.45 2.34-1.27 3.71 1.34.1 2.71-.69 3.55-1.7z"/></svg>
-        Baixe na App Store
-      </a>
-      <p class="meta">Grátis · Compras no app (Keyva Pro) · Livre</p>
-    </div>
-    <div class="hero-art">
-      <img src="/keyva/screens/en/1.webp" alt="Qual teclado hoje? Mais de 100 temas para trocar todo dia" width="720" height="1280" fetchpriority="high">
-      <img src="/keyva/screens/en/2.webp" alt="Faça seu celular soar como teclado mecânico: mais de 50 sons" width="720" height="1280">
-    </div>
-  </section>
-
-  <section aria-labelledby="shots-h">
-    <h2 id="shots-h">Dê uma olhada</h2>
-    <p class="section-lead">Do retrô à aurora: mais de 100 temas de teclado que dá gosto explorar.</p>
-    <div class="shots">
-      <figure><img src="/keyva/screens/en/1.webp" alt="Qual teclado hoje? Mais de 100 temas para trocar todo dia" width="720" height="1280" loading="lazy"><figcaption>Mais de 100 temas</figcaption></figure>
-      <figure><img src="/keyva/screens/en/2.webp" alt="Faça seu celular soar como teclado mecânico: mais de 50 sons" width="720" height="1280" loading="lazy"><figcaption>Mais de 50 sons</figcaption></figure>
-      <figure><img src="/keyva/screens/en/3.webp" alt="Uma luz de fundo que acende a cada toque" width="720" height="1280" loading="lazy"><figcaption>Acende a cada toque</figcaption></figure>
-      <figure><img src="/keyva/screens/en/4.webp" alt="Bonito e fácil de usar: copiar e colar, modo para uma mão, correção de erros" width="720" height="1280" loading="lazy"><figcaption>Bonito e fácil de usar</figcaption></figure>
-      <figure><img src="/keyva/screens/en/5.webp" alt="Arraste para selecionar, copie e cole" width="720" height="1280" loading="lazy"><figcaption>Arraste, copie, cole</figcaption></figure>
-      <figure><img src="/keyva/screens/en/6.webp" alt="Pinte cada tecla e cada letra" width="720" height="1280" loading="lazy"><figcaption>Cada tecla de uma cor</figcaption></figure>
-      <figure><img src="/keyva/screens/en/7.webp" alt="Use sua própria foto como fundo do teclado" width="720" height="1280" loading="lazy"><figcaption>Sua foto, seu teclado (Pro)</figcaption></figure>
-      <figure><img src="/keyva/screens/en/8.webp" alt="O que você digita nunca sai do celular" width="720" height="1280" loading="lazy"><figcaption>O que você digita fica com você</figcaption></figure>
-    </div>
-  </section>
-
-  <section aria-labelledby="facts-h">
-    <h2 id="facts-h">Keyva em resumo</h2>
-    <p class="section-lead">Keyva é um app de personalização de teclado criado pela Acidmonk, um estúdio da Coreia do Sul. Você escolhe a cor e o formato das teclas e os sons (um ao apertar e outro ao soltar) e usa como seu teclado de verdade. Nada do que você digita é salvo ou enviado. Em coreano se chama 키바, em japonês キーバ e em chinês 奇哇 Keyva.</p>
-    <table class="facts">
-      <caption>Em 28 de dezembro de 2026 (Android 1.26)</caption>
-      <tbody>
-        <tr><th scope="row">Desenvolvedor</th><td>Acidmonk (Coreia do Sul)</td></tr>
-        <tr><th scope="row">Lançamento</th><td>Android: 3 de dezembro de 2026 no Google Play (Android 8.0 ou superior)<br>iPhone: 21 de dezembro de 2026 na App Store (iOS 15.0 ou superior)</td></tr>
-        <tr><th scope="row">Temas de teclado</th><td>Mais de 100 (15 grátis), além dos seus próprios designs, com teclas 3D e temas com luz de fundo</td></tr>
-        <tr><th scope="row">Sons</th><td>Mais de 50 (mais de 10 grátis), de gravações de teclados mecânicos reais a ASMR de teclas de gelatina. Som diferente ao apertar e ao soltar, e você pode criar o seu</td></tr>
-        <tr><th scope="row">Layouts</th><td>QWERTY (segure uma tecla para á, ã, ç, é…), T9 e Dvorak em inglês, coreano, japonês e chinês</td></tr>
-        <tr><th scope="row">Idioma do app</th><td>Inglês, coreano, japonês e chinês (em aparelhos em português o app aparece em inglês)</td></tr>
-        <tr><th scope="row">Preço</th><td>Grátis. Keyva Pro: mensal, anual (7 dias de teste grátis) ou vitalício; a loja mostra o preço em reais</td></tr>
-        <tr><th scope="row">Anúncios</th><td>Nenhum</td></tr>
-        <tr><th scope="row">Privacidade</th><td>O que você digita nunca é salvo nem enviado. Login é opcional (só para backup de temas)</td></tr>
-      </tbody>
-    </table>
-  </section>
-
-  <section aria-labelledby="feat-h">
-    <h2 id="feat-h">Personalize cada detalhe</h2>
-    <p class="section-lead">Escolha um tema pronto ou ajuste cada tecla. Toda mudança aparece na hora no teclado.</p>
-    <div class="grid three">
-      <div class="card"><div class="ico" aria-hidden="true">🎨</div><h3>Suas próprias teclas</h3><p>Cores para teclas normais, de função e de destaque, cor e tamanho das letras, teclas em relevo ou planas, redondas ou quadradas. Todas as cores de tecla são grátis.</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">🌈</div><h3>Uma cor para cada tecla</h3><p>Misture as cores num degradê ou toque só nas teclas que quiser pintar. Também dá para usar duas cores de letra (padrões são Pro).</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">🔊</div><h3>Mais de 50 sons mecânicos</h3><p>De gravações de teclados mecânicos reais a sons macios e fofinhos. Escolha um som para apertar e outro para soltar. Mais de 10 são grátis.</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">🎙️</div><h3>Crie seu próprio som</h3><p>Envie um arquivo de áudio ou grave 5 segundos e crie um som que ninguém mais tem (Pro).</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">⌨️</div><h3>Digite com acentos</h3><p>Teclado QWERTY com acentos ao segurar a tecla (á, ã, ç, é, õ…), além de coreano, japonês e chinês.</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">✂️</div><h3>Arraste, copie e cole</h3><p>Como no computador: arraste para selecionar e copie e cole na mesma tela. Também tem setas ← →. Copiar e colar é grátis.</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">✅</div><h3>Erros corrigidos</h3><p>Apertou a tecla do lado? O Keyva corrige (inglês, japonês e coreano) e um toque no apagar desfaz. Tem modo para uma mão.</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">💡</div><h3>Teclas 3D e luz de fundo</h3><p>Teclas 3D com relevo e temas com uma luz que acende a cada toque. A sensação de um teclado mecânico no celular.</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">🎛️</div><h3>Troque de tema pelo teclado</h3><p>Pelo menu do teclado você troca de tema sem abrir o app. Também dá para buscar emojis.</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">🔒</div><h3>O que você digita é seu</h3><p>O Keyva nunca salva o que você digita nem envia para fora do celular. Sem anúncios.</p></div>
-    </div>
-  </section>
-
-  <section aria-labelledby="sound-h">
-    <h2 id="sound-h">Qual som você curte?</h2>
-    <p class="section-lead">Switches mecânicos, ASMR macio e até melodias. Ouça por tipo e escolha o seu favorito.</p>
-    <ul class="chips">
-      <li>Linear</li><li>Tátil</li><li>Clicky</li><li>Topre e vintage</li><li>ASMR</li><li>Melodia</li>
-    </ul>
-  </section>
-
-  <section aria-labelledby="pro-h">
-    <div class="plan">
-      <h2 id="pro-h">Keyva Pro</h2>
-      <ul>
-        <li>Todos os temas Pro com luz de fundo e degradês, e os mais de 50 sons</li>
-        <li>Padrões de cor por tecla e duas cores de letra</li>
-        <li>Crie seu próprio som (envie um arquivo ou grave até 5 segundos)</li>
-        <li>Fundos com suas fotos e qualquer cor</li>
-        <li>Histórico da área de transferência com 30 itens e fixação (3 no grátis)</li>
-        <li>Salve até 5 teclados</li>
-      </ul>
-      <p>Escolha mensal, anual (com <span class="price">7 dias de teste grátis</span>) ou vitalício. Você pode testar todos os recursos Pro no app antes de comprar e cancelar a assinatura quando quiser no Google Play ou na App Store.</p>
-    </div>
-  </section>
-
-  <section aria-labelledby="faq-h">
-    <h2 id="faq-h">Perguntas frequentes</h2>
-    <details><summary>Copiar e colar é grátis?</summary><p>Sim. Desde a versão 1.24, selecionar arrastando, copiar e colar é grátis para todo mundo. A área de transferência guarda 3 itens no grátis e até 30 no Pro, onde você também pode fixá-los.</p></details>
-    <details><summary>O Keyva tem som de teclado mecânico?</summary><p>Sim. O Keyva tem mais de 50 sons, de gravações de teclados mecânicos reais a ASMR macio de teclas de gelatina, e você escolhe sons diferentes para apertar e soltar a tecla.</p></details>
-    <details><summary>Como ativo o Keyva?</summary><p>No app, vá em Ajustes › Ajuda › Como usar e siga os passos. No Android, ative o Keyva na lista de teclados e selecione-o. No iPhone, vá em Ajustes › Geral › Teclado › Teclados › Adicionar Novo Teclado, escolha Keyva e toque no globo (🌐) para trocar.</p></details>
-    <details><summary>É seguro ativar o “Permitir Acesso Total” no iPhone?</summary><p>Sim. No iPhone, qualquer teclado precisa do “Permitir Acesso Total” para tocar sons e vibrar, e o aviso que aparece é a mensagem padrão do iOS para todos os teclados. O Keyva nunca salva nem envia o que você digita.</p></details>
-    <details><summary>Como cancelo a assinatura?</summary><p>No Android, abra o Google Play › Perfil › Pagamentos e assinaturas › Assinaturas. No iPhone, vá em Ajustes › Conta Apple › Assinaturas. Apagar o app não cancela a assinatura.</p></details>
-    <p class="section-lead" style="margin-top:20px"><a href="/keyva/faq-en.html">Ver todas as perguntas (em inglês) →</a></p>
-  </section>
-
-  <section class="closing" aria-labelledby="end-h">
-    <h2 id="end-h">Ouça o clique em cada tecla</h2>
-    <p class="section-lead">Crie o teclado que você sempre imaginou.</p>
-    <a class="cta" href="https://play.google.com/store/apps/details?id=com.acidmonk.keyva&amp;hl=pt-BR&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dkeyva_pt_br">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"/></svg>
-      Disponível no Google Play
-    </a>
-    <a class="cta cta-ios" href="https://apps.apple.com/app/id6849528275">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.15 6.9c-.95 0-2.42-1.08-3.96-1.04-2.04.03-3.91 1.18-4.96 3.01-2.12 3.68-.55 9.1 1.52 12.09 1.01 1.45 2.21 3.09 3.79 3.04 1.52-.07 2.09-.99 3.94-.99 1.83 0 2.35.99 3.96.95 1.64-.03 2.68-1.48 3.68-2.95 1.16-1.69 1.64-3.33 1.66-3.42-.04-.01-3.18-1.22-3.22-4.86-.03-3.04 2.48-4.49 2.6-4.56-1.43-2.09-3.62-2.32-4.39-2.38-2-.16-3.68 1.09-4.62 1.09zm3.38-3.07c.84-1.01 1.4-2.43 1.25-3.83-1.21.05-2.66.8-3.53 1.82-.78.9-1.45 2.34-1.27 3.71 1.34.1 2.71-.69 3.55-1.7z"/></svg>
-      Baixe na App Store
-    </a>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <nav aria-label="Políticas e ajuda do Keyva">
-      <a href="/keyva/faq-en.html">Perguntas frequentes (inglês)</a>
-      <a href="/keyva/privacy-en.html">Política de privacidade</a>
-      <a href="/keyva/terms-en.html">Termos de uso</a>
-      <a href="/keyva/delete-account.html">Excluir conta</a>
-      <a href="mailto:monkmindlab@gmail.com">Contato</a>
-    </nav>
-    <address>Acidmonk · Coreia do Sul · <a href="mailto:monkmindlab@gmail.com">monkmindlab@gmail.com</a></address>
-    <p>© 2026 Acidmonk</p>
-  </div>
-</footer>
+<section class="hl"><h2>Cuidado em cada tecla</h2>
+<div class="gal" id="gal">
+<figure data-d="wave"><div class="tx"><figcaption>Teclas 3D que dá vontade de tocar</figcaption></div><div class="kbox" data-kb="retro"></div></figure>
+<figure data-d="color"><div class="tx"><figcaption>Uma cor sua para cada tecla</figcaption><div class="pal"></div></div><div class="kbox" data-kb="lavender"></div></figure>
+<figure data-d="glow" style="--b:#0f1018;--c:#f4f4f8"><div class="tx"><figcaption>Luz que brilha ao digitar</figcaption></div><div class="kbox" data-kb="backlight"></div></figure>
+<figure data-d="typo"><div class="tx"><figcaption>Tocou na tecla ao lado? Corrigido.</figcaption><p class="typo"></p></div><div class="kbox" data-kb="santorini"></div></figure>
+</div>
+<div class="gc"><div class="dots" id="dots"></div><button class="pp" id="pp"><svg class="a" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg><svg class="b" viewBox="0 0 16 16"><path d="M4 2l10 6-10 6z"/></svg><svg class="r" viewBox="0 0 16 16"><path d="M8 2.500a5.500 5.500 0 1 0 5.500 5.500h-2A3.500 3.500 0 1 1 8 4.500V7l4-3.500L8 0z"/></svg></button></div></section>
+<section class="end"><div class="cap" aria-hidden="true"><i class="key"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2a5 5 0 0 0-5 5v3h-.5A2.500 2.500 0 0 0 4 12.500v7A2.500 2.500 0 0 0 6.500 22h11a2.500 2.500 0 0 0 2.500-2.500v-7a2.500 2.500 0 0 0-2.500-2.500H17V7a5 5 0 0 0-5-5zm-2.600 8V7a2.600 2.600 0 0 1 5.200 0v3zm2.600 4a1.500 1.500 0 0 1 .8 2.770v1.730h-1.600v-1.730A1.500 1.500 0 0 1 12 14z"/></svg></i></div>
+<h2>Política de privacidade do Keyva</h2><p class="b"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.500"/><path d="M5.300 5.300l13.400 13.400"/></svg><span style="margin:0">O que você digita no teclado nunca sai do seu celular.</span></p><p><span>Além disso, o app não tem anúncios e nunca vendemos seus dados pessoais.</span><span>O login é opcional. Ele faz backup dos seus temas e frases na sua conta.</span></p><a class="go" href="/keyva/privacy-en.html"><span>Ver a política de privacidade (inglês)</span><svg viewBox="0 0 9 14" aria-hidden="true"><path d="M1.500 1.500L7 7l-5.500 5.500"/></svg></a></section>
+<section class="end last"><h2 class="type" id="type"><span class="full">Agora mesmo, no seu celular,<br><em>tec, tec</em>, é só digitar</span><span class="now" aria-hidden="true"></span></h2><div class="get"><a href="https://play.google.com/store/apps/details?id=com.acidmonk.keyva&amp;hl=pt-BR&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dkeyva_pt_br"><img src="/keyva/home/i/gp-pt-BR.png" alt="Baixe grátis no Google Play" width="646" height="192"></a><a href="https://apps.apple.com/app/id6849528275"><img src="/keyva/home/i/as-pt-BR.svg" alt="Baixe na App Store" width="120" height="40"></a></div></section></main>
+<footer><div class="w"><img class="logo" src="/keyva/home/i/logo.png" alt="Acid Monk" width="138" height="17" loading="lazy"><p class="ab">Deixamos ainda mais gostosos os pequenos momentos ao alcance da mão.</p><nav id="fn" aria-label="Keyva"><a href="/keyva/faq-en.html">Perguntas frequentes (inglês)</a><a href="/keyva/privacy-en.html">Política de privacidade</a><a href="/keyva/terms-en.html">Termos de uso</a><a href="/keyva/delete-account.html">Excluir conta</a><a href="/keyva/licenses-en.html">Licenças de código aberto</a><a href="mailto:monkmindlab@gmail.com">Contato</a></nav>
+<div class="co"><p><span>상호명: 애시드몽크(Acidmonk)</span><span>대표자명: 송창근</span><span>사업자등록번호: 586-09-01582</span></p><p><span>통신판매업신고: 제2026-수원영통-1398호</span><span>경기도 수원시 영통구 신원로250번길 53, 6층 645호</span></p><p>© 2026 Acidmonk. All rights reserved.</p></div></div></footer>
+<script>const T={"k":"en","theme":"Tema","c":["Mecânico","ASMR"],"m":["Teclado novo?","Sim, e o som é ótimo","Mensagem"],"pp":["Pausar","Reproduzir"],"cta":"Agora mesmo, no seu celular,\n[tec, tec], é só digitar","lt":"Claro","dk":"Escuro"}</script>
+<script defer src="/keyva/home/kb-data.js?v=2d698919"></script>
+<script defer src="/keyva/home/home.js?v=2d698919"></script>
 </body>
 </html>
