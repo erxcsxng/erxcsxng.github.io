@@ -8,8 +8,8 @@ const nm=o=>o[T.k]||o.en,th=i=>KB.T.find(t=>t.id==i),GLOBE='@'+KB.icons.findInde
 const css=t=>{const g=t.glow.split('|');return `--cap:${t.cap};--mod:${t.mod};--ac:${t.acc};--lg:${t.lg};--lgm:${t.lgm};--lga:${t.lga};--plate:${t.plate};--gr:${t.grad&&t.grad!='none'?t.grad:'linear-gradient(transparent,transparent)'};--g1:${g[1]||'#000'};--g2:${g[2]||g[1]||'#000'}`};
 function draw(id,lay,live){
   const t=th(id),ks=(t.k[lay]||'').split(',');let i=0;const tag=live?'button':'span';
-  const key=e=>{const [c,l]=(ks[i++]||'|').split('|'),lang=e[2]=='한/영'||e[2]==GLOBE;
-    return `<${tag} ${live?'type="button"':''} ${lang?'data-lang':''} class="${e[0]}${e[2]=='한/영'?' ko':''}" style="flex-grow:${e[1]};${c?`--kc:${c};`:''}${l?`--kl:${l}`:''}"><span class="lg">${e[2][0]=='@'?KB.icons[e[2].slice(1)]:e[2]}</span></${tag}>`};
+  const key=e=>{const [c,l]=(ks[i++]||'|').split('|'),lang=e[2]=='한/영'||e[2]=='注/EN'||e[2]==GLOBE;
+    return `<${tag} ${live?'type="button"':''} ${lang?'data-lang':''} class="${e[0]}${e[2]=='한/영'?' ko':''}" style="flex-grow:${e[1]};${c?`--kc:${c};`:''}${l?`--kl:${l}`:''}"><span class="lg"${e[3]?` data-h="${e[3]}"`:''}>${e[2][0]=='@'?KB.icons[e[2].slice(1)]:e[2]}</span></${tag}>`};
   const rows=KB.L[lay].map(r=>'<div class="krow">'+r.map(e=>e[0]=='kgap'?`<span class="kgap" style="flex-grow:${e[1]}"></span>`:e[0]=='kpair'?`<div class="kpair" style="flex-grow:${e[1]}">${e[2].map(key).join('')}</div>`:key(e)).join('')+'</div>').join('');
   return `<div class="kb ${t.sq?'sq':''} ${KB.L[lay].length>4?'five':''} ${id=='backlight'?'glow':''}" style="${css(t)}">${rows}</div>`;
 }

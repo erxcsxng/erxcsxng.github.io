@@ -18,7 +18,8 @@
 .key::before{content:"";position:absolute;z-index:0;left:calc(var(--side) - var(--gx));right:calc(var(--side) - var(--gx));top:calc(1px - var(--gt));bottom:calc(var(--front) - var(--gb));border-radius:var(--r);background:radial-gradient(120% 75% at 50% 100%,color-mix(in oklab,var(--kc) 80%,#fff),transparent 85%),linear-gradient(180deg,color-mix(in oklab,var(--kc) 97%,var(--w3)),var(--kc));box-shadow:inset 0 1.5px 1.5px -.5px var(--rim),inset 0 -3px 4px -3px var(--rim),0 2px 3px -.5px color-mix(in srgb,var(--w3) 55%,transparent);transition:transform 60ms ease-out}
 .key .lg{position:relative;z-index:1;display:flex;color:var(--kl);font-size:calc(20px*var(--ls));font-weight:600;line-height:1;white-space:nowrap;pointer-events:none;transform:translateY(var(--ly));transition:transform 60ms ease-out}
 .key.small .lg{font-size:calc(14px*var(--ls));letter-spacing:-.02em}.key.cj .lg{font-size:calc(21px*var(--ls))}.key.zy .lg{font-size:calc(17px*var(--ls))}.key.space .lg{font-size:calc(13px*var(--ls));font-weight:500;opacity:.72}
-.key[data-lang]:not(:has(svg)) .lg,.kb .key.small.ko .lg{font-size:calc(12px*var(--ls))}
+.key .lg[data-h]{min-width:1em;justify-content:center}.key .lg[data-h]::after{content:attr(data-h);position:absolute;left:calc(100% - 4px);top:-5px;font-size:8.5px;font-weight:600;opacity:.5}
+.key[data-lang]:not(:has(svg)) .lg,.kb .key.small.ko .lg{font-size:calc(12px*var(--ls))}.five .key[data-lang]:not(:has(svg)) .lg{font-size:calc(10.5px*var(--ls))}
 .key.mod{--kc:var(--mod);--kl:var(--lgm)}.key.acc{--kc:var(--ac);--kl:var(--lga)}.key.tall{height:calc(200% + var(--rgap));z-index:2}
 .kb .key.l{flex:0 0 calc((100% - 9*var(--kgap))/10)}.key.sft{flex:0 0 calc(13% + .8px - var(--kgap))}.key.sft:first-child{margin-right:auto}.key.sft:last-child{margin-left:auto}
 .eic{width:calc(21px*var(--ls));height:calc(21px*var(--ls));fill:currentColor;display:block}
